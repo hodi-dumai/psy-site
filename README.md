@@ -1,6 +1,6 @@
 # psy-site
 
-Website of psychologist Olga Aksenova. Astro, fully static. Development rules and the Figma component map are in [CLAUDE.md](CLAUDE.md).
+This is my first website about me, psychologist Olga Aksenova. Astro, fully static. Development rules and the Figma component map are in [CLAUDE.md](CLAUDE.md).
 
 ```bash
 npm install
