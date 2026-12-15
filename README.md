@@ -1,6 +1,6 @@
 # psy-site
 
-Сайт психолога Ольги Аксеновой. Astro, статика. Подробности для разработки — в [CLAUDE.md](CLAUDE.md).
+Website of psychologist Olga Aksenova. Astro, fully static. Development rules and the Figma component map are in [CLAUDE.md](CLAUDE.md).
 
 ```bash
 npm install
@@ -8,4 +8,4 @@ npm run dev
 npm run build
 ```
 
-Переменные окружения (необязательные): см. `.env.example`.
+Optional environment variables: see `.env.example`.

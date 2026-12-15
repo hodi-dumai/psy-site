@@ -1,4 +1,4 @@
-// Лёгкая карусель без библиотек: scroll-snap + стрелки + точки. Инициализирует все [data-carousel].
+// Lightweight carousel without libraries: scroll-snap + arrows + dots. Initializes every [data-carousel].
 export function initCarousels() {
   document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
     const track = root.querySelector<HTMLElement>('[data-carousel-track]');

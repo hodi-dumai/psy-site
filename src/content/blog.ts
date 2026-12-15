@@ -1,13 +1,12 @@
-// Локальные примеры статей: используются, пока не настроен Storyblok (нет STORYBLOK_TOKEN).
-export interface Post {
-  slug: string;
-  title: string;
-  category: string;
-  cover: string;
-  excerpt?: string;
-  date?: string;
-  body: string[]; // абзацы; в Storyblok приходит richtext и конвертируется в src/lib/posts.ts
-}
+// Blog-only frontend texts (Russian is fine here) plus local sample posts.
+// The blog list title/subtitle come from blogTeaser in home.ts (single source).
+// The sample posts are used while Storyblok is not configured (no STORYBLOK_TOKEN).
+import type { Post } from '../lib/posts';
+
+export const blogPage = {
+  metaTitleSuffix: '— Ольга Аксенова',
+  backLink: '← Все материалы',
+};
 
 export const localPosts: Post[] = [
   {

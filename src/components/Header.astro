@@ -1,24 +1,24 @@
 ---
-// Figma: Header (Size=Desktop | Mobile, State=Closed | Open). Открытое состояние = «Меню — Mobile 390».
+// Figma: Header (Size=Desktop | Mobile, State=Closed | Open). The open state is the "Меню — Mobile 390" frame.
 import NavLink from './NavLink.astro';
 import Button from './Button.astro';
-import { site, nav, headerCta, mobileMenu } from '../content/home';
+import { site, nav, headerCta, mobileMenu, ui } from '../content/home';
 ---
 <header class="header" data-header>
   <div class="bar">
     <a class="brand t-h3" href="/">{site.brand}</a>
-    <nav class="nav" aria-label="Основная навигация">
+    <nav class="nav" aria-label={ui.mainNavigation}>
       {nav.map((n) => <NavLink href={n.href}>{n.label}</NavLink>)}
     </nav>
     <div class="cta"><Button style="dark" href={headerCta.href}>{headerCta.label}</Button></div>
-    <button class="toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Меню">
+    <button class="toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label={ui.menuToggle}>
       <svg class="icon-open" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 8H24M4 14H24M4 20H24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <svg class="icon-close" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M6 6L22 22M22 6L6 22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
   </div>
   <div class="menu" id="mobile-menu" hidden>
     <div class="menu-top">
-      <nav aria-label="Мобильная навигация">{nav.map((n) => <NavLink size="large" href={n.href}>{n.label}</NavLink>)}</nav>
+      <nav aria-label={ui.mobileNavigation}>{nav.map((n) => <NavLink size="large" href={n.href}>{n.label}</NavLink>)}</nav>
       <Button style="dark" fullWidth href={mobileMenu.cta.href}>{mobileMenu.cta.label}</Button>
     </div>
     <div class="menu-contacts">

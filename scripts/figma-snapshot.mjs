@@ -1,16 +1,16 @@
-// Приносит данные из Figma в design/figma.json. Код сайта НЕ трогает — только пишет снимок.
+// Brings data from Figma into design/figma.json. Never touches site code — it only writes the snapshot.
 //
-// Как работает: поднимает приёмник на http://localhost:9232/snapshot и ждёт, пока
-// scripts/figma-extract.plugin.js (запущенный внутри Figma через figma-console → figma_execute)
-// пришлёт очищенное дерево страницы v2. REST API не используется: на плане Starter у него
-// лимит, после нескольких запросов блокировка на ~5 суток.
+// How it works: starts a receiver on http://localhost:9232/snapshot and waits until
+// scripts/figma-extract.plugin.js (run inside Figma through figma-console -> figma_execute)
+// posts the cleaned tree of page v2. The Figma REST API is not used: on the Starter plan its rate
+// limit blocks the token for ~5 days after a few requests.
 //
-// Формат: без id и координат/размеров; ключи отсортированы, порядок детей сохранён —
-// git diff читаемый. Запуск: npm run figma:snapshot (затем выполнить extract в Figma, таймаут 3 мин).
+// Format: no ids, no coordinates/sizes; keys sorted, children order kept — so `git diff` is readable.
+// Run: npm run figma:snapshot (then run the extract script in Figma; 3 minute timeout).
 import http from 'node:http';
 import { writeFileSync } from 'node:fs';
 
-const PORT = 9232; // в allowedDomains плагина figma-console (9224–9232)
+const PORT = 9232; // listed in the figma-console plugin allowedDomains (9224–9232)
 
 const sortKeys = (v) =>
   Array.isArray(v) ? v.map(sortKeys)
@@ -34,5 +34,5 @@ const server = http.createServer((req, res) => {
   });
 });
 server.listen(PORT, 'localhost', () =>
-  console.log(`Жду снимок на http://localhost:${PORT}/snapshot — запустите scripts/figma-extract.plugin.js в Figma (таймаут 3 мин)`));
-setTimeout(() => { console.error('Таймаут: снимок не пришёл'); process.exit(1); }, 180000);
+  console.log(`Waiting for a snapshot on http://localhost:${PORT}/snapshot — run scripts/figma-extract.plugin.js in Figma (3 min timeout)`));
+setTimeout(() => { console.error('Timeout: no snapshot received'); process.exit(1); }, 180000);

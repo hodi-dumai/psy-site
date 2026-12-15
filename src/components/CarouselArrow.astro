@@ -1,9 +1,10 @@
 ---
 // Figma: CarouselArrow (Direction=Prev | Next)
+import { ui } from '../content/home';
 interface Props { direction: 'prev' | 'next' }
 const { direction } = Astro.props;
 ---
-<button class="carousel-arrow" type="button" data-carousel-arrow={direction} aria-label={direction === 'prev' ? 'Назад' : 'Вперёд'}>{direction === 'prev' ? '←' : '→'}</button>
+<button class="carousel-arrow" type="button" data-carousel-arrow={direction} aria-label={direction === 'prev' ? ui.carouselPrev : ui.carouselNext}>{direction === 'prev' ? '←' : '→'}</button>
 <style>
   .carousel-arrow { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1.5px solid var(--color-dark);
     border-radius: var(--radius-pill); color: var(--color-dark); font-size: 16px; transition: opacity .15s; }

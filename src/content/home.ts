@@ -1,5 +1,5 @@
-// Все тексты лендинга живут здесь (не в разметке и не в Storyblok).
-// Порядок и имена соответствуют design/figma.json (страница v2, «Главная»).
+// All landing-page texts live here (not in markup, not in Storyblok). Russian values are fine;
+// keys and identifiers stay English. Order and names mirror design/figma.json (page v2, "Главная").
 
 export const site = {
   brand: 'Ходи думай',
@@ -7,7 +7,7 @@ export const site = {
   description: 'Психологические консультации и терапия онлайн. Помогаю тем, кто выгорел, задолбался на работе или устал от эмиграции.',
   telegram: { handle: '@olyatka', url: 'https://t.me/olyatka' },
   email: 'olgaaxenova5103@mail.ru',
-  offerUrl: '/oferta', // TODO: ссылка на публичную оферту (в макете без адреса)
+  offerUrl: '/oferta', // TODO: real URL of the public offer (the design has no address)
 };
 
 export const nav = [
@@ -45,7 +45,7 @@ export const about = {
 export const education = {
   title: 'Моё образование',
   subtitle: 'Базовое психологическое образование и профессиональные переподготовки',
-  // Первый диплом на десктопе показывается как Featured (DiplomaCard / Size=Featured)
+  // On desktop the first diploma is rendered as Featured (DiplomaCard / Size=Featured)
   diplomas: [
     { kind: 'Бакалавриат «Психология»', organization: 'АНОВО ММУ', program: 'Психолог-консультант', year: '2018–2023', badge: 'Высшее образование', image: '/images/diploma-1.webp' },
     { kind: 'Профессиональная переподготовка', organization: 'Московский институт психоанализа', program: '«Мастер стратегического и краткосрочного системного консультирования», 600 часов', year: '2026', image: '/images/diploma-2.webp' },
@@ -60,7 +60,7 @@ export const blogTeaser = {
   subtitle: 'Свежие апдейты: статьи, видео и пошаговые инструкции',
   allLabel: 'Все материалы →',
   ctaLabel: 'Перейти ко всем материалам',
-  // Карточки в тизере — из Storyblok/локальных примеров (см. src/lib/posts.ts), здесь — только подписи.
+  // Teaser cards come from Storyblok / local samples (see src/lib/posts.ts); only labels live here.
 };
 
 export const services = {
@@ -98,7 +98,7 @@ export const floatingContact = { label: 'Написать мне', href: site.te
 
 export const footer = {
   copyright: '© 2026 Ольга Аксенова, психолог',
-  // Текст как в Figma (в нём переносы строк)
+  // Text as in Figma (it contains line breaks)
   legal: ['Психолог, (самозанятая)', 'ИНН: 250802262030', site.email],
   links: [
     { label: 'Telegram', href: site.telegram.url },
@@ -110,4 +110,14 @@ export const footer = {
 export const mobileMenu = {
   contactsCaption: 'Связаться со мной',
   cta: headerCta,
+};
+
+// Accessibility labels and other small UI strings used by components.
+export const ui = {
+  mainNavigation: 'Основная навигация',
+  mobileNavigation: 'Мобильная навигация',
+  menuToggle: 'Меню',
+  carouselPrev: 'Назад',
+  carouselNext: 'Вперёд',
+  portraitAlt: 'Ольга Аксенова',
 };

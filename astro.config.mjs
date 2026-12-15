@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
-// Полностью статический сайт: без SSR и адаптеров хостинга.
+// Fully static site: no SSR, no hosting adapters.
 export default defineConfig({
   output: 'static',
   site: process.env.SITE_URL || 'https://example.com',

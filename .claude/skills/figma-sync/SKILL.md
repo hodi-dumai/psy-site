@@ -1,61 +1,63 @@
 ---
 name: figma-sync
-description: Подтянуть изменения из Figma в код сайта («подтяни», «синхронизируй с Figma»). Обновляет design/figma.json, читает git diff и применяет рецепты к коду. Использовать, когда пользователь говорит, что дизайн в Figma изменился.
+description: Pull design changes from Figma into the site code. Use when the user says the Figma design changed, or asks to sync, pull or update the site from Figma. Refreshes design/figma.json, reads the git diff and applies a recipe per change type.
 ---
 
-# figma-sync («подтяни»)
+# figma-sync
 
-Цель: привести код к актуальному Figma (страница **v2**, файл `85ioj3vHk3HnwBAZbcApIa`), меняя минимум и не выдумывая. Работа — в ветке и PR; никаких правок в Figma (только чтение).
+Goal: bring the code in line with the current Figma (page **v2**, file `85ioj3vHk3HnwBAZbcApIa`) with the smallest possible change and no guessing. Work happens on a branch and a PR; never change anything in Figma (read-only).
 
-## Шаг 0. Подготовка
-1. Прочитай `.claude/skills/figma-work/SKILL.md`: нужен подключённый **figma-console** (`figma_get_status` с `probe: true`). Нет — спроси пользователя (установить / официальный MCP с лимитом). Если плагин пишет «Looking for…», пусть нажмёт Try again.
-2. Убедись, что рабочее дерево чистое и ты в ветке (не в `main`): `git status`, при необходимости `git checkout -b sync/figma-<дата>`.
+Language rule: code, comments, error messages and skills are English. Russian is allowed only in frontend texts, which live in `src/content/home.ts` / `src/content/blog.ts` and are referenced through English keys. Figma layer names (Russian) are quoted verbatim.
 
-## Шаг 1. Обновить снимок (скрипт только приносит данные)
-1. В Bash запусти в фоне: `npm run figma:snapshot` (поднимает приёмник на localhost:9232, ждёт 3 минуты).
-2. Сразу вызови `figma_execute` с кодом из `scripts/figma-extract.plugin.js` (скопируй файл целиком, `timeout: 60000`). Ответ `posted: 200` значит снимок записан в `design/figma.json`.
-3. Токены: `figma_get_variables` (`format: full`, `resolveAliases: true`) и `figma_get_text_styles`. Сравни с `design/tokens.json`. Различия — это шаг «токены» ниже.
+## Step 0. Preparation
+1. Read `.claude/skills/figma-work/SKILL.md`. A connected **figma-console** is required (`figma_get_status` with `probe: true`). If it is missing, ask the user (install it, or use the official MCP with its limit). If the plugin says "Looking for…", ask the user to press Try again.
+2. Make sure the working tree is clean and you are on a branch, not `main`: `git status`; if needed `git checkout -b sync/figma-<date>`.
 
-## Шаг 2. Что изменилось
-`git diff design/figma.json` (и `design/tokens.json`). Каждая запись — узел: `type`, `name`, `text`, `textStyle`, `component` (`Имя / Вариант`), `properties`, `fill`/`stroke`/`variables` (имена переменных), `hidden`. Порядок детей = порядок на странице. Для каждого изменённого куска определи тип и примени рецепт.
+## Step 1. Refresh the snapshot (the script only brings data)
+1. Start in the background with Bash: `npm run figma:snapshot` (starts a receiver on localhost:9232, waits 3 minutes).
+2. Immediately call `figma_execute` with the code of `scripts/figma-extract.plugin.js` (copy the whole file, `timeout: 60000`). The response `posted: 200` means the snapshot was written to `design/figma.json`.
+3. Tokens: `figma_get_variables` (`format: full`, `resolveAliases: true`) and `figma_get_text_styles`. Compare with `design/tokens.json`. Differences are handled by recipe E below.
 
-## Рецепты
+## Step 2. What changed
+Run `git diff design/figma.json` (and `design/tokens.json`). Each entry is a node: `type`, `name`, `text`, `textStyle`, `component` (`Name / Variant`), `properties`, `fill`/`stroke`/`variables` (variable names), `hidden`. Children order = order on the page. Classify every changed chunk and apply its recipe.
 
-**A. Изменился текст** (`text` или `properties.Title/Subtitle/Label/Description/...`)
-→ найди строку в `src/content/home.ts` (поиск по старому тексту) и замени на новую. Разметку не трогай. Тексты футера/меню — тоже в `home.ts` (`footer`, `mobileMenu`). Если текст в `.astro` захардкожен — перенеси его в `home.ts`.
+## Recipes
 
-**B. Изменился порядок секций** (порядок детей в «Главная — Desktop 1440» / «Mobile 390»)
-→ переставь компоненты секций в `src/pages/index.astro` в том же порядке. Секции Header/Footer вне `<main>` в `BaseLayout.astro` — меняй там.
+**A. Text changed** (`text` or `properties.Title/Subtitle/Label/Description/...`)
+→ find the string in `src/content/home.ts` (search for the old text) and replace it with the new one. Do not touch markup. Footer and menu texts are in `home.ts` too (`footer`, `mobileMenu`). If a text is hardcoded in a `.astro` file, move it to `home.ts` (blog-only texts: `src/content/blog.ts`).
 
-**C. Новый экземпляр существующего компонента** (новая `INSTANCE` с `component: X`)
-→ добавь элемент в массив в `home.ts` (карточки услуг `services.cards`, дипломы `education.diplomas`, роли `about.roles`, пункты меню `nav`, ссылки футера `footer.links`) с теми же полями, что в `properties`. Новую картинку выгрузи: `figma_export_assets` (PNG scale 2) → `cwebp -q 82` → `public/images/*.webp`. Разметку менять не нужно: списки рендерятся циклом. Удалённый экземпляр — удали элемент.
+**B. Section order changed** (children order in the "Главная — Desktop 1440" / "Mobile 390" frames)
+→ reorder the section components in `src/pages/index.astro` the same way. Header/Footer live outside `<main>` in `BaseLayout.astro`; change them there.
 
-**D. Новый компонент** (новый `COMPONENT`/`COMPONENT_SET` в секции «Компоненты»)
-→ создай `src/components/<ТочноеИмяИзFigma>.astro` (PascalCase = имя в Figma). Свойства компонента = props. Варианты (`Size=`, `Style=`, `State=`) = prop с тем же именем. Стили: только CSS-переменные из `tokens.css` и классы `.t-*` / `.text-desktop-*` (имя `textStyle` → класс: `Desktop/H3` → `text-desktop-h3`). Оставь первой строкой комментарий `// Figma: <Имя> (<варианты>)`. Добавь строку в таблицу «Figma-компонент → файл» в `CLAUDE.md`. Точные размеры/отступы бери из Figma: `figma_execute` (padding, itemSpacing, cornerRadius) — не угадывай.
+**C. New instance of an existing component** (a new `INSTANCE` with `component: X`)
+→ add an item to the matching array in `home.ts` (service cards `services.cards`, diplomas `education.diplomas`, roles `about.roles`, menu items `nav`, footer links `footer.links`) with the same fields as `properties`. Export a new image with `figma_export_assets` (PNG scale 2) → `cwebp -q 82` → `public/images/*.webp`. No markup change is needed: lists are rendered in loops. A removed instance means removing the item.
 
-**E. Изменились токены** (цвет/отступ/радиус/текстовый стиль, или `fill`/`variables` указывают на другую переменную)
-→ значения правь **только** в `design/tokens.json`, затем `npm run tokens` (перегенерирует `src/styles/tokens.css`). Если у элемента поменялась привязка переменной — замени `var(--…)` в стиле этого компонента на соответствующую переменную (`color/accent` → `--color-accent`, `space/24` → `--space-24`, `layout/desktop/page-x` → `--layout-desktop-page-x`). Новая переменная = новая запись в `tokens.json` (с `figmaId`).
+**D. New component** (a new `COMPONENT` / `COMPONENT_SET` in the "Компоненты" section)
+→ create `src/components/<ExactFigmaName>.astro` (PascalCase = Figma name). Component properties = props. Variants (`Size=`, `State=`, `Style=`) = a prop with the same name. Styles: only CSS variables from `tokens.css` and the `.t-*` / `.text-desktop-*` classes (`textStyle` → class: `Desktop/H3` → `text-desktop-h3`). First line: `// Figma: <Name> (<variants>)`. Add a row to the "Figma component → file" table in `CLAUDE.md`. Take exact sizes/paddings from Figma with `figma_execute` (padding, itemSpacing, cornerRadius); do not guess.
 
-**F. Скрыт/показан элемент** (`hidden: true` появилось/исчезло)
-→ скрытое в макете не рендерим (или оставляем `visually-hidden`, как категория в PostCard). Показали — добавь вывод.
+**E. Tokens changed** (a color/spacing/radius/text style value, or `fill`/`variables` point to another variable)
+→ change values **only** in `design/tokens.json`, then run `npm run tokens` (regenerates `src/styles/tokens.css`). If an element is bound to another variable, replace the `var(--…)` in that component's styles with the matching variable (`color/accent` → `--color-accent`, `space/24` → `--space-24`, `layout/desktop/page-x` → `--layout-desktop-page-x`). A new variable is a new `tokens.json` entry (with its `figmaId`).
 
-**G. Изменился вариант/состояние** (`properties.Style`, `Size`, `State`)
-→ поменяй prop в месте использования (`<Button style="outline">`, `<DiplomaCard size="featured">`).
+**F. Element hidden/shown** (`hidden: true` appeared/disappeared)
+→ hidden elements are not rendered (or stay `visually-hidden`, like the category in PostCard). If it became visible, add the output.
 
-**H. Новый/переименованный фрейм-секция на странице** (`FRAME` верхнего уровня внутри «Главная …»)
-→ новая секция: `src/components/sections/<Имя>.astro` (имя = имя фрейма), подключи в `index.astro` в нужном порядке, тексты — в `home.ts` отдельным экспортом. Переименование: переименуй файл, импорты и запись в таблице `CLAUDE.md`.
+**G. Variant/state changed** (`properties.Style`, `Size`, `State`)
+→ change the prop where the component is used (`<Button style="outline">`, `<DiplomaCard size="featured">`).
 
-**I. Картинка изменилась** — смотри Figma-превью узла и, если фото другое, перевыгрузи (см. C). Без явных признаков картинки не трогай.
+**H. New/renamed section frame on the page** (a top-level `FRAME` inside "Главная …")
+→ new section: `src/components/sections/<Name>.astro` (name = frame name), wire it into `index.astro` in order, texts go to `home.ts` as a separate export. A rename means renaming the file, imports and the `CLAUDE.md` table row.
 
-Не уверен, к какому рецепту относится изменение, или оно не укладывается ни в один — **остановись и спроси пользователя**, не придумывай.
+**I. Image changed** — look at the Figma preview of the node; if the photo is different, re-export it (see C). Without clear signs, leave images alone.
 
-## Шаг 3. Проверка
-1. `npm run build` — без ошибок.
-2. Скриншоты против Figma: `npm run preview`, Playwright 1440 и 390 (полная страница, предварительно прокрути страницу — картинки `loading=lazy`); референс — `figma_export_assets` фреймов «Главная — Desktop 1440» (`13:8`), «Mobile 390» (`15:101`), «Меню — Mobile 390» (`27:243`) (ids могут измениться — найди по имени). Высоты секций должны совпадать с Figma ±10px.
-3. Коммит: **код и обновлённые `design/figma.json` (+`design/tokens.json`, `src/styles/tokens.css`) — в одном коммите/PR**. Сообщение: `sync: <что изменилось в Figma>`. Пуш в ту же ветку/PR. Не мержить, не делать force-push.
+If you are not sure which recipe applies, or a change fits none of them, **stop and ask the user**; do not invent anything.
 
-## Правила
-- Скрипты данные только приносят; код правишь ты по рецептам.
-- Тексты лендинга — только в `src/content/home.ts`.
-- Цвета/отступы/радиусы/типографика — только токены (`design/tokens.json` → `tokens.css`), никаких сырых hex и px там, где есть переменная.
-- В Figma ничего не менять.
+## Step 3. Verify
+1. `npm run build` must pass.
+2. Screenshots against Figma: `npm run preview`, Playwright at 1440 and 390 (full page; scroll the page first because images are `loading=lazy`). Reference: `figma_export_assets` of the frames "Главная — Desktop 1440", "Главная — Mobile 390", "Меню — Mobile 390" (ids may change; find them by name). Section heights should match Figma within ±10px.
+3. Commit: **code and the updated `design/figma.json` (+ `design/tokens.json`, `src/styles/tokens.css`) go into one commit/PR**. Message (English): `sync: <what changed in Figma>`. Push to the same branch/PR. Do not merge, do not force-push.
+
+## Rules
+- Scripts only bring data; you edit the code by the recipes.
+- Landing texts live only in `src/content/home.ts` (blog texts in `src/content/blog.ts`).
+- Colors/spacing/radii/typography only through tokens (`design/tokens.json` → `tokens.css`); no raw hex or px where a variable exists.
+- Never change anything in Figma.

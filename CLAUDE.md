@@ -1,56 +1,65 @@
-# Сайт психолога Ольги Аксеновой (psy-site)
+# psy-site — website of psychologist Olga Aksenova
 
-Статический сайт на **Astro** (без SSR, без фич хостинга), деплой — Netlify (deploy preview на каждый PR). Дизайн — Figma, файл `85ioj3vHk3HnwBAZbcApIa`, страница **v2**. Язык интерфейса и общения с владельцем — русский.
+Fully static **Astro** site (no SSR, no hosting features), deployed on Netlify (deploy preview per PR). Design lives in Figma, file `85ioj3vHk3HnwBAZbcApIa`, page **v2**.
 
-## Стек и команды
-| Команда | Что делает |
+## Stack and commands
+| Command | What it does |
 |---|---|
-| `npm run dev` | dev-сервер |
-| `npm run build` | статическая сборка в `dist/` |
-| `npm run preview` | предпросмотр сборки (порт 4321) |
-| `npm run tokens` | `design/tokens.json` → `src/styles/tokens.css` (ручной запуск) |
-| `npm run figma:snapshot` | принимает снимок Figma в `design/figma.json` (см. skill `figma-sync`) |
+| `npm run dev` | dev server |
+| `npm run build` | static build into `dist/` |
+| `npm run preview` | preview the build (port 4321) |
+| `npm run tokens` | `design/tokens.json` → `src/styles/tokens.css` (manual run) |
+| `npm run figma:snapshot` | receives a Figma snapshot into `design/figma.json` (see skill `figma-sync`) |
 
-Node 22+. Шрифты self-host в `public/fonts` (Vend Sans SemiBold + Noto Sans; у Vend Sans нет кириллицы — кириллица рисуется Noto Sans, как в Figma).
+Node 22+. Fonts are self-hosted in `public/fonts` (Vend Sans SemiBold + Noto Sans; Vend Sans has no Cyrillic, so Cyrillic is rendered by Noto Sans, same as in Figma).
 
-## Правила
-1. **Только через ветку и PR.** В `main` не коммитим; мержит Лев. Не пушить `.env` и токены (`.env` в `.gitignore`).
-2. **Токены только через `design/tokens.json`** → `npm run tokens` → `src/styles/tokens.css`. `tokens.css` руками не править. В стилях — `var(--color-…)`, `var(--space-…)`, `var(--radius-…)`, `var(--layout-…)`, классы `.t-*` (адаптивные) и `.text-desktop-*` / `.text-mobile-*`.
-3. **Тексты лендинга — только в `src/content/home.ts`**, не в разметке и не в Storyblok.
-4. **Storyblok — только статьи блога** (`src/lib/posts.ts`). Нет `STORYBLOK_TOKEN` — используются `src/content/posts-local.ts`, сборка не падает.
-5. **Компоненты `.astro` один к одному с Figma-компонентами**, имя файла = имя компонента. Секции главной — `src/components/sections/` (имя = имя фрейма).
-6. **Figma только читаем.** Работать через figma-console (skill `figma-work`), официальный Figma MCP не тратить (лимит ~20/мес). REST API Figma на плане Starter не использовать.
-7. Скрипты (`figma:snapshot`, `tokens`) только приносят/генерируют данные, код сайта сами не правят.
-8. Обновление по макету — skill `figma-sync` («подтяни»).
+## Language rules
+- The user chats with the agent in Russian; the agent may answer in Russian in chat.
+- **Everything in the repo is English only**: code, identifiers, comments, error and log messages, scripts, skills, CLAUDE.md, README, commit messages and PR descriptions.
+- **Russian is allowed only as frontend text** (what visitors read, including aria-labels and alt texts). Such texts live **only** in content files and are referenced from components through English keys:
+  - `src/content/home.ts` — landing texts and shared UI strings (`ui`);
+  - `src/content/blog.ts` — blog texts and local sample posts. Future content files follow the same pattern (`src/content/<topic>.ts`).
+- Never hardcode Russian strings in `.astro`/`.ts` outside `src/content/`.
+- Exceptions (data, not code): Figma layer/page names are Russian and are quoted verbatim in comments and skills (for example "Главная — Desktop 1440"); `design/figma.json` is a Figma snapshot and keeps Figma's texts.
 
-## Таблица «Figma-компонент → файл»
-| Figma | Файл |
+## Rules
+1. **Branch and PR only.** No commits to `main`; Lev merges. Never push `.env` or tokens (`.env` is in `.gitignore`).
+2. **Tokens only through `design/tokens.json`** → `npm run tokens` → `src/styles/tokens.css`. Do not edit `tokens.css` by hand. In styles use `var(--color-…)`, `var(--space-…)`, `var(--radius-…)`, `var(--layout-…)` and the classes `.t-*` (responsive) and `.text-desktop-*` / `.text-mobile-*`.
+3. **Landing texts only in `src/content/home.ts`**, not in markup and not in Storyblok.
+4. **Storyblok only for blog posts** (`src/lib/posts.ts`). Without `STORYBLOK_TOKEN` the local samples in `src/content/blog.ts` are used and the build must not fail.
+5. **`.astro` components map one to one to Figma components**; the file name equals the component name. Home page sections live in `src/components/sections/` (name = frame name).
+6. **Figma is read-only.** Work through figma-console (skill `figma-work`); do not spend the official Figma MCP (limit ~20/month). Do not use the Figma REST API on the Starter plan.
+7. Scripts (`figma:snapshot`, `tokens`) only bring/generate data; they never edit site code.
+8. To update the site from the design, use the skill `figma-sync`.
+
+## Figma component → file
+| Figma | File |
 |---|---|
 | Button (Style=Dark/Accent/Outline) | `src/components/Button.astro` |
 | NavLink (Size=Default/Large) | `src/components/NavLink.astro` |
-| SectionHeading (Size=Desktop/Mobile) | `src/components/SectionHeading.astro` (размер адаптивный) |
+| SectionHeading (Size=Desktop/Mobile) | `src/components/SectionHeading.astro` (responsive size) |
 | RoleItem | `src/components/RoleItem.astro` |
 | FloatingContact | `src/components/FloatingContact.astro` |
 | DiplomaCard (Size=Default/Featured) | `src/components/DiplomaCard.astro` |
 | PostCard | `src/components/PostCard.astro` |
 | ServiceCard | `src/components/ServiceCard.astro` |
-| Header (Size, State=Closed/Open) | `src/components/Header.astro` (Open = мобильное меню) |
+| Header (Size, State=Closed/Open) | `src/components/Header.astro` (Open = mobile menu) |
 | Footer (Size=Desktop/Mobile) | `src/components/Footer.astro` |
 | ProfileImage | `src/components/ProfileImage.astro` |
 | CarouselArrow (Direction) | `src/components/CarouselArrow.astro` |
 | CarouselDot (State) | `src/components/CarouselDot.astro` |
-| CarouselControls | `src/components/CarouselControls.astro` (логика: `carousel.ts`) |
+| CarouselControls | `src/components/CarouselControls.astro` (behavior: `carousel.ts`) |
 | DiplomaCarousel (frame, mobile) | `src/components/DiplomaCarousel.astro` |
 | PostCarousel (frame, mobile) | `src/components/PostCarousel.astro` |
 
-Фреймы страницы «Главная»: Hero, About, Education, BlogTeaser, Services, Contacts → `src/components/sections/<Имя>.astro`, собираются в `src/pages/index.astro`. «Меню — Mobile 390» = открытое состояние `Header`.
+Frames of the "Главная" page: Hero, About, Education, BlogTeaser, Services, Contacts → `src/components/sections/<Name>.astro`, assembled in `src/pages/index.astro`. The "Меню — Mobile 390" frame is the open state of `Header`.
 
-Страницы блога (`src/pages/blog/index.astro`, `[slug].astro`) — каркас: макетов нет.
+Blog pages (`src/pages/blog/index.astro`, `[slug].astro`) are a skeleton: there are no designs.
 
-## Структура
-- `design/tokens.json` — токены из Figma Variables и текстовых стилей (источник правды для CSS).
-- `design/figma.json` — снимок страницы v2 (имена, порядок, тексты, варианты, ссылки на переменные; без id и координат). Для git diff.
-- `scripts/` — `build-tokens.mjs`, `figma-snapshot.mjs` (приёмник), `figma-extract.plugin.js` (код, выполняемый в Figma).
+## Layout of the repo
+- `design/tokens.json` — tokens from Figma Variables and text styles (source of truth for CSS).
+- `design/figma.json` — snapshot of page v2 (names, order, texts, variants, variable references; no ids or coordinates). Meant for `git diff`.
+- `scripts/` — `build-tokens.mjs`, `figma-snapshot.mjs` (receiver), `figma-extract.plugin.js` (code executed inside Figma).
 - `.claude/skills/` — `figma-sync`, `figma-work`.
-- Брейкпоинт адаптива: 768px (ниже — Mobile 390, выше — Desktop 1440; контент максимум 1120px).
-- Компоненты без размерных вариантов в Figma (RoleItem, ServiceCard, PostCard, DiplomaCard, FloatingContact) используют стили `Desktop/*` и на mobile — как в макете.
+- Responsive breakpoint: 768px (below = Mobile 390, above = Desktop 1440; content max width 1120px).
+- Components without size variants in Figma (RoleItem, ServiceCard, PostCard, DiplomaCard, FloatingContact) use `Desktop/*` styles on mobile too, as in the design.

@@ -1,8 +1,8 @@
 ---
-// Figma: Главная → Contacts
+// Figma: "Главная" frame → Contacts
 import SectionHeading from '../SectionHeading.astro';
 import Button from '../Button.astro';
-import { contacts, site } from '../../content/home';
+import { contacts, site, ui } from '../../content/home';
 ---
 <section class="contacts section" id="contacts">
   <div class="text">
@@ -17,7 +17,7 @@ import { contacts, site } from '../../content/home';
       <Button style="outline" href={contacts.offer.href}>{contacts.offer.label}</Button>
     </div>
   </div>
-  <img class="photo" src="/images/contact-photo.webp" alt="Ольга Аксенова" loading="lazy" />
+  <img class="photo" src="/images/contact-photo.webp" alt={ui.portraitAlt} loading="lazy" />
 </section>
 <style>
   .contacts { display: flex; flex-direction: column; gap: var(--space-32); padding-top: var(--space-24); padding-bottom: var(--layout-mobile-section-y); }

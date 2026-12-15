@@ -1,13 +1,14 @@
 ---
-// Каркас: макета списка блога нет. Используются существующие компоненты (SectionHeading, PostCard).
+// Skeleton: there is no design for the blog list. Reuses existing components (SectionHeading, PostCard).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
 import PostCard from '../../components/PostCard.astro';
 import { blogTeaser } from '../../content/home';
+import { blogPage } from '../../content/blog';
 import { getPosts } from '../../lib/posts';
 const posts = await getPosts();
 ---
-<BaseLayout title={`${blogTeaser.title} — Ольга Аксенова`}>
+<BaseLayout title={`${blogTeaser.title} ${blogPage.metaTitleSuffix}`}>
   <section class="section">
     <div class="container stack">
       <SectionHeading as="h1" title={blogTeaser.title} subtitle={blogTeaser.subtitle} />

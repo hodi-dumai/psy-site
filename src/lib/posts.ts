@@ -1,7 +1,17 @@
-// Загрузка статей блога на этапе сборки.
-// Storyblok подключён через REST (без SDK). Если нет STORYBLOK_TOKEN или запрос упал —
-// используются локальные примеры, сборка не падает.
-import { localPosts, type Post } from '../content/posts-local';
+// Loads blog posts at build time.
+// Storyblok is used through its REST API (no SDK). If STORYBLOK_TOKEN is missing or the request
+// fails, the local sample posts from src/content/blog.ts are used, so the build never breaks.
+import { localPosts } from '../content/blog';
+
+export interface Post {
+  slug: string;
+  title: string;
+  category: string;
+  cover: string;
+  excerpt?: string;
+  date?: string;
+  body: string[]; // paragraphs; Storyblok richtext is converted below
+}
 
 const token = import.meta.env.STORYBLOK_TOKEN as string | undefined;
 const version = (import.meta.env.STORYBLOK_VERSION as string | undefined) || 'published';
@@ -15,11 +25,11 @@ let cache: Post[] | undefined;
 export async function getPosts(): Promise<Post[]> {
   if (cache) return cache;
   if (!token) {
-    console.warn('[posts] STORYBLOK_TOKEN не задан — использую локальные примеры');
+    console.warn('[posts] STORYBLOK_TOKEN is not set, using local sample posts');
     return (cache = localPosts);
   }
   try {
-    // Ожидаемая модель: Content type «post» с полями title, category, cover (asset), excerpt, body (richtext).
+    // Expected model: content type "post" with fields title, category, cover (asset), excerpt, body (richtext).
     const url = `https://api.storyblok.com/v2/cdn/stories?starts_with=blog/&content_type=post&version=${version}&token=${token}&per_page=100&sort_by=first_published_at:desc`;
     const res = await fetch(url);
     if (!res.ok) throw new Error(`Storyblok ${res.status}`);
@@ -35,7 +45,7 @@ export async function getPosts(): Promise<Post[]> {
     }));
     return cache;
   } catch (e) {
-    console.warn('[posts] Storyblok недоступен, использую локальные примеры:', (e as Error).message);
+    console.warn('[posts] Storyblok is unavailable, using local sample posts:', (e as Error).message);
     return (cache = localPosts);
   }
 }

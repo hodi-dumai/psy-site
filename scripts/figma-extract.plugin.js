@@ -1,11 +1,11 @@
-// Выполняется ВНУТРИ Figma (через figma-console: figma_execute, code = содержимое этого файла).
-// Только читает документ и POST-ит очищенное дерево на localhost:9232, где его ждёт
-// `npm run figma:snapshot`. Ничего в Figma не меняет.
+// Runs INSIDE Figma (via figma-console: figma_execute, code = the contents of this file).
+// Only reads the document and POSTs the cleaned tree to localhost:9232, where
+// `npm run figma:snapshot` is waiting. Changes nothing in Figma.
 const PAGE_NAME = 'v2';
-const PORT = 9232; // в списке allowedDomains плагина figma-console (9224–9232)
+const PORT = 9232; // listed in the figma-console plugin allowedDomains (9224–9232)
 
 const page = figma.root.children.find((p) => p.name === PAGE_NAME);
-if (!page) throw new Error('Страница ' + PAGE_NAME + ' не найдена');
+if (!page) throw new Error('Page ' + PAGE_NAME + ' not found');
 await page.loadAsync();
 
 const varCache = new Map();
