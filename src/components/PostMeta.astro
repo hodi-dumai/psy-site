@@ -1,0 +1,18 @@
+---
+// Figma: PostMeta (Tags + "date · reading time"), shown under a post card on the blog list.
+import TagBadge from './TagBadge.astro';
+import { metaLine, type Post } from '../lib/post-model';
+import { blogPage } from '../content/blog';
+interface Props { post: Pick<Post, 'tags' | 'date' | 'readingTime'> }
+const { post } = Astro.props;
+---
+<div class="post-meta">
+  {post.tags.length > 0 && (
+    <ul class="tags" aria-label={blogPage.tagsLabel}>{post.tags.map((t) => <li><TagBadge color={t.color}>{t.label}</TagBadge></li>)}</ul>
+  )}
+  <p class="text-desktop-small">{metaLine(post)}</p>
+</div>
+<style>
+  .post-meta { display: flex; flex-direction: column; gap: var(--space-12); color: var(--color-text); }
+  .tags { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+</style>

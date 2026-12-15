@@ -1,0 +1,48 @@
+---
+// Article preview (drafts, unpublished and hidden posts). A static page: Netlify serves it for
+// /blog/preview/* with status 200 (see netlify.toml), and the script below fetches the story from the
+// Storyblok API in the browser with the preview token from the link. Never indexed.
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { previewPage } from '../../../content/blog';
+---
+<BaseLayout title={previewPage.metaTitle} noindex>
+  <p class="preview-banner t-small" id="preview-banner" hidden></p>
+  <article class="article-section">
+    <div class="article-column" id="preview-root"><p class="preview-status t-lead">{previewPage.loading}</p></div>
+  </article>
+</BaseLayout>
+<script>
+  import { storyToPost } from '../../../lib/post-model';
+  import { articleHtml } from '../../../lib/article-html';
+  import { previewPage } from '../../../content/blog';
+
+  const root = document.getElementById('preview-root')!;
+  const banner = document.getElementById('preview-banner')!;
+  const show = (message: string) => { root.innerHTML = `<p class="preview-status t-lead"></p>`; root.firstElementChild!.textContent = message; };
+
+  // Id: /blog/preview/<id>, ?id=<id> or ?_storyblok=<id> (sent by the Storyblok Visual Editor). Token: ?token=<preview token>.
+  const params = new URLSearchParams(location.search);
+  const pathId = location.pathname.split('/').filter(Boolean)[2];
+  const id = pathId || params.get('id') || params.get('_storyblok');
+  const token = params.get('token');
+
+  async function run() {
+    if (!id || !token) return show(previewPage.missingParams);
+    try {
+      const res = await fetch(`https://api.storyblok.com/v2/cdn/stories/${encodeURIComponent(id)}?version=draft&token=${encodeURIComponent(token)}`);
+      if (res.status === 401) return show(previewPage.unauthorized);
+      if (res.status === 404) return show(previewPage.notFound);
+      if (!res.ok) throw new Error(String(res.status));
+      const { story } = await res.json();
+      if (story?.content?.component !== 'post') return show(previewPage.notFound);
+      const post = storyToPost(story);
+      root.innerHTML = articleHtml(post);
+      document.title = `${post.title} — ${previewPage.metaTitle}`;
+      banner.textContent = post.hidden ? `${previewPage.banner} ${previewPage.hiddenBanner}` : previewPage.banner;
+      banner.hidden = false;
+    } catch {
+      show(previewPage.failed);
+    }
+  }
+  run();
+</script>

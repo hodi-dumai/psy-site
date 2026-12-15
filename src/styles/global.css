@@ -1,4 +1,5 @@
 @import './tokens.css';
+@import './blog.css';
 
 @font-face { font-family: 'Vend Sans'; font-weight: 600; font-style: normal; font-display: swap;
   src: url('/fonts/vend-sans-latin-600-normal.woff2') format('woff2');

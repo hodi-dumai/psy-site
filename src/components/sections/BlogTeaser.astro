@@ -8,6 +8,7 @@ import { blogTeaser } from '../../content/home';
 import { getPosts } from '../../lib/posts';
 const posts = (await getPosts()).slice(0, 2);
 ---
+{posts.length > 0 && (
 <section class="blog-teaser section" id="blog">
   <div class="container stack">
     <div class="header">
@@ -28,6 +29,7 @@ const posts = (await getPosts()).slice(0, 2);
     </a>
   </div>
 </section>
+)}
 <style>
   .blog-teaser { background: var(--color-surface); }
   .stack { display: flex; flex-direction: column; gap: var(--space-48); }

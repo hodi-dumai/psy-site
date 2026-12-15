@@ -1,0 +1,68 @@
+/* Blog: tag badges, post meta and the article page (list + article + preview share these classes).
+   No Figma component library for these: they follow the Blog-* / Article-* frames on page v2. */
+
+/* TagBadge (Color=Dark | Accent | Brown | Soft | Outline) */
+.tag-badge { display: inline-flex; padding: var(--space-4) var(--space-12); border: 1px solid transparent; border-radius: var(--radius-pill); }
+.tag-badge--dark { background: var(--color-dark); border-color: var(--color-dark); color: var(--color-on-dark); }
+.tag-badge--accent { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-dark); }
+.tag-badge--brown { background: var(--color-text); border-color: var(--color-text); color: var(--color-on-dark); }
+.tag-badge--soft { background: var(--color-surface); border-color: var(--color-line); color: var(--color-text); }
+.tag-badge--outline { border-color: var(--color-accent); color: var(--color-accent); }
+
+/* Article column */
+.article-section { padding: var(--space-32) var(--layout-mobile-page-x) var(--space-24); }
+.article-column { display: flex; flex-direction: column; gap: var(--space-24); max-width: 720px; margin-inline: auto; }
+.article-header { display: flex; flex-direction: column; gap: var(--space-16); }
+.article-back, .article-title { color: var(--color-accent); }
+.article-tags { display: flex; flex-wrap: wrap; gap: var(--space-8); }
+.article-meta { color: var(--color-text); }
+.article-cover { width: 100%; aspect-ratio: 350 / 260; object-fit: cover; border-radius: var(--radius-l); }
+
+/* Rich text of the article */
+.prose { display: flex; flex-direction: column; gap: var(--space-16); color: var(--color-text); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+.prose > p:first-child { font-size: 18px; line-height: 1.5; }
+.prose h2, .prose h3, .prose h4 { color: var(--color-accent); font-family: var(--font-display); font-weight: 600; font-size: 22px; line-height: 1.25; }
+.prose a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
+.prose ol, .prose pre { margin: 0; }
+.prose code, .prose pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.prose ul, .prose ol { display: flex; flex-direction: column; gap: var(--space-8); padding-left: var(--space-24); }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li > p { display: inline; }
+.prose blockquote { margin: 0; padding: var(--space-4) 0 var(--space-4) var(--space-24); border-left: 3px solid var(--color-accent); color: var(--color-accent); font-size: 18px; line-height: 1.5; }
+.prose code { padding: 1px 6px; background: var(--color-surface); border-radius: var(--radius-s); font-size: .92em; }
+.prose pre { overflow-x: auto; padding: var(--space-16); background: var(--color-surface); border-radius: var(--radius-m); }
+.prose pre code { padding: 0; background: none; }
+.prose hr { border: 0; border-top: 1px solid var(--color-line); width: 100%; }
+.prose figure { display: flex; flex-direction: column; gap: var(--space-8); margin: 0; }
+.prose figure img { width: auto; max-width: 100%; max-height: 560px; margin-inline: auto; border-radius: var(--radius-l); }
+.prose figcaption { color: var(--color-text); }
+.prose-video__frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius-l); background: var(--color-dark); }
+.prose-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Related posts ("Читайте также") */
+.related { padding: 0 var(--layout-mobile-page-x) var(--space-64); }
+.related__inner { display: flex; flex-direction: column; gap: var(--space-24); max-width: 720px; margin-inline: auto; }
+.related__items { display: flex; flex-direction: column; gap: var(--space-32); }
+.related__title { color: var(--color-accent); }
+
+/* Preview page */
+.preview-banner { padding: var(--space-8) var(--layout-mobile-page-x); background: var(--color-dark); color: var(--color-on-dark); text-align: center; }
+.preview-status { color: var(--color-accent); }
+
+@media (min-width: 768px) {
+  .article-section { padding: var(--space-64) var(--space-32) var(--space-96); }
+  .article-column { gap: var(--space-32); }
+  .article-cover { aspect-ratio: 3 / 2; }
+  .prose { gap: 20px; font-size: 17px; }
+  .prose > p:first-child, .prose blockquote { font-size: 20px; }
+  .prose h2, .prose h3, .prose h4 { font-size: 26px; }
+  .related { padding: var(--layout-desktop-section-y) var(--space-32); background: var(--color-surface); }
+  .related__inner { gap: var(--space-32); max-width: 1120px; }
+  .related__items { flex-direction: row; flex-wrap: wrap; gap: var(--space-32); }
+  .related__items > * { width: 352px; }
+  .preview-banner { padding-inline: var(--layout-desktop-page-x); }
+}
+@media (min-width: 1440px) {
+  .article-section, .related { padding-inline: var(--layout-desktop-page-x); }
+}

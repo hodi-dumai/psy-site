@@ -1,34 +1,28 @@
 ---
-// Skeleton: there is no design for the article page. Title + cover + paragraphs.
+// Figma: Article-Desktop-1440 / Article-Mobile-390. The markup comes from articleHtml(), shared with /blog/preview.
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getPosts } from '../../lib/posts';
+import PostListItem from '../../components/PostListItem.astro';
+import { getPosts, getRelatedPosts } from '../../lib/posts';
+import { articleHtml } from '../../lib/article-html';
 import { blogPage } from '../../content/blog';
-import TagBadge from '../../components/TagBadge.astro';
 export async function getStaticPaths() {
   const posts = await getPosts();
   return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
 }
 const { post } = Astro.props;
+const related = await getRelatedPosts(post);
 ---
-<BaseLayout title={`${post.title} ${blogPage.metaTitleSuffix}`} description={post.excerpt}>
-  <article class="section">
-    <div class="article">
-      <a class="back t-label" href="/blog">{blogPage.backLink}</a>
-      <h1 class="t-h2">{post.title}</h1>
-      {post.tags.length > 0 && (
-        <ul class="tags" aria-label={blogPage.tagsLabel}>
-          {post.tags.map((tag) => <li><TagBadge color={tag.color}>{tag.label}</TagBadge></li>)}
-        </ul>
-      )}
-      {post.cover && <img src={post.cover} alt="" />}
-      <div class="body t-body">{post.body.map((p) => <p>{p}</p>)}</div>
-    </div>
+<BaseLayout title={`${post.title} ${blogPage.metaTitleSuffix}`} description={post.excerpt} image={post.cover} ogType="article">
+  <article class="article-section">
+    <div class="article-column"><Fragment set:html={articleHtml(post)} /></div>
   </article>
+  {related.length > 0 && (
+    <section class="related">
+      <div class="related__inner">
+        <h2 class="related__title text-mobile-h3 only-mobile">{blogPage.relatedTitle}</h2>
+        <h2 class="related__title text-desktop-h2 only-desktop">{blogPage.relatedTitle}</h2>
+        <div class="related__items">{related.map((p) => <PostListItem post={p} />)}</div>
+      </div>
+    </section>
+  )}
 </BaseLayout>
-<style>
-  .article { max-width: 720px; margin-inline: auto; display: flex; flex-direction: column; gap: var(--space-24); }
-  h1, .back { color: var(--color-accent); }
-  .tags { display: flex; flex-wrap: wrap; gap: var(--space-8); }
-  img { width: 100%; max-height: 480px; object-fit: cover; border-radius: var(--radius-m); }
-  .body { display: flex; flex-direction: column; gap: var(--space-16); }
-</style>
