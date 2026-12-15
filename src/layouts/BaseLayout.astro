@@ -2,8 +2,7 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import FloatingContact from '../components/FloatingContact.astro';
-import { site, floatingContact } from '../content/home';
+import { site } from '../content/home';
 interface Props { title?: string; description?: string }
 const { title = site.title, description = site.description } = Astro.props;
 ---
@@ -21,6 +20,5 @@ const { title = site.title, description = site.description } = Astro.props;
     <Header />
     <main><slot /></main>
     <Footer />
-    <FloatingContact {...floatingContact} />
   </body>
 </html>

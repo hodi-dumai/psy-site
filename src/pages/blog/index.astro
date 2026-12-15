@@ -13,7 +13,7 @@ const posts = await getPosts();
     <div class="container stack">
       <SectionHeading as="h1" title={blogTeaser.title} subtitle={blogTeaser.subtitle} />
       <div class="grid">
-        {posts.map((p) => <PostCard title={p.title} category={p.category} cover={p.cover} href={`/blog/${p.slug}`} />)}
+        {posts.map((p) => <PostCard title={p.title} tags={p.tags} cover={p.cover} href={`/blog/${p.slug}`} />)}
       </div>
     </div>
   </section>

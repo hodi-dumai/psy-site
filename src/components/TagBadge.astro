@@ -1,0 +1,16 @@
+---
+// No Figma counterpart yet (the article page has no design). Visually follows the badge used in
+// DiplomaCard (Size=Featured). Colors combine existing Figma tokens only; see src/lib/tags.ts.
+import type { TagColor } from '../lib/tags';
+interface Props { color: TagColor }
+const { color } = Astro.props;
+---
+<span class:list={['tag-badge', `tag-badge--${color}`, 'text-desktop-label']}><slot /></span>
+<style>
+  .tag-badge { display: inline-flex; padding: var(--space-4) var(--space-12); border: 1px solid transparent; border-radius: var(--radius-pill); }
+  .tag-badge--dark { background: var(--color-dark); color: var(--color-on-dark); }
+  .tag-badge--accent { background: var(--color-accent); color: var(--color-on-dark); }
+  .tag-badge--brown { background: var(--color-text); color: var(--color-on-dark); }
+  .tag-badge--soft { background: var(--color-surface); border-color: var(--color-line); color: var(--color-text); }
+  .tag-badge--outline { border-color: var(--color-accent); color: var(--color-accent); }
+</style>

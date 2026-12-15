@@ -1,18 +1,20 @@
 // Blog-only frontend texts (Russian is fine here) plus local sample posts.
 // The blog list title/subtitle come from blogTeaser in home.ts (single source).
 // The sample posts are used while Storyblok is not configured (no STORYBLOK_TOKEN).
-import type { Post } from '../lib/posts';
+import type { RawPost } from '../lib/posts';
 
 export const blogPage = {
   metaTitleSuffix: '— Ольга Аксенова',
   backLink: '← Все материалы',
+  tagsLabel: 'Теги',
 };
 
-export const localPosts: Post[] = [
+// Tags: plain labels (max 5) get a color from the approved palette by position; use { label, color } to set one explicitly.
+export const localPosts: RawPost[] = [
   {
     slug: 'prazdnik-svoimi-rukami',
     title: 'Праздник своими руками',
-    category: 'Видео с рекомендациями',
+    tags: ['Видео с рекомендациями', { label: 'Забота о себе', color: 'outline' }],
     cover: '/images/post-1.webp',
     excerpt: 'Пример статьи-заглушки: как устроить себе маленький праздник без повода.',
     date: '2026-12-01',
@@ -21,7 +23,7 @@ export const localPosts: Post[] = [
   {
     slug: 'kak-navesti-poryadok-v-golove',
     title: 'Как навести порядок в голове',
-    category: 'Пошаговая инструкция',
+    tags: ['Пошаговая инструкция'],
     cover: '/images/post-2.webp',
     excerpt: 'Пример статьи-заглушки: пошаговая инструкция.',
     date: '2026-11-20',
