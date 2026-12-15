@@ -1,0 +1,36 @@
+---
+// Figma: Home frame → Education (desktop: Featured + DiplomaGrid; mobile: DiplomaCarousel)
+import SectionHeading from '../SectionHeading.astro';
+import DiplomaCard from '../DiplomaCard.astro';
+import DiplomaCarousel from '../DiplomaCarousel.astro';
+import { education } from '../../content/home';
+const [featured, ...rest] = education.diplomas;
+---
+<section class="education section" id="education">
+  <div class="container stack">
+    <div class="header">
+      <img class="book" src="/images/book.webp" alt="" width="200" height="166" loading="lazy" />
+      <SectionHeading title={education.title} subtitle={education.subtitle} />
+    </div>
+    <div class="only-mobile"><DiplomaCarousel items={education.diplomas} /></div>
+    <div class="only-desktop content">
+      <DiplomaCard size="featured" {...featured} />
+      <div class="grid">{rest.map((d) => <DiplomaCard size="default" {...d} />)}</div>
+    </div>
+  </div>
+</section>
+<style>
+  .education { padding-top: var(--space-24); padding-bottom: var(--layout-mobile-section-y); }
+  .stack { display: flex; flex-direction: column; gap: var(--space-48); }
+  .header { display: flex; flex-direction: column; gap: 20px; }
+  .book { width: 140px; height: auto; aspect-ratio: 200 / 166; align-self: flex-start; margin-inline: auto; }
+  @media (min-width: 768px) {
+    .education { padding-block: var(--space-96); }
+    .header { flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: var(--space-32); }
+    .header > :global(.section-heading) { flex: 1; }
+    .book { width: 200px; margin: 0; }
+    .content { display: flex !important; align-items: center; gap: var(--space-32); }
+    .content > :global(.diploma-card--featured) { flex: 0 0 480px; }
+    .grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-32); align-items: start; }
+  }
+</style>

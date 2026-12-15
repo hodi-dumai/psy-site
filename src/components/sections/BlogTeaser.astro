@@ -1,0 +1,44 @@
+---
+// Figma: Home frame → BlogTeaser (desktop: Posts + AllPostsCTA; mobile: PostCarousel + AllPostsCTA)
+import SectionHeading from '../SectionHeading.astro';
+import Button from '../Button.astro';
+import PostCard from '../PostCard.astro';
+import PostCarousel from '../PostCarousel.astro';
+import { blogTeaser } from '../../content/home';
+import { getPosts } from '../../lib/posts';
+const posts = (await getPosts()).slice(0, 2);
+---
+<section class="blog-teaser section" id="blog">
+  <div class="container stack">
+    <div class="header">
+      <SectionHeading title={blogTeaser.title} subtitle={blogTeaser.subtitle} />
+      <div class="only-mobile"><Button style="outline" fullWidth href="/blog">{blogTeaser.allLabel}</Button></div>
+    </div>
+    <div class="only-mobile"><PostCarousel posts={posts} /></div>
+    <div class="posts only-desktop">
+      {posts.map((p) => <PostCard title={p.title} category={p.category} cover={p.cover} href={`/blog/${p.slug}`} />)}
+      <a class="cta" href="/blog">
+        <img src="/images/headphones.svg" alt="" width="180" height="172" loading="lazy" />
+        <span class="oval t-h3">{blogTeaser.ctaLabel}</span>
+      </a>
+    </div>
+    <a class="cta only-mobile" href="/blog">
+      <img src="/images/headphones.svg" alt="" width="180" height="183" loading="lazy" />
+      <span class="oval t-h3">{blogTeaser.ctaLabel}</span>
+    </a>
+  </div>
+</section>
+<style>
+  .blog-teaser { background: var(--color-surface); }
+  .stack { display: flex; flex-direction: column; gap: var(--space-48); }
+  .header { display: flex; flex-direction: column; gap: 20px; }
+  .cta { display: flex; flex-direction: column; align-items: center; gap: var(--space-24); padding-inline: var(--space-16); }
+  .cta.only-mobile { display: flex; }
+  .oval { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; padding: 28px 40px; border: 1px dashed var(--color-accent); border-radius: var(--radius-pill); color: var(--color-accent); }
+  @media (min-width: 768px) {
+    .cta.only-mobile { display: none; }
+    .posts { display: grid !important; grid-template-columns: repeat(3, 1fr); gap: var(--space-32); }
+    .cta { justify-content: center; padding: 0; }
+    .oval { padding: 28px 24px; }
+  }
+</style>

@@ -1,0 +1,17 @@
+---
+// Figma: Button (Style=Dark | Accent | Outline)
+interface Props { style?: 'dark' | 'accent' | 'outline'; href?: string; fullWidth?: boolean; class?: string }
+const { style = 'dark', href, fullWidth = false, class: cls } = Astro.props;
+const Tag = href ? 'a' : 'button';
+---
+<Tag class:list={['button', `button--${style}`, { 'button--full': fullWidth }, cls]} href={href} type={href ? undefined : 'button'}><slot /></Tag>
+<style>
+  .button { display: inline-flex; align-items: center; justify-content: center; padding: var(--space-12) var(--space-32);
+    border-radius: var(--radius-pill); border: 1.5px solid transparent; font-family: var(--font-body); font-weight: 600; font-size: 15px;
+    line-height: 1.3; letter-spacing: 0.01em; white-space: nowrap; transition: opacity .15s; }
+  .button:hover { opacity: .85; }
+  .button--dark { background: var(--color-dark); color: var(--color-on-dark); }
+  .button--accent { background: var(--color-accent); color: var(--color-on-dark); }
+  .button--outline { border-color: var(--color-dark); color: var(--color-dark); padding-block: calc(var(--space-12) + 1.5px - 1.5px); }
+  .button--full { width: 100%; }
+</style>

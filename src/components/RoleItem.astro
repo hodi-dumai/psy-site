@@ -1,0 +1,13 @@
+---
+// Figma: RoleItem (Title, Description). The design uses Desktop/H3 + Desktop/Body on mobile too, so no responsive styles.
+interface Props { title: string; description: string }
+const { title, description } = Astro.props;
+---
+<div class="role-item">
+  <h3 class="text-desktop-h3">{title}</h3>
+  <p class="text-desktop-body">{description}</p>
+</div>
+<style>
+  .role-item { display: flex; flex-direction: column; gap: var(--space-8); }
+  h3 { color: var(--color-accent); }
+</style>

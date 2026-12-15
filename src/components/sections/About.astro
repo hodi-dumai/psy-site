@@ -1,0 +1,45 @@
+---
+// Figma: Home frame → About (Collage + AboutText)
+import SectionHeading from '../SectionHeading.astro';
+import RoleItem from '../RoleItem.astro';
+import { about } from '../../content/home';
+---
+<section class="about section" id="about">
+  <div class="collage">
+    <img class="megaphone" src="/images/megaphone.webp" alt="" loading="lazy" />
+    <img class="oval" src="/images/about-oval.webp" alt="" loading="lazy" />
+    {about.badges.map((b, i) => (
+      <div class:list={['badge', `badge--${i + 1}`]}>
+        <p class="t-label">{b.title}</p>
+        <p class="t-caption">{b.text}</p>
+      </div>
+    ))}
+  </div>
+  <div class="about-text">
+    <SectionHeading title={about.title} />
+    {about.roles.map((r) => <RoleItem {...r} />)}
+  </div>
+</section>
+<style>
+  .about { display: flex; flex-direction: column; gap: var(--space-32); padding-top: var(--layout-mobile-section-y); padding-bottom: var(--space-16); }
+  .collage { position: relative; width: 346px; max-width: 100%; height: 446px; margin-inline: auto; }
+  .megaphone { position: absolute; left: 0; top: 0; width: 180px; height: auto; z-index: 2; }
+  .oval { position: absolute; left: 86px; top: 58px; width: 245px; height: 360px; object-fit: cover; }
+  .badge { position: absolute; display: flex; flex-direction: column; gap: 1.44px; padding: 13px 20px; border: 0.72px solid var(--color-accent); border-radius: var(--radius-pill); background: var(--color-bg); z-index: 3; white-space: nowrap; }
+  .badge .t-label { color: var(--color-accent); }
+  .badge .t-caption { color: var(--color-text); }
+  .badge--1 { left: 0; top: 248px; }
+  .badge--2 { left: 16px; top: 330px; }
+  .about-text { display: flex; flex-direction: column; gap: var(--space-32); }
+  @media (min-width: 768px) {
+    .about { flex-direction: row; align-items: center; justify-content: center; gap: var(--space-96); padding-block: var(--space-96); }
+    .collage { width: 480px; height: 620px; margin: 0; flex: none; }
+    .megaphone { width: 250px; }
+    .oval { left: 120px; top: 80px; width: 340px; height: 500px; }
+    .badge { padding: 18px 28px; border-width: 1px; gap: 2px; }
+    .badge--1 { left: 0; top: 340px; }
+    .badge--2 { left: 24px; top: 440px; }
+    .about-text { width: 544px; flex: none; }
+    .about-text :global(h2) { max-width: 15ch; }
+  }
+</style>

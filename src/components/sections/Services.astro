@@ -1,0 +1,25 @@
+---
+// Figma: Home frame → Services
+import SectionHeading from '../SectionHeading.astro';
+import ServiceCard from '../ServiceCard.astro';
+import Button from '../Button.astro';
+import { services } from '../../content/home';
+---
+<section class="services section" id="services">
+  <div class="container stack">
+    <SectionHeading title={services.title} subtitle={services.subtitle} />
+    <div class="cards">{services.cards.map((c) => <ServiceCard {...c} />)}</div>
+    <div class="action"><Button style="dark" href={services.cta.href}>{services.cta.label}</Button></div>
+  </div>
+</section>
+<style>
+  .services { padding-bottom: var(--space-24); }
+  .stack { display: flex; flex-direction: column; gap: var(--space-48); }
+  .cards { display: flex; flex-direction: column; gap: 36px; }
+  .action { display: flex; justify-content: center; }
+  @media (min-width: 768px) {
+    .services { padding-bottom: var(--space-48); }
+    .stack { gap: 52px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-32); }
+  }
+</style>

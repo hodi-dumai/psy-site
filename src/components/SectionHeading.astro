@@ -1,0 +1,14 @@
+---
+// Figma: SectionHeading (Size=Desktop | Mobile, Show subtitle, Title, Subtitle). Size switches responsively (.t-h2 / .t-lead).
+interface Props { title: string; subtitle?: string; as?: 'h1' | 'h2'; id?: string }
+const { title, subtitle, as: Tag = 'h2', id } = Astro.props;
+---
+<div class="section-heading">
+  <Tag class="t-h2" id={id}>{title}</Tag>
+  {subtitle && <p class="t-lead">{subtitle}</p>}
+</div>
+<style>
+  .section-heading { display: flex; flex-direction: column; gap: var(--space-12); }
+  .t-h2 { color: var(--color-accent); }
+  .t-lead { color: var(--color-text); }
+</style>

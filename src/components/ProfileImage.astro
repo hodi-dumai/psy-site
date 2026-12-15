@@ -1,0 +1,8 @@
+---
+// Figma: ProfileImage (portrait in a shaped mask; the mask is baked into the image)
+import { ui } from '../content/home';
+---
+<img class="profile-image" src="/images/profile.webp" width="358" height="360" alt={ui.portraitAlt} fetchpriority="high" />
+<style>
+  .profile-image { width: 358px; max-width: 100%; height: auto; aspect-ratio: 358 / 360; }
+</style>

@@ -1,0 +1,16 @@
+---
+// Figma: ServiceCard (Title, Items, Photo). Always Desktop/* text styles, as in the design.
+interface Props { title: string; items: string[]; image: string }
+const { title, items, image } = Astro.props;
+---
+<article class="service-card">
+  <img src={image} alt="" loading="lazy" />
+  <h3 class="text-desktop-lead">{title}</h3>
+  <ul class="text-desktop-body">{items.map((i) => <li>— {i}</li>)}</ul>
+</article>
+<style>
+  .service-card { display: flex; flex-direction: column; gap: var(--space-16); }
+  img { width: 100%; aspect-ratio: 352 / 220; object-fit: cover; border-radius: 50%; }
+  h3 { color: var(--color-accent); font-family: var(--font-body); font-weight: 600; }
+  ul { color: var(--color-text); }
+</style>

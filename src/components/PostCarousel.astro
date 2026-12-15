@@ -1,0 +1,23 @@
+---
+// Figma: PostCarousel (Track of PostCard + CarouselControls) — mobile version of the blog section
+import PostCard from './PostCard.astro';
+import CarouselControls from './CarouselControls.astro';
+interface Props { posts: { slug: string; title: string; category?: string; cover: string }[] }
+const { posts } = Astro.props;
+---
+<div class="carousel" data-carousel>
+  <div class="track" data-carousel-track>
+    {posts.map((p) => <div class="slide"><PostCard title={p.title} category={p.category} cover={p.cover} href={`/blog/${p.slug}`} /></div>)}
+  </div>
+  <CarouselControls count={posts.length} />
+</div>
+<script>
+  import { initCarousels } from './carousel';
+  initCarousels();
+</script>
+<style>
+  .carousel { display: flex; flex-direction: column; gap: var(--space-24); }
+  .track { display: flex; gap: var(--space-16); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--layout-mobile-page-x)); padding-inline: var(--layout-mobile-page-x); scroll-padding-inline: var(--layout-mobile-page-x); }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 300px; scroll-snap-align: start; }
+</style>
