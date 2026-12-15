@@ -23,6 +23,8 @@
 .prose > p:first-child { font-size: 18px; line-height: 1.5; }
 .prose h2, .prose h3, .prose h4 { color: var(--color-accent); font-family: var(--font-display); font-weight: 600; font-size: 22px; line-height: 1.25; }
 .prose a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
+.prose ol, .prose pre { margin: 0; }
+.prose code, .prose pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 .prose ul, .prose ol { display: flex; flex-direction: column; gap: var(--space-8); padding-left: var(--space-24); }
 .prose ul { list-style: disc; }
 .prose ol { list-style: decimal; }
@@ -33,7 +35,7 @@
 .prose pre code { padding: 0; background: none; }
 .prose hr { border: 0; border-top: 1px solid var(--color-line); width: 100%; }
 .prose figure { display: flex; flex-direction: column; gap: var(--space-8); margin: 0; }
-.prose figure img { width: 100%; border-radius: var(--radius-l); }
+.prose figure img { width: auto; max-width: 100%; max-height: 560px; margin-inline: auto; border-radius: var(--radius-l); }
 .prose figcaption { color: var(--color-text); }
 .prose-video__frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius-l); background: var(--color-dark); }
 .prose-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
