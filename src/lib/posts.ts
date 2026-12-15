@@ -1,61 +1,48 @@
 // Loads blog posts at build time.
-// Storyblok is used through its REST API (no SDK). If STORYBLOK_TOKEN is missing or the request
-// fails, the local sample posts from src/content/blog.ts are used, so the build never breaks.
+// Storyblok is used through its REST API (no SDK). Only published, non-hidden posts are built.
+// Without STORYBLOK_ACCESS_TOKEN (or if the request fails) the local samples from src/content/blog.ts
+// are used, so the build never breaks. Unpublished posts are viewed on /blog/preview instead.
 import { localPosts } from '../content/blog';
-import { isTagColor, resolveTags, type Tag, type TagInput } from './tags';
+import { finalizePost, storyToPost, type Post } from './post-model';
 
-export interface Post {
-  slug: string;
-  title: string;
-  tags: Tag[]; // resolved: at most MAX_TAGS, every tag has a color
-  cover: string;
-  excerpt?: string;
-  date?: string;
-  body: string[]; // paragraphs; Storyblok richtext is converted below
-}
+export type { Post } from './post-model';
 
-/** A post as written in the data: tags are plain labels or labels with an optional explicit color. */
-export type RawPost = Omit<Post, 'tags'> & { tags: TagInput[] };
-
-const token = import.meta.env.STORYBLOK_TOKEN as string | undefined;
+const token = import.meta.env.STORYBLOK_ACCESS_TOKEN as string | undefined;
 const version = (import.meta.env.STORYBLOK_VERSION as string | undefined) || 'published';
 
-type RichText = { type: string; text?: string; content?: RichText[] };
-const richToParagraphs = (doc?: RichText): string[] =>
-  (doc?.content ?? []).map((n) => (n.content ?? []).map((c) => c.text ?? '').join('')).filter(Boolean);
+const byDateDesc = (a: Post, b: Post) => (b.date ?? '').localeCompare(a.date ?? '');
+const visible = (posts: Post[]) => posts.filter((p) => !p.hidden).sort(byDateDesc);
 
 let cache: Post[] | undefined;
 
 export async function getPosts(): Promise<Post[]> {
   if (cache) return cache;
+  const local = () => visible(localPosts.map(finalizePost));
   if (!token) {
-    console.warn('[posts] STORYBLOK_TOKEN is not set, using local sample posts');
-    return (cache = localPosts.map((p) => ({ ...p, tags: resolveTags(p.tags) })));
+    console.warn('[posts] STORYBLOK_ACCESS_TOKEN is not set, using local sample posts');
+    return (cache = local());
   }
   try {
-    // Expected model: content type "post" with fields title, tags (list of strings, max 5), optional tag_colors
-    // (list of palette color names aligned with tags; empty = automatic), cover (asset), excerpt, body (richtext).
-    const url = `https://api.storyblok.com/v2/cdn/stories?starts_with=blog/&content_type=post&version=${version}&token=${token}&per_page=100&sort_by=first_published_at:desc`;
+    // Content type "post" inside the "blog" folder; see README for the model.
+    const url = `https://api.storyblok.com/v2/cdn/stories?starts_with=blog/&content_type=post&version=${version}&token=${token}&per_page=100`;
     const res = await fetch(url);
     if (!res.ok) throw new Error(`Storyblok ${res.status}`);
     const { stories } = (await res.json()) as { stories: any[] };
-    cache = stories.map((s) => ({
-      slug: s.slug,
-      title: s.content.title ?? s.name,
-      tags: resolveTags(
-        ((s.content.tags ?? []) as string[]).map((label, i) => {
-          const color = (s.content.tag_colors ?? [])[i];
-          return isTagColor(color) ? { label, color } : label;
-        }),
-      ),
-      cover: s.content.cover?.filename ?? '',
-      excerpt: s.content.excerpt,
-      date: s.first_published_at,
-      body: richToParagraphs(s.content.body),
-    }));
-    return cache;
+    return (cache = visible(stories.map(storyToPost)));
   } catch (e) {
     console.warn('[posts] Storyblok is unavailable, using local sample posts:', (e as Error).message);
-    return (cache = localPosts.map((p) => ({ ...p, tags: resolveTags(p.tags) })));
+    return (cache = local());
   }
+}
+
+/** "Read also": posts sharing the most tags first, topped up with the newest posts; never the post itself. */
+export async function getRelatedPosts(post: Post, limit = 2): Promise<Post[]> {
+  const labels = new Set(post.tags.map((t) => t.label));
+  const score = (p: Post) => p.tags.filter((t) => labels.has(t.label)).length;
+  const others = (await getPosts()).filter((p) => p.id !== post.id);
+  return others
+    .map((p, i) => ({ p, i, s: score(p) }))
+    .sort((a, b) => b.s - a.s || a.i - b.i) // others is already newest-first
+    .slice(0, limit)
+    .map((x) => x.p);
 }

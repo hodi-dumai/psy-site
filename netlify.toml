@@ -4,3 +4,9 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Article preview: one static page serves /blog/preview/<id> (status 200, not a redirect).
+[[redirects]]
+  from = "/blog/preview/*"
+  to = "/blog/preview/"
+  status = 200

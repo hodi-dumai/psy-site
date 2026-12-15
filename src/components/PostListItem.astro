@@ -1,0 +1,15 @@
+---
+// Figma: PostListItem (PostCard + PostMeta), the item of the blog list and of "Read also".
+import PostCard from './PostCard.astro';
+import PostMeta from './PostMeta.astro';
+import type { Post } from '../lib/post-model';
+interface Props { post: Post }
+const { post } = Astro.props;
+---
+<div class="post-list-item">
+  <PostCard title={post.title} cover={post.cover} href={`/blog/${post.slug}`} />
+  <PostMeta post={post} />
+</div>
+<style>
+  .post-list-item { display: flex; flex-direction: column; gap: var(--space-16); min-width: 0; }
+</style>

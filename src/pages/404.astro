@@ -1,0 +1,18 @@
+---
+// Placeholder: there is no 404 design yet. Netlify serves this page for unknown URLs.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import Button from '../components/Button.astro';
+import { notFound } from '../content/notFound';
+---
+<BaseLayout title={notFound.metaTitle} noindex>
+  <section class="section">
+    <div class="container stack">
+      <SectionHeading as="h1" title={notFound.title} subtitle={notFound.text} />
+      <div><Button style="dark" href="/">{notFound.cta}</Button></div>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .stack { display: flex; flex-direction: column; gap: var(--space-32); }
+</style>

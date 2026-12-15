@@ -162,42 +162,6 @@
         {
           "children": [
             {
-              "children": [
-                {
-                  "name": "Vector",
-                  "type": "VECTOR"
-                }
-              ],
-              "name": "icon/chat",
-              "type": "FRAME"
-            },
-            {
-              "fill": "color/on-dark",
-              "name": "Написать мне",
-              "text": "Написать мне",
-              "textStyle": "Desktop/Label",
-              "type": "TEXT"
-            }
-          ],
-          "fill": "color/accent",
-          "gap": 10,
-          "layout": "row",
-          "name": "FloatingContact",
-          "type": "COMPONENT",
-          "variables": {
-            "bottomLeftRadius": "radius/pill",
-            "bottomRightRadius": "radius/pill",
-            "paddingBottom": "space/16",
-            "paddingLeft": "space/24",
-            "paddingRight": "space/24",
-            "paddingTop": "space/16",
-            "topLeftRadius": "radius/pill",
-            "topRightRadius": "radius/pill"
-          }
-        },
-        {
-          "children": [
-            {
               "fill": "color/accent",
               "hidden": true,
               "name": "Видео с рекомендациями",
@@ -2744,47 +2708,6 @@
             "paddingRight": "layout/desktop/page-x",
             "paddingTop": "space/48"
           }
-        },
-        {
-          "children": [
-            {
-              "children": [
-                {
-                  "name": "Vector",
-                  "type": "VECTOR"
-                }
-              ],
-              "name": "icon/chat",
-              "type": "FRAME"
-            },
-            {
-              "fill": "color/on-dark",
-              "name": "Написать мне",
-              "text": "Написать мне",
-              "textStyle": "Desktop/Label",
-              "type": "TEXT"
-            }
-          ],
-          "component": "FloatingContact",
-          "fill": "color/accent",
-          "gap": 10,
-          "hidden": true,
-          "layout": "row",
-          "name": "FloatingContact (fixed)",
-          "properties": {
-            "Label": "Написать мне"
-          },
-          "type": "INSTANCE",
-          "variables": {
-            "bottomLeftRadius": "radius/pill",
-            "bottomRightRadius": "radius/pill",
-            "paddingBottom": "space/16",
-            "paddingLeft": "space/24",
-            "paddingRight": "space/24",
-            "paddingTop": "space/16",
-            "topLeftRadius": "radius/pill",
-            "topRightRadius": "radius/pill"
-          }
         }
       ],
       "fill": "color/bg",
@@ -4831,6 +4754,3803 @@
       "fill": "color/bg",
       "layout": "column",
       "name": "Menu-Mobile-390",
+      "type": "FRAME"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Label",
+                  "text": "Тег",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "fill": "color/dark",
+              "layout": "row",
+              "name": "Color=Dark",
+              "stroke": "color/dark",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/4",
+                "paddingLeft": "space/12",
+                "paddingRight": "space/12",
+                "paddingTop": "space/4",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Label",
+                  "text": "Тег",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "layout": "row",
+              "name": "Color=Outline",
+              "stroke": "color/accent",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/4",
+                "paddingLeft": "space/12",
+                "paddingRight": "space/12",
+                "paddingTop": "space/4",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Label",
+                  "text": "Тег",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "fill": "color/accent",
+              "layout": "row",
+              "name": "Color=Accent",
+              "stroke": "color/accent",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/4",
+                "paddingLeft": "space/12",
+                "paddingRight": "space/12",
+                "paddingTop": "space/4",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Label",
+                  "text": "Тег",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "fill": "color/text",
+              "layout": "row",
+              "name": "Color=Brown",
+              "stroke": "color/text",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/4",
+                "paddingLeft": "space/12",
+                "paddingRight": "space/12",
+                "paddingTop": "space/4",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/text",
+                  "name": "Label",
+                  "text": "Тег",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "fill": "color/surface",
+              "layout": "row",
+              "name": "Color=Soft",
+              "stroke": "color/line",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/4",
+                "paddingLeft": "space/12",
+                "paddingRight": "space/12",
+                "paddingTop": "space/4",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "row",
+          "name": "TagBadge",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Label",
+                      "text": "Видео с рекомендациями",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "TagBadge / Color=Dark",
+                  "fill": "color/dark",
+                  "layout": "row",
+                  "name": "TagBadge",
+                  "properties": {
+                    "Color": "Dark",
+                    "Label": "Видео с рекомендациями"
+                  },
+                  "stroke": "color/dark",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/4",
+                    "paddingLeft": "space/12",
+                    "paddingRight": "space/12",
+                    "paddingTop": "space/4",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Label",
+                      "text": "Забота о себе",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "TagBadge / Color=Outline",
+                  "layout": "row",
+                  "name": "TagBadge",
+                  "properties": {
+                    "Color": "Outline",
+                    "Label": "Забота о себе"
+                  },
+                  "stroke": "color/accent",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/4",
+                    "paddingLeft": "space/12",
+                    "paddingRight": "space/12",
+                    "paddingTop": "space/4",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "gap": 8,
+              "layout": "row",
+              "name": "Tags",
+              "type": "FRAME",
+              "variables": {
+                "counterAxisSpacing": "space/8",
+                "itemSpacing": "space/8"
+              }
+            },
+            {
+              "fill": "color/text",
+              "name": "Meta",
+              "text": "15 декабря 2026 · 5 мин чтения",
+              "textStyle": "Desktop/Small",
+              "type": "TEXT"
+            }
+          ],
+          "gap": 12,
+          "layout": "column",
+          "name": "PostMeta",
+          "type": "COMPONENT",
+          "variables": {
+            "itemSpacing": "space/12"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "hidden": true,
+                  "name": "Видео с рекомендациями",
+                  "text": "Видео с рекомендациями",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Праздник своими руками",
+                      "text": "Праздник своими руками",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "layout": "column",
+                  "name": "Cover",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/m",
+                    "bottomRightRadius": "radius/m",
+                    "paddingBottom": "space/24",
+                    "paddingLeft": "space/24",
+                    "paddingRight": "space/24",
+                    "paddingTop": "space/24",
+                    "topLeftRadius": "radius/m",
+                    "topRightRadius": "radius/m"
+                  }
+                }
+              ],
+              "component": "PostCard",
+              "gap": 12,
+              "layout": "column",
+              "name": "PostCard",
+              "properties": {
+                "Category": "Видео с рекомендациями",
+                "Title": "Праздник своими руками"
+              },
+              "type": "INSTANCE"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Label",
+                          "text": "Видео с рекомендациями",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "TagBadge / Color=Dark",
+                      "fill": "color/dark",
+                      "layout": "row",
+                      "name": "TagBadge",
+                      "properties": {
+                        "Color": "Dark",
+                        "Label": "Видео с рекомендациями"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/4",
+                        "paddingLeft": "space/12",
+                        "paddingRight": "space/12",
+                        "paddingTop": "space/4",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "name": "Label",
+                          "text": "Забота о себе",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "TagBadge / Color=Outline",
+                      "layout": "row",
+                      "name": "TagBadge",
+                      "properties": {
+                        "Color": "Outline",
+                        "Label": "Забота о себе"
+                      },
+                      "stroke": "color/accent",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/4",
+                        "paddingLeft": "space/12",
+                        "paddingRight": "space/12",
+                        "paddingTop": "space/4",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    }
+                  ],
+                  "gap": 8,
+                  "layout": "row",
+                  "name": "Tags",
+                  "type": "FRAME",
+                  "variables": {
+                    "counterAxisSpacing": "space/8",
+                    "itemSpacing": "space/8"
+                  }
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Meta",
+                  "text": "15 декабря 2026 · 5 мин чтения",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "PostMeta",
+              "gap": 12,
+              "layout": "column",
+              "name": "PostMeta",
+              "type": "INSTANCE",
+              "variables": {
+                "itemSpacing": "space/12"
+              }
+            }
+          ],
+          "gap": 16,
+          "layout": "column",
+          "name": "PostListItem",
+          "type": "COMPONENT",
+          "variables": {
+            "itemSpacing": "space/16"
+          }
+        }
+      ],
+      "name": "Blog-Components",
+      "type": "SECTION"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Ходи думай",
+              "text": "Ходи думай",
+              "textStyle": "Desktop/H3",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Обо мне",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Обо мне",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Образование",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Образование",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Блог",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Блог",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Услуги",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Услуги",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Контакты",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Контакты",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                }
+              ],
+              "gap": 8,
+              "layout": "row",
+              "name": "Nav",
+              "type": "FRAME"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Записаться",
+                  "text": "Записаться",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "Button / Style=Dark",
+              "fill": "color/dark",
+              "layout": "row",
+              "name": "Button",
+              "properties": {
+                "Label": "Записаться",
+                "Style": "Dark"
+              },
+              "type": "INSTANCE",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/12",
+                "paddingLeft": "space/32",
+                "paddingRight": "space/32",
+                "paddingTop": "space/12",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "component": "Header / Size=Desktop, State=Closed",
+          "fill": "color/bg",
+          "layout": "row",
+          "name": "Header",
+          "properties": {
+            "Size": "Desktop",
+            "State": "Closed"
+          },
+          "stroke": "color/line",
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/16",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "space/16"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Мои услуги",
+                  "text": "Блог о ментальном здоровье",
+                  "textStyle": "Desktop/H2",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Subtitle",
+                  "text": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                  "textStyle": "Desktop/Lead",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "SectionHeading / Size=Desktop",
+              "gap": 12,
+              "layout": "column",
+              "name": "SectionHeading",
+              "properties": {
+                "Show subtitle": true,
+                "Size": "Desktop",
+                "Subtitle": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                "Title": "Блог о ментальном здоровье"
+              },
+              "type": "INSTANCE"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "hidden": true,
+                              "name": "Видео с рекомендациями",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Праздник своими руками",
+                                  "text": "Праздник своими руками",
+                                  "textStyle": "Desktop/H3",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "layout": "column",
+                              "name": "Cover",
+                              "type": "FRAME",
+                              "variables": {
+                                "bottomLeftRadius": "radius/m",
+                                "bottomRightRadius": "radius/m",
+                                "paddingBottom": "space/24",
+                                "paddingLeft": "space/24",
+                                "paddingRight": "space/24",
+                                "paddingTop": "space/24",
+                                "topLeftRadius": "radius/m",
+                                "topRightRadius": "radius/m"
+                              }
+                            }
+                          ],
+                          "component": "PostCard",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostCard",
+                          "properties": {
+                            "Category": "Видео с рекомендациями",
+                            "Title": "Праздник своими руками"
+                          },
+                          "type": "INSTANCE"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Label",
+                                      "text": "Видео с рекомендациями",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Dark",
+                                  "fill": "color/dark",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Dark",
+                                    "Label": "Видео с рекомендациями"
+                                  },
+                                  "stroke": "color/dark",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/accent",
+                                      "name": "Label",
+                                      "text": "Забота о себе",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Outline",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Outline",
+                                    "Label": "Забота о себе"
+                                  },
+                                  "stroke": "color/accent",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                }
+                              ],
+                              "gap": 8,
+                              "layout": "row",
+                              "name": "Tags",
+                              "type": "FRAME",
+                              "variables": {
+                                "counterAxisSpacing": "space/8",
+                                "itemSpacing": "space/8"
+                              }
+                            },
+                            {
+                              "fill": "color/text",
+                              "name": "Meta",
+                              "text": "15 декабря 2026 · 5 мин чтения",
+                              "textStyle": "Desktop/Small",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "PostMeta",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostMeta",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/12"
+                          }
+                        }
+                      ],
+                      "component": "PostListItem",
+                      "gap": 16,
+                      "layout": "column",
+                      "name": "PostListItem",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/16"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "hidden": true,
+                              "name": "Видео с рекомендациями",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Праздник своими руками",
+                                  "text": "Праздник своими руками",
+                                  "textStyle": "Desktop/H3",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "layout": "column",
+                              "name": "Cover",
+                              "type": "FRAME",
+                              "variables": {
+                                "bottomLeftRadius": "radius/m",
+                                "bottomRightRadius": "radius/m",
+                                "paddingBottom": "space/24",
+                                "paddingLeft": "space/24",
+                                "paddingRight": "space/24",
+                                "paddingTop": "space/24",
+                                "topLeftRadius": "radius/m",
+                                "topRightRadius": "radius/m"
+                              }
+                            }
+                          ],
+                          "component": "PostCard",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostCard",
+                          "properties": {
+                            "Category": "Видео с рекомендациями",
+                            "Title": "Праздник своими руками"
+                          },
+                          "type": "INSTANCE"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Label",
+                                      "text": "Видео с рекомендациями",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Dark",
+                                  "fill": "color/dark",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Dark",
+                                    "Label": "Видео с рекомендациями"
+                                  },
+                                  "stroke": "color/dark",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/accent",
+                                      "name": "Label",
+                                      "text": "Забота о себе",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Outline",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Outline",
+                                    "Label": "Забота о себе"
+                                  },
+                                  "stroke": "color/accent",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                }
+                              ],
+                              "gap": 8,
+                              "layout": "row",
+                              "name": "Tags",
+                              "type": "FRAME",
+                              "variables": {
+                                "counterAxisSpacing": "space/8",
+                                "itemSpacing": "space/8"
+                              }
+                            },
+                            {
+                              "fill": "color/text",
+                              "name": "Meta",
+                              "text": "15 декабря 2026 · 5 мин чтения",
+                              "textStyle": "Desktop/Small",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "PostMeta",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostMeta",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/12"
+                          }
+                        }
+                      ],
+                      "component": "PostListItem",
+                      "gap": 16,
+                      "layout": "column",
+                      "name": "PostListItem",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/16"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "hidden": true,
+                              "name": "Видео с рекомендациями",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Праздник своими руками",
+                                  "text": "Праздник своими руками",
+                                  "textStyle": "Desktop/H3",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "layout": "column",
+                              "name": "Cover",
+                              "type": "FRAME",
+                              "variables": {
+                                "bottomLeftRadius": "radius/m",
+                                "bottomRightRadius": "radius/m",
+                                "paddingBottom": "space/24",
+                                "paddingLeft": "space/24",
+                                "paddingRight": "space/24",
+                                "paddingTop": "space/24",
+                                "topLeftRadius": "radius/m",
+                                "topRightRadius": "radius/m"
+                              }
+                            }
+                          ],
+                          "component": "PostCard",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostCard",
+                          "properties": {
+                            "Category": "Видео с рекомендациями",
+                            "Title": "Праздник своими руками"
+                          },
+                          "type": "INSTANCE"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Label",
+                                      "text": "Видео с рекомендациями",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Dark",
+                                  "fill": "color/dark",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Dark",
+                                    "Label": "Видео с рекомендациями"
+                                  },
+                                  "stroke": "color/dark",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/accent",
+                                      "name": "Label",
+                                      "text": "Забота о себе",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Outline",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Outline",
+                                    "Label": "Забота о себе"
+                                  },
+                                  "stroke": "color/accent",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                }
+                              ],
+                              "gap": 8,
+                              "layout": "row",
+                              "name": "Tags",
+                              "type": "FRAME",
+                              "variables": {
+                                "counterAxisSpacing": "space/8",
+                                "itemSpacing": "space/8"
+                              }
+                            },
+                            {
+                              "fill": "color/text",
+                              "name": "Meta",
+                              "text": "15 декабря 2026 · 5 мин чтения",
+                              "textStyle": "Desktop/Small",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "PostMeta",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostMeta",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/12"
+                          }
+                        }
+                      ],
+                      "component": "PostListItem",
+                      "gap": 16,
+                      "layout": "column",
+                      "name": "PostListItem",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/16"
+                      }
+                    }
+                  ],
+                  "gap": 32,
+                  "layout": "row",
+                  "name": "Row",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/32"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "hidden": true,
+                              "name": "Видео с рекомендациями",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Праздник своими руками",
+                                  "text": "Праздник своими руками",
+                                  "textStyle": "Desktop/H3",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "layout": "column",
+                              "name": "Cover",
+                              "type": "FRAME",
+                              "variables": {
+                                "bottomLeftRadius": "radius/m",
+                                "bottomRightRadius": "radius/m",
+                                "paddingBottom": "space/24",
+                                "paddingLeft": "space/24",
+                                "paddingRight": "space/24",
+                                "paddingTop": "space/24",
+                                "topLeftRadius": "radius/m",
+                                "topRightRadius": "radius/m"
+                              }
+                            }
+                          ],
+                          "component": "PostCard",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostCard",
+                          "properties": {
+                            "Category": "Видео с рекомендациями",
+                            "Title": "Праздник своими руками"
+                          },
+                          "type": "INSTANCE"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Label",
+                                      "text": "Видео с рекомендациями",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Dark",
+                                  "fill": "color/dark",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Dark",
+                                    "Label": "Видео с рекомендациями"
+                                  },
+                                  "stroke": "color/dark",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/accent",
+                                      "name": "Label",
+                                      "text": "Забота о себе",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Outline",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Outline",
+                                    "Label": "Забота о себе"
+                                  },
+                                  "stroke": "color/accent",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                }
+                              ],
+                              "gap": 8,
+                              "layout": "row",
+                              "name": "Tags",
+                              "type": "FRAME",
+                              "variables": {
+                                "counterAxisSpacing": "space/8",
+                                "itemSpacing": "space/8"
+                              }
+                            },
+                            {
+                              "fill": "color/text",
+                              "name": "Meta",
+                              "text": "15 декабря 2026 · 5 мин чтения",
+                              "textStyle": "Desktop/Small",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "PostMeta",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostMeta",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/12"
+                          }
+                        }
+                      ],
+                      "component": "PostListItem",
+                      "gap": 16,
+                      "layout": "column",
+                      "name": "PostListItem",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/16"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "hidden": true,
+                              "name": "Видео с рекомендациями",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Праздник своими руками",
+                                  "text": "Праздник своими руками",
+                                  "textStyle": "Desktop/H3",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "layout": "column",
+                              "name": "Cover",
+                              "type": "FRAME",
+                              "variables": {
+                                "bottomLeftRadius": "radius/m",
+                                "bottomRightRadius": "radius/m",
+                                "paddingBottom": "space/24",
+                                "paddingLeft": "space/24",
+                                "paddingRight": "space/24",
+                                "paddingTop": "space/24",
+                                "topLeftRadius": "radius/m",
+                                "topRightRadius": "radius/m"
+                              }
+                            }
+                          ],
+                          "component": "PostCard",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostCard",
+                          "properties": {
+                            "Category": "Видео с рекомендациями",
+                            "Title": "Праздник своими руками"
+                          },
+                          "type": "INSTANCE"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Label",
+                                      "text": "Видео с рекомендациями",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Dark",
+                                  "fill": "color/dark",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Dark",
+                                    "Label": "Видео с рекомендациями"
+                                  },
+                                  "stroke": "color/dark",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/accent",
+                                      "name": "Label",
+                                      "text": "Забота о себе",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Outline",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Outline",
+                                    "Label": "Забота о себе"
+                                  },
+                                  "stroke": "color/accent",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                }
+                              ],
+                              "gap": 8,
+                              "layout": "row",
+                              "name": "Tags",
+                              "type": "FRAME",
+                              "variables": {
+                                "counterAxisSpacing": "space/8",
+                                "itemSpacing": "space/8"
+                              }
+                            },
+                            {
+                              "fill": "color/text",
+                              "name": "Meta",
+                              "text": "15 декабря 2026 · 5 мин чтения",
+                              "textStyle": "Desktop/Small",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "PostMeta",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostMeta",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/12"
+                          }
+                        }
+                      ],
+                      "component": "PostListItem",
+                      "gap": 16,
+                      "layout": "column",
+                      "name": "PostListItem",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/16"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "hidden": true,
+                              "name": "Видео с рекомендациями",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Праздник своими руками",
+                                  "text": "Праздник своими руками",
+                                  "textStyle": "Desktop/H3",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "layout": "column",
+                              "name": "Cover",
+                              "type": "FRAME",
+                              "variables": {
+                                "bottomLeftRadius": "radius/m",
+                                "bottomRightRadius": "radius/m",
+                                "paddingBottom": "space/24",
+                                "paddingLeft": "space/24",
+                                "paddingRight": "space/24",
+                                "paddingTop": "space/24",
+                                "topLeftRadius": "radius/m",
+                                "topRightRadius": "radius/m"
+                              }
+                            }
+                          ],
+                          "component": "PostCard",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostCard",
+                          "properties": {
+                            "Category": "Видео с рекомендациями",
+                            "Title": "Праздник своими руками"
+                          },
+                          "type": "INSTANCE"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Label",
+                                      "text": "Видео с рекомендациями",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Dark",
+                                  "fill": "color/dark",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Dark",
+                                    "Label": "Видео с рекомендациями"
+                                  },
+                                  "stroke": "color/dark",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/accent",
+                                      "name": "Label",
+                                      "text": "Забота о себе",
+                                      "textStyle": "Desktop/Label",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "component": "TagBadge / Color=Outline",
+                                  "layout": "row",
+                                  "name": "TagBadge",
+                                  "properties": {
+                                    "Color": "Outline",
+                                    "Label": "Забота о себе"
+                                  },
+                                  "stroke": "color/accent",
+                                  "type": "INSTANCE",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/pill",
+                                    "bottomRightRadius": "radius/pill",
+                                    "paddingBottom": "space/4",
+                                    "paddingLeft": "space/12",
+                                    "paddingRight": "space/12",
+                                    "paddingTop": "space/4",
+                                    "topLeftRadius": "radius/pill",
+                                    "topRightRadius": "radius/pill"
+                                  }
+                                }
+                              ],
+                              "gap": 8,
+                              "layout": "row",
+                              "name": "Tags",
+                              "type": "FRAME",
+                              "variables": {
+                                "counterAxisSpacing": "space/8",
+                                "itemSpacing": "space/8"
+                              }
+                            },
+                            {
+                              "fill": "color/text",
+                              "name": "Meta",
+                              "text": "15 декабря 2026 · 5 мин чтения",
+                              "textStyle": "Desktop/Small",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "PostMeta",
+                          "gap": 12,
+                          "layout": "column",
+                          "name": "PostMeta",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/12"
+                          }
+                        }
+                      ],
+                      "component": "PostListItem",
+                      "gap": 16,
+                      "layout": "column",
+                      "name": "PostListItem",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/16"
+                      }
+                    }
+                  ],
+                  "gap": 32,
+                  "layout": "row",
+                  "name": "Row",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/32"
+                  }
+                }
+              ],
+              "gap": 48,
+              "layout": "column",
+              "name": "Grid",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/48"
+              }
+            }
+          ],
+          "gap": 48,
+          "layout": "column",
+          "name": "Posts",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/48"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Desktop/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "© 2026 Ольга Аксенова, психолог",
+                  "text": "© 2026 Ольга Аксенова, психолог",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 4,
+              "layout": "column",
+              "name": "Brand",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "INN",
+              "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+              "textStyle": "Desktop/Caption",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Telegram",
+                  "text": "Telegram",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Email",
+                  "text": "Email",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Публичная оферта",
+                  "text": "Публичная оферта",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Links",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Footer / Size=Desktop",
+          "fill": "color/dark",
+          "gap": 24,
+          "layout": "row",
+          "name": "Footer",
+          "properties": {
+            "Size": "Desktop"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/48",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "space/48"
+          }
+        }
+      ],
+      "fill": "color/bg",
+      "layout": "column",
+      "name": "Blog-Desktop-1440",
+      "type": "FRAME"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Ходи думай",
+              "text": "Ходи думай",
+              "textStyle": "Mobile/H3",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                }
+              ],
+              "name": "icon/menu",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Header / Size=Mobile, State=Closed",
+          "fill": "color/bg",
+          "layout": "row",
+          "name": "Header",
+          "properties": {
+            "Size": "Mobile",
+            "State": "Closed"
+          },
+          "stroke": "color/line",
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/16",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/16"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Мои услуги",
+                  "text": "Блог о ментальном здоровье",
+                  "textStyle": "Mobile/H2",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Subtitle",
+                  "text": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                  "textStyle": "Mobile/Lead",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "SectionHeading / Size=Mobile",
+              "gap": 12,
+              "layout": "column",
+              "name": "SectionHeading",
+              "properties": {
+                "Show subtitle": true,
+                "Size": "Mobile",
+                "Subtitle": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                "Title": "Блог о ментальном здоровье"
+              },
+              "type": "INSTANCE"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "hidden": true,
+                          "name": "Видео с рекомендациями",
+                          "text": "Видео с рекомендациями",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Праздник своими руками",
+                              "text": "Праздник своими руками",
+                              "textStyle": "Desktop/H3",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "layout": "column",
+                          "name": "Cover",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/m",
+                            "bottomRightRadius": "radius/m",
+                            "paddingBottom": "space/24",
+                            "paddingLeft": "space/24",
+                            "paddingRight": "space/24",
+                            "paddingTop": "space/24",
+                            "topLeftRadius": "radius/m",
+                            "topRightRadius": "radius/m"
+                          }
+                        }
+                      ],
+                      "component": "PostCard",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostCard",
+                      "properties": {
+                        "Category": "Видео с рекомендациями",
+                        "Title": "Праздник своими руками"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Label",
+                                  "text": "Видео с рекомендациями",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Dark",
+                              "fill": "color/dark",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Dark",
+                                "Label": "Видео с рекомендациями"
+                              },
+                              "stroke": "color/dark",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/accent",
+                                  "name": "Label",
+                                  "text": "Забота о себе",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Outline",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Outline",
+                                "Label": "Забота о себе"
+                              },
+                              "stroke": "color/accent",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            }
+                          ],
+                          "gap": 8,
+                          "layout": "row",
+                          "name": "Tags",
+                          "type": "FRAME",
+                          "variables": {
+                            "counterAxisSpacing": "space/8",
+                            "itemSpacing": "space/8"
+                          }
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Meta",
+                          "text": "15 декабря 2026 · 5 мин чтения",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "PostMeta",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostMeta",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/12"
+                      }
+                    }
+                  ],
+                  "component": "PostListItem",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "PostListItem",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "hidden": true,
+                          "name": "Видео с рекомендациями",
+                          "text": "Видео с рекомендациями",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Праздник своими руками",
+                              "text": "Праздник своими руками",
+                              "textStyle": "Desktop/H3",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "layout": "column",
+                          "name": "Cover",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/m",
+                            "bottomRightRadius": "radius/m",
+                            "paddingBottom": "space/24",
+                            "paddingLeft": "space/24",
+                            "paddingRight": "space/24",
+                            "paddingTop": "space/24",
+                            "topLeftRadius": "radius/m",
+                            "topRightRadius": "radius/m"
+                          }
+                        }
+                      ],
+                      "component": "PostCard",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostCard",
+                      "properties": {
+                        "Category": "Видео с рекомендациями",
+                        "Title": "Праздник своими руками"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Label",
+                                  "text": "Видео с рекомендациями",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Dark",
+                              "fill": "color/dark",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Dark",
+                                "Label": "Видео с рекомендациями"
+                              },
+                              "stroke": "color/dark",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/accent",
+                                  "name": "Label",
+                                  "text": "Забота о себе",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Outline",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Outline",
+                                "Label": "Забота о себе"
+                              },
+                              "stroke": "color/accent",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            }
+                          ],
+                          "gap": 8,
+                          "layout": "row",
+                          "name": "Tags",
+                          "type": "FRAME",
+                          "variables": {
+                            "counterAxisSpacing": "space/8",
+                            "itemSpacing": "space/8"
+                          }
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Meta",
+                          "text": "15 декабря 2026 · 5 мин чтения",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "PostMeta",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostMeta",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/12"
+                      }
+                    }
+                  ],
+                  "component": "PostListItem",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "PostListItem",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "hidden": true,
+                          "name": "Видео с рекомендациями",
+                          "text": "Видео с рекомендациями",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Праздник своими руками",
+                              "text": "Праздник своими руками",
+                              "textStyle": "Desktop/H3",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "layout": "column",
+                          "name": "Cover",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/m",
+                            "bottomRightRadius": "radius/m",
+                            "paddingBottom": "space/24",
+                            "paddingLeft": "space/24",
+                            "paddingRight": "space/24",
+                            "paddingTop": "space/24",
+                            "topLeftRadius": "radius/m",
+                            "topRightRadius": "radius/m"
+                          }
+                        }
+                      ],
+                      "component": "PostCard",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostCard",
+                      "properties": {
+                        "Category": "Видео с рекомендациями",
+                        "Title": "Праздник своими руками"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Label",
+                                  "text": "Видео с рекомендациями",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Dark",
+                              "fill": "color/dark",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Dark",
+                                "Label": "Видео с рекомендациями"
+                              },
+                              "stroke": "color/dark",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/accent",
+                                  "name": "Label",
+                                  "text": "Забота о себе",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Outline",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Outline",
+                                "Label": "Забота о себе"
+                              },
+                              "stroke": "color/accent",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            }
+                          ],
+                          "gap": 8,
+                          "layout": "row",
+                          "name": "Tags",
+                          "type": "FRAME",
+                          "variables": {
+                            "counterAxisSpacing": "space/8",
+                            "itemSpacing": "space/8"
+                          }
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Meta",
+                          "text": "15 декабря 2026 · 5 мин чтения",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "PostMeta",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostMeta",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/12"
+                      }
+                    }
+                  ],
+                  "component": "PostListItem",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "PostListItem",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                }
+              ],
+              "gap": 32,
+              "layout": "column",
+              "name": "Grid",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/32"
+              }
+            }
+          ],
+          "gap": 48,
+          "layout": "column",
+          "name": "Posts",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/48"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Mobile/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "© 2026 Ольга Аксенова, психолог",
+                  "text": "© 2026 Ольга Аксенова, психолог",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 4,
+              "layout": "column",
+              "name": "Brand",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "INN",
+              "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+              "textStyle": "Desktop/Caption",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Telegram",
+                  "text": "Telegram",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Email",
+                  "text": "Email",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Публичная оферта",
+                  "text": "Публичная оферта",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 12,
+              "layout": "column",
+              "name": "Links",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Footer / Size=Mobile",
+          "fill": "color/dark",
+          "gap": 24,
+          "layout": "column",
+          "name": "Footer",
+          "properties": {
+            "Size": "Mobile"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/32",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/32"
+          }
+        }
+      ],
+      "fill": "color/bg",
+      "layout": "column",
+      "name": "Blog-Mobile-390",
+      "type": "FRAME"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Ходи думай",
+              "text": "Ходи думай",
+              "textStyle": "Desktop/H3",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Обо мне",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Обо мне",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Образование",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Образование",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Блог",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Блог",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Услуги",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Услуги",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Контакты",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Контакты",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                }
+              ],
+              "gap": 8,
+              "layout": "row",
+              "name": "Nav",
+              "type": "FRAME"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Записаться",
+                  "text": "Записаться",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "Button / Style=Dark",
+              "fill": "color/dark",
+              "layout": "row",
+              "name": "Button",
+              "properties": {
+                "Label": "Записаться",
+                "Style": "Dark"
+              },
+              "type": "INSTANCE",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/12",
+                "paddingLeft": "space/32",
+                "paddingRight": "space/32",
+                "paddingTop": "space/12",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "component": "Header / Size=Desktop, State=Closed",
+          "fill": "color/bg",
+          "layout": "row",
+          "name": "Header",
+          "properties": {
+            "Size": "Desktop",
+            "State": "Closed"
+          },
+          "stroke": "color/line",
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/16",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "space/16"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "BackLink",
+                      "text": "← Все материалы",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Title",
+                      "text": "Праздник своими руками",
+                      "textStyle": "Desktop/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Label",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "TagBadge / Color=Dark",
+                          "fill": "color/dark",
+                          "layout": "row",
+                          "name": "TagBadge",
+                          "properties": {
+                            "Color": "Dark",
+                            "Label": "Видео с рекомендациями"
+                          },
+                          "stroke": "color/dark",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "paddingBottom": "space/4",
+                            "paddingLeft": "space/12",
+                            "paddingRight": "space/12",
+                            "paddingTop": "space/4",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "name": "Label",
+                              "text": "Забота о себе",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "TagBadge / Color=Outline",
+                          "layout": "row",
+                          "name": "TagBadge",
+                          "properties": {
+                            "Color": "Outline",
+                            "Label": "Забота о себе"
+                          },
+                          "stroke": "color/accent",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "paddingBottom": "space/4",
+                            "paddingLeft": "space/12",
+                            "paddingRight": "space/12",
+                            "paddingTop": "space/4",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        }
+                      ],
+                      "gap": 8,
+                      "layout": "row",
+                      "name": "Tags",
+                      "type": "FRAME",
+                      "variables": {
+                        "counterAxisSpacing": "space/8",
+                        "itemSpacing": "space/8"
+                      }
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Meta",
+                      "text": "15 декабря 2026 · 5 мин чтения",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "name": "Cover",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/l",
+                    "bottomRightRadius": "radius/l",
+                    "topLeftRadius": "radius/l",
+                    "topRightRadius": "radius/l"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Lead",
+                      "text": "Короткий вводный абзац статьи, который задаёт тему и объясняет, зачем её читать. Он набран крупнее основного текста.",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Paragraph",
+                      "text": "Основной текст статьи. Абзацы набраны обычным размером, ширина колонки ограничена, чтобы строки читались без усилий. Здесь может быть любое количество абзацев, а слова внутри абзаца можно выделять жирным или курсивом, а также делать ссылками.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Heading",
+                      "text": "Подзаголовок раздела",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Paragraph",
+                      "text": "Текст после подзаголовка. Статья может состоять из нескольких разделов с подзаголовками второго и третьего уровней.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "List",
+                      "text": "• Первый пункт маркированного списка\n• Второй пункт, чуть длиннее первого, чтобы показать перенос строки\n• Третий пункт",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "name": "QuoteText",
+                          "text": "Цитата или важная мысль, которую стоит выделить отдельно от основного текста.",
+                          "textStyle": "Desktop/Lead",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "layout": "column",
+                      "name": "Quote",
+                      "stroke": "color/accent",
+                      "type": "FRAME",
+                      "variables": {
+                        "paddingBottom": "space/4",
+                        "paddingLeft": "space/24",
+                        "paddingTop": "space/4"
+                      }
+                    },
+                    {
+                      "name": "Image",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/l",
+                        "bottomRightRadius": "radius/l",
+                        "topLeftRadius": "radius/l",
+                        "topRightRadius": "radius/l"
+                      }
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Caption",
+                      "text": "Подпись к изображению",
+                      "textStyle": "Desktop/Caption",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "name": "Ellipse",
+                          "type": "ELLIPSE"
+                        },
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Polygon",
+                          "type": "POLYGON"
+                        }
+                      ],
+                      "fill": "color/dark",
+                      "layout": "column",
+                      "name": "Video",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/l",
+                        "bottomRightRadius": "radius/l",
+                        "topLeftRadius": "radius/l",
+                        "topRightRadius": "radius/l"
+                      }
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "VideoCaption",
+                      "text": "Видео с YouTube: по ссылке, в том числе скрытое",
+                      "textStyle": "Desktop/Caption",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 20,
+                  "layout": "column",
+                  "name": "Body",
+                  "type": "FRAME"
+                }
+              ],
+              "gap": 32,
+              "layout": "column",
+              "name": "Column",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/32"
+              }
+            }
+          ],
+          "layout": "column",
+          "name": "Article",
+          "type": "FRAME"
+        },
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "RelatedTitle",
+              "text": "Читайте также",
+              "textStyle": "Desktop/H2",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "hidden": true,
+                          "name": "Видео с рекомендациями",
+                          "text": "Видео с рекомендациями",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Праздник своими руками",
+                              "text": "Праздник своими руками",
+                              "textStyle": "Desktop/H3",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "layout": "column",
+                          "name": "Cover",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/m",
+                            "bottomRightRadius": "radius/m",
+                            "paddingBottom": "space/24",
+                            "paddingLeft": "space/24",
+                            "paddingRight": "space/24",
+                            "paddingTop": "space/24",
+                            "topLeftRadius": "radius/m",
+                            "topRightRadius": "radius/m"
+                          }
+                        }
+                      ],
+                      "component": "PostCard",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostCard",
+                      "properties": {
+                        "Category": "Видео с рекомендациями",
+                        "Title": "Праздник своими руками"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Label",
+                                  "text": "Видео с рекомендациями",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Dark",
+                              "fill": "color/dark",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Dark",
+                                "Label": "Видео с рекомендациями"
+                              },
+                              "stroke": "color/dark",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/accent",
+                                  "name": "Label",
+                                  "text": "Забота о себе",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Outline",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Outline",
+                                "Label": "Забота о себе"
+                              },
+                              "stroke": "color/accent",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            }
+                          ],
+                          "gap": 8,
+                          "layout": "row",
+                          "name": "Tags",
+                          "type": "FRAME",
+                          "variables": {
+                            "counterAxisSpacing": "space/8",
+                            "itemSpacing": "space/8"
+                          }
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Meta",
+                          "text": "15 декабря 2026 · 5 мин чтения",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "PostMeta",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostMeta",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/12"
+                      }
+                    }
+                  ],
+                  "component": "PostListItem",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "PostListItem",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "hidden": true,
+                          "name": "Видео с рекомендациями",
+                          "text": "Видео с рекомендациями",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Праздник своими руками",
+                              "text": "Праздник своими руками",
+                              "textStyle": "Desktop/H3",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "layout": "column",
+                          "name": "Cover",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/m",
+                            "bottomRightRadius": "radius/m",
+                            "paddingBottom": "space/24",
+                            "paddingLeft": "space/24",
+                            "paddingRight": "space/24",
+                            "paddingTop": "space/24",
+                            "topLeftRadius": "radius/m",
+                            "topRightRadius": "radius/m"
+                          }
+                        }
+                      ],
+                      "component": "PostCard",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostCard",
+                      "properties": {
+                        "Category": "Видео с рекомендациями",
+                        "Title": "Праздник своими руками"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/on-dark",
+                                  "name": "Label",
+                                  "text": "Видео с рекомендациями",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Dark",
+                              "fill": "color/dark",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Dark",
+                                "Label": "Видео с рекомендациями"
+                              },
+                              "stroke": "color/dark",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            },
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/accent",
+                                  "name": "Label",
+                                  "text": "Забота о себе",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "TagBadge / Color=Outline",
+                              "layout": "row",
+                              "name": "TagBadge",
+                              "properties": {
+                                "Color": "Outline",
+                                "Label": "Забота о себе"
+                              },
+                              "stroke": "color/accent",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "bottomLeftRadius": "radius/pill",
+                                "bottomRightRadius": "radius/pill",
+                                "paddingBottom": "space/4",
+                                "paddingLeft": "space/12",
+                                "paddingRight": "space/12",
+                                "paddingTop": "space/4",
+                                "topLeftRadius": "radius/pill",
+                                "topRightRadius": "radius/pill"
+                              }
+                            }
+                          ],
+                          "gap": 8,
+                          "layout": "row",
+                          "name": "Tags",
+                          "type": "FRAME",
+                          "variables": {
+                            "counterAxisSpacing": "space/8",
+                            "itemSpacing": "space/8"
+                          }
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Meta",
+                          "text": "15 декабря 2026 · 5 мин чтения",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "PostMeta",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostMeta",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "itemSpacing": "space/12"
+                      }
+                    }
+                  ],
+                  "component": "PostListItem",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "PostListItem",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Items",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/32"
+              }
+            }
+          ],
+          "fill": "color/surface",
+          "gap": 32,
+          "layout": "column",
+          "name": "RelatedSection",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/32"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Desktop/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "© 2026 Ольга Аксенова, психолог",
+                  "text": "© 2026 Ольга Аксенова, психолог",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 4,
+              "layout": "column",
+              "name": "Brand",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "INN",
+              "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+              "textStyle": "Desktop/Caption",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Telegram",
+                  "text": "Telegram",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Email",
+                  "text": "Email",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Публичная оферта",
+                  "text": "Публичная оферта",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Links",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Footer / Size=Desktop",
+          "fill": "color/dark",
+          "gap": 24,
+          "layout": "row",
+          "name": "Footer",
+          "properties": {
+            "Size": "Desktop"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/48",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "space/48"
+          }
+        }
+      ],
+      "fill": "color/bg",
+      "layout": "column",
+      "name": "Article-Desktop-1440",
+      "type": "FRAME"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Ходи думай",
+              "text": "Ходи думай",
+              "textStyle": "Mobile/H3",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                }
+              ],
+              "name": "icon/menu",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Header / Size=Mobile, State=Closed",
+          "fill": "color/bg",
+          "layout": "row",
+          "name": "Header",
+          "properties": {
+            "Size": "Mobile",
+            "State": "Closed"
+          },
+          "stroke": "color/line",
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/16",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/16"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "BackLink",
+                      "text": "← Все материалы",
+                      "textStyle": "Mobile/Label",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Title",
+                      "text": "Праздник своими руками",
+                      "textStyle": "Mobile/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Label",
+                              "text": "Видео с рекомендациями",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "TagBadge / Color=Dark",
+                          "fill": "color/dark",
+                          "layout": "row",
+                          "name": "TagBadge",
+                          "properties": {
+                            "Color": "Dark",
+                            "Label": "Видео с рекомендациями"
+                          },
+                          "stroke": "color/dark",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "paddingBottom": "space/4",
+                            "paddingLeft": "space/12",
+                            "paddingRight": "space/12",
+                            "paddingTop": "space/4",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/accent",
+                              "name": "Label",
+                              "text": "Забота о себе",
+                              "textStyle": "Desktop/Label",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "component": "TagBadge / Color=Outline",
+                          "layout": "row",
+                          "name": "TagBadge",
+                          "properties": {
+                            "Color": "Outline",
+                            "Label": "Забота о себе"
+                          },
+                          "stroke": "color/accent",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "paddingBottom": "space/4",
+                            "paddingLeft": "space/12",
+                            "paddingRight": "space/12",
+                            "paddingTop": "space/4",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        }
+                      ],
+                      "gap": 8,
+                      "layout": "row",
+                      "name": "Tags",
+                      "type": "FRAME",
+                      "variables": {
+                        "counterAxisSpacing": "space/8",
+                        "itemSpacing": "space/8"
+                      }
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Meta",
+                      "text": "15 декабря 2026 · 5 мин чтения",
+                      "textStyle": "Mobile/Small",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "Header",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "name": "Cover",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/l",
+                    "bottomRightRadius": "radius/l",
+                    "topLeftRadius": "radius/l",
+                    "topRightRadius": "radius/l"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Lead",
+                      "text": "Короткий вводный абзац статьи, который задаёт тему и объясняет, зачем её читать. Он набран крупнее основного текста.",
+                      "textStyle": "Mobile/Lead",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Paragraph",
+                      "text": "Основной текст статьи. Абзацы набраны обычным размером, ширина колонки ограничена, чтобы строки читались без усилий. Здесь может быть любое количество абзацев, а слова внутри абзаца можно выделять жирным или курсивом, а также делать ссылками.",
+                      "textStyle": "Mobile/Body",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Heading",
+                      "text": "Подзаголовок раздела",
+                      "textStyle": "Mobile/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Paragraph",
+                      "text": "Текст после подзаголовка. Статья может состоять из нескольких разделов с подзаголовками второго и третьего уровней.",
+                      "textStyle": "Mobile/Body",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "List",
+                      "text": "• Первый пункт маркированного списка\n• Второй пункт, чуть длиннее первого, чтобы показать перенос строки\n• Третий пункт",
+                      "textStyle": "Mobile/Body",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "name": "QuoteText",
+                          "text": "Цитата или важная мысль, которую стоит выделить отдельно от основного текста.",
+                          "textStyle": "Mobile/Lead",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "layout": "column",
+                      "name": "Quote",
+                      "stroke": "color/accent",
+                      "type": "FRAME",
+                      "variables": {
+                        "paddingBottom": "space/4",
+                        "paddingLeft": "space/24",
+                        "paddingTop": "space/4"
+                      }
+                    },
+                    {
+                      "name": "Image",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/l",
+                        "bottomRightRadius": "radius/l",
+                        "topLeftRadius": "radius/l",
+                        "topRightRadius": "radius/l"
+                      }
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Caption",
+                      "text": "Подпись к изображению",
+                      "textStyle": "Mobile/Caption",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "name": "Ellipse",
+                          "type": "ELLIPSE"
+                        },
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Polygon",
+                          "type": "POLYGON"
+                        }
+                      ],
+                      "fill": "color/dark",
+                      "layout": "column",
+                      "name": "Video",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/l",
+                        "bottomRightRadius": "radius/l",
+                        "topLeftRadius": "radius/l",
+                        "topRightRadius": "radius/l"
+                      }
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "VideoCaption",
+                      "text": "Видео с YouTube: по ссылке, в том числе скрытое",
+                      "textStyle": "Mobile/Caption",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "Body",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "RelatedTitle",
+                      "text": "Читайте также",
+                      "textStyle": "Mobile/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/accent",
+                                  "hidden": true,
+                                  "name": "Видео с рекомендациями",
+                                  "text": "Видео с рекомендациями",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Праздник своими руками",
+                                      "text": "Праздник своими руками",
+                                      "textStyle": "Desktop/H3",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "layout": "column",
+                                  "name": "Cover",
+                                  "type": "FRAME",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/m",
+                                    "bottomRightRadius": "radius/m",
+                                    "paddingBottom": "space/24",
+                                    "paddingLeft": "space/24",
+                                    "paddingRight": "space/24",
+                                    "paddingTop": "space/24",
+                                    "topLeftRadius": "radius/m",
+                                    "topRightRadius": "radius/m"
+                                  }
+                                }
+                              ],
+                              "component": "PostCard",
+                              "gap": 12,
+                              "layout": "column",
+                              "name": "PostCard",
+                              "properties": {
+                                "Category": "Видео с рекомендациями",
+                                "Title": "Праздник своими руками"
+                              },
+                              "type": "INSTANCE"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "children": [
+                                        {
+                                          "fill": "color/on-dark",
+                                          "name": "Label",
+                                          "text": "Видео с рекомендациями",
+                                          "textStyle": "Desktop/Label",
+                                          "type": "TEXT"
+                                        }
+                                      ],
+                                      "component": "TagBadge / Color=Dark",
+                                      "fill": "color/dark",
+                                      "layout": "row",
+                                      "name": "TagBadge",
+                                      "properties": {
+                                        "Color": "Dark",
+                                        "Label": "Видео с рекомендациями"
+                                      },
+                                      "stroke": "color/dark",
+                                      "type": "INSTANCE",
+                                      "variables": {
+                                        "bottomLeftRadius": "radius/pill",
+                                        "bottomRightRadius": "radius/pill",
+                                        "paddingBottom": "space/4",
+                                        "paddingLeft": "space/12",
+                                        "paddingRight": "space/12",
+                                        "paddingTop": "space/4",
+                                        "topLeftRadius": "radius/pill",
+                                        "topRightRadius": "radius/pill"
+                                      }
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "fill": "color/accent",
+                                          "name": "Label",
+                                          "text": "Забота о себе",
+                                          "textStyle": "Desktop/Label",
+                                          "type": "TEXT"
+                                        }
+                                      ],
+                                      "component": "TagBadge / Color=Outline",
+                                      "layout": "row",
+                                      "name": "TagBadge",
+                                      "properties": {
+                                        "Color": "Outline",
+                                        "Label": "Забота о себе"
+                                      },
+                                      "stroke": "color/accent",
+                                      "type": "INSTANCE",
+                                      "variables": {
+                                        "bottomLeftRadius": "radius/pill",
+                                        "bottomRightRadius": "radius/pill",
+                                        "paddingBottom": "space/4",
+                                        "paddingLeft": "space/12",
+                                        "paddingRight": "space/12",
+                                        "paddingTop": "space/4",
+                                        "topLeftRadius": "radius/pill",
+                                        "topRightRadius": "radius/pill"
+                                      }
+                                    }
+                                  ],
+                                  "gap": 8,
+                                  "layout": "row",
+                                  "name": "Tags",
+                                  "type": "FRAME",
+                                  "variables": {
+                                    "counterAxisSpacing": "space/8",
+                                    "itemSpacing": "space/8"
+                                  }
+                                },
+                                {
+                                  "fill": "color/text",
+                                  "name": "Meta",
+                                  "text": "15 декабря 2026 · 5 мин чтения",
+                                  "textStyle": "Desktop/Small",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "PostMeta",
+                              "gap": 12,
+                              "layout": "column",
+                              "name": "PostMeta",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "itemSpacing": "space/12"
+                              }
+                            }
+                          ],
+                          "component": "PostListItem",
+                          "gap": 16,
+                          "layout": "column",
+                          "name": "PostListItem",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/16"
+                          }
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "fill": "color/accent",
+                                  "hidden": true,
+                                  "name": "Видео с рекомендациями",
+                                  "text": "Видео с рекомендациями",
+                                  "textStyle": "Desktop/Label",
+                                  "type": "TEXT"
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "fill": "color/on-dark",
+                                      "name": "Праздник своими руками",
+                                      "text": "Праздник своими руками",
+                                      "textStyle": "Desktop/H3",
+                                      "type": "TEXT"
+                                    }
+                                  ],
+                                  "layout": "column",
+                                  "name": "Cover",
+                                  "type": "FRAME",
+                                  "variables": {
+                                    "bottomLeftRadius": "radius/m",
+                                    "bottomRightRadius": "radius/m",
+                                    "paddingBottom": "space/24",
+                                    "paddingLeft": "space/24",
+                                    "paddingRight": "space/24",
+                                    "paddingTop": "space/24",
+                                    "topLeftRadius": "radius/m",
+                                    "topRightRadius": "radius/m"
+                                  }
+                                }
+                              ],
+                              "component": "PostCard",
+                              "gap": 12,
+                              "layout": "column",
+                              "name": "PostCard",
+                              "properties": {
+                                "Category": "Видео с рекомендациями",
+                                "Title": "Праздник своими руками"
+                              },
+                              "type": "INSTANCE"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "children": [
+                                        {
+                                          "fill": "color/on-dark",
+                                          "name": "Label",
+                                          "text": "Видео с рекомендациями",
+                                          "textStyle": "Desktop/Label",
+                                          "type": "TEXT"
+                                        }
+                                      ],
+                                      "component": "TagBadge / Color=Dark",
+                                      "fill": "color/dark",
+                                      "layout": "row",
+                                      "name": "TagBadge",
+                                      "properties": {
+                                        "Color": "Dark",
+                                        "Label": "Видео с рекомендациями"
+                                      },
+                                      "stroke": "color/dark",
+                                      "type": "INSTANCE",
+                                      "variables": {
+                                        "bottomLeftRadius": "radius/pill",
+                                        "bottomRightRadius": "radius/pill",
+                                        "paddingBottom": "space/4",
+                                        "paddingLeft": "space/12",
+                                        "paddingRight": "space/12",
+                                        "paddingTop": "space/4",
+                                        "topLeftRadius": "radius/pill",
+                                        "topRightRadius": "radius/pill"
+                                      }
+                                    },
+                                    {
+                                      "children": [
+                                        {
+                                          "fill": "color/accent",
+                                          "name": "Label",
+                                          "text": "Забота о себе",
+                                          "textStyle": "Desktop/Label",
+                                          "type": "TEXT"
+                                        }
+                                      ],
+                                      "component": "TagBadge / Color=Outline",
+                                      "layout": "row",
+                                      "name": "TagBadge",
+                                      "properties": {
+                                        "Color": "Outline",
+                                        "Label": "Забота о себе"
+                                      },
+                                      "stroke": "color/accent",
+                                      "type": "INSTANCE",
+                                      "variables": {
+                                        "bottomLeftRadius": "radius/pill",
+                                        "bottomRightRadius": "radius/pill",
+                                        "paddingBottom": "space/4",
+                                        "paddingLeft": "space/12",
+                                        "paddingRight": "space/12",
+                                        "paddingTop": "space/4",
+                                        "topLeftRadius": "radius/pill",
+                                        "topRightRadius": "radius/pill"
+                                      }
+                                    }
+                                  ],
+                                  "gap": 8,
+                                  "layout": "row",
+                                  "name": "Tags",
+                                  "type": "FRAME",
+                                  "variables": {
+                                    "counterAxisSpacing": "space/8",
+                                    "itemSpacing": "space/8"
+                                  }
+                                },
+                                {
+                                  "fill": "color/text",
+                                  "name": "Meta",
+                                  "text": "15 декабря 2026 · 5 мин чтения",
+                                  "textStyle": "Desktop/Small",
+                                  "type": "TEXT"
+                                }
+                              ],
+                              "component": "PostMeta",
+                              "gap": 12,
+                              "layout": "column",
+                              "name": "PostMeta",
+                              "type": "INSTANCE",
+                              "variables": {
+                                "itemSpacing": "space/12"
+                              }
+                            }
+                          ],
+                          "component": "PostListItem",
+                          "gap": 16,
+                          "layout": "column",
+                          "name": "PostListItem",
+                          "type": "INSTANCE",
+                          "variables": {
+                            "itemSpacing": "space/16"
+                          }
+                        }
+                      ],
+                      "gap": 32,
+                      "layout": "column",
+                      "name": "Items",
+                      "type": "FRAME",
+                      "variables": {
+                        "itemSpacing": "space/32"
+                      }
+                    }
+                  ],
+                  "gap": 24,
+                  "layout": "column",
+                  "name": "Related",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/24"
+                  }
+                }
+              ],
+              "gap": 24,
+              "layout": "column",
+              "name": "Column",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/24"
+              }
+            }
+          ],
+          "layout": "column",
+          "name": "Article",
+          "type": "FRAME"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Mobile/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "© 2026 Ольга Аксенова, психолог",
+                  "text": "© 2026 Ольга Аксенова, психолог",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 4,
+              "layout": "column",
+              "name": "Brand",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "INN",
+              "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+              "textStyle": "Desktop/Caption",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Telegram",
+                  "text": "Telegram",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Email",
+                  "text": "Email",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Публичная оферта",
+                  "text": "Публичная оферта",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 12,
+              "layout": "column",
+              "name": "Links",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Footer / Size=Mobile",
+          "fill": "color/dark",
+          "gap": 24,
+          "layout": "column",
+          "name": "Footer",
+          "properties": {
+            "Size": "Mobile"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/32",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/32"
+          }
+        }
+      ],
+      "fill": "color/bg",
+      "layout": "column",
+      "name": "Article-Mobile-390",
       "type": "FRAME"
     }
   ],

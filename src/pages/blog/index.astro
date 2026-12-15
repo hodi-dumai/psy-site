@@ -1,19 +1,20 @@
 ---
-// Skeleton: there is no design for the blog list. Reuses existing components (SectionHeading, PostCard).
+// Figma: Blog-Desktop-1440 / Blog-Mobile-390 (heading + grid of PostListItem; no pagination, up to ~20 posts).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
-import PostCard from '../../components/PostCard.astro';
+import PostListItem from '../../components/PostListItem.astro';
 import { blogTeaser } from '../../content/home';
 import { blogPage } from '../../content/blog';
 import { getPosts } from '../../lib/posts';
 const posts = await getPosts();
 ---
-<BaseLayout title={`${blogTeaser.title} ${blogPage.metaTitleSuffix}`}>
+<BaseLayout title={`${blogTeaser.title} ${blogPage.metaTitleSuffix}`} description={blogTeaser.subtitle}>
   <section class="section">
     <div class="container stack">
       <SectionHeading as="h1" title={blogTeaser.title} subtitle={blogTeaser.subtitle} />
+      {posts.length === 0 && <p class="t-lead">{blogPage.empty}</p>}
       <div class="grid">
-        {posts.map((p) => <PostCard title={p.title} tags={p.tags} cover={p.cover} href={`/blog/${p.slug}`} />)}
+        {posts.map((p) => <PostListItem post={p} />)}
       </div>
     </div>
   </section>
@@ -21,5 +22,5 @@ const posts = await getPosts();
 <style>
   .stack { display: flex; flex-direction: column; gap: var(--space-48); }
   .grid { display: grid; grid-template-columns: 1fr; gap: var(--space-32); }
-  @media (min-width: 768px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 768px) { .grid { grid-template-columns: repeat(3, 1fr); column-gap: var(--space-32); row-gap: var(--space-48); } }
 </style>
