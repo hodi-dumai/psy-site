@@ -1105,7 +1105,7 @@
           "type": "COMPONENT_SET"
         }
       ],
-      "name": "Компоненты",
+      "name": "Components",
       "type": "SECTION"
     },
     {
@@ -1806,7 +1806,7 @@
                   "layout": "column",
                   "name": "DiplomaCard (featured)",
                   "properties": {
-                    "Kind": "Бакалавриат «Психо��огия»",
+                    "Kind": "Бакалавриат «Психология»",
                     "Organization": "АНОВО ММУ",
                     "Program": "Психолог-консультант",
                     "Size": "Featured",
@@ -2789,7 +2789,7 @@
       ],
       "fill": "color/bg",
       "layout": "column",
-      "name": "Главная — Desktop 1440",
+      "name": "Home-Desktop-1440",
       "type": "FRAME"
     },
     {
@@ -4571,7 +4571,7 @@
       ],
       "fill": "color/bg",
       "layout": "column",
-      "name": "Главная — Mobile 390",
+      "name": "Home-Mobile-390",
       "type": "FRAME"
     },
     {
@@ -4830,7 +4830,7 @@
       ],
       "fill": "color/bg",
       "layout": "column",
-      "name": "Меню — Mobile 390",
+      "name": "Menu-Mobile-390",
       "type": "FRAME"
     }
   ],

@@ -20,7 +20,6 @@ Node 22+. Fonts are self-hosted in `public/fonts` (Vend Sans SemiBold + Noto San
   - `src/content/home.ts` — landing texts and shared UI strings (`ui`);
   - `src/content/blog.ts` — blog texts and local sample posts. Future content files follow the same pattern (`src/content/<topic>.ts`).
 - Never hardcode Russian strings in `.astro`/`.ts` outside `src/content/`.
-- Exceptions (data, not code): Figma layer/page names are Russian and are quoted verbatim in comments and skills (for example "Главная — Desktop 1440"); `design/figma.json` is a Figma snapshot and keeps Figma's texts.
 
 ## Rules
 1. **Branch and PR only.** No commits to `main`; Lev merges. Never push `.env` or tokens (`.env` is in `.gitignore`).
@@ -52,13 +51,13 @@ Node 22+. Fonts are self-hosted in `public/fonts` (Vend Sans SemiBold + Noto San
 | DiplomaCarousel (frame, mobile) | `src/components/DiplomaCarousel.astro` |
 | PostCarousel (frame, mobile) | `src/components/PostCarousel.astro` |
 
-Frames of the "Главная" page: Hero, About, Education, BlogTeaser, Services, Contacts → `src/components/sections/<Name>.astro`, assembled in `src/pages/index.astro`. The "Меню — Mobile 390" frame is the open state of `Header`.
+Frames of the Home page (`Home-Desktop-1440`, `Home-Mobile-390`): Hero, About, Education, BlogTeaser, Services, Contacts → `src/components/sections/<Name>.astro`, assembled in `src/pages/index.astro`. The Menu-Mobile-390 frame is the open state of `Header`.
 
 Blog pages (`src/pages/blog/index.astro`, `[slug].astro`) are a skeleton: there are no designs.
 
 ## Layout of the repo
 - `design/tokens.json` — tokens from Figma Variables and text styles (source of truth for CSS).
-- `design/figma.json` — snapshot of page v2 (names, order, texts, variants, variable references; no ids or coordinates). Meant for `git diff`.
+- `design/figma.json` — snapshot of page v2 (names, order, texts as written in Figma, variants, variable references; no ids or coordinates). Meant for `git diff`.
 - `scripts/` — `build-tokens.mjs`, `figma-snapshot.mjs` (receiver), `figma-extract.plugin.js` (code executed inside Figma).
 - `.claude/skills/` — `figma-sync`, `figma-work`.
 - Responsive breakpoint: 768px (below = Mobile 390, above = Desktop 1440; content max width 1120px).

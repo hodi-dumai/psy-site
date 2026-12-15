@@ -41,4 +41,4 @@ The Figma REST API with a token from `.env` is almost unusable on the Starter pl
 ## 4. figma-console pitfalls
 - `figma_execute` cannot return a `Symbol` (`figma.mixed`); use `figma.getNodeByIdAsync`, not `getNodeById` (documentAccess: dynamic-page).
 - Image export: `figma_export_assets` (toolset `assets`, enable it with `figma_enable_toolsets`); nested instance ids look like `I14:41;27:268`.
-- Figma layer and page names in this file are Russian (for example "Главная — Desktop 1440", "Компоненты"). Use them verbatim when searching.
+- Top-level frames on page v2: `Components`, `Home-Desktop-1440`, `Home-Mobile-390`, `Menu-Mobile-390`. Use these names when searching.

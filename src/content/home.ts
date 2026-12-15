@@ -1,5 +1,5 @@
 // All landing-page texts live here (not in markup, not in Storyblok). Russian values are fine;
-// keys and identifiers stay English. Order and names mirror design/figma.json (page v2, "Главная").
+// keys and identifiers stay English. Order and names mirror design/figma.json (page v2, frames Home-Desktop-1440 / Home-Mobile-390).
 
 export const site = {
   brand: 'Ходи думай',
