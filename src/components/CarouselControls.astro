@@ -1,0 +1,16 @@
+---
+// Figma: CarouselControls (Prev, Dots, Next). Логика — в Carousel.astro-скрипте (data-carousel на обёртке).
+import CarouselArrow from './CarouselArrow.astro';
+import CarouselDot from './CarouselDot.astro';
+interface Props { count: number }
+const { count } = Astro.props;
+---
+<div class="carousel-controls">
+  <CarouselArrow direction="prev" />
+  <div class="dots">{Array.from({ length: count }, (_, i) => <CarouselDot active={i === 0} />)}</div>
+  <CarouselArrow direction="next" />
+</div>
+<style>
+  .carousel-controls { display: flex; align-items: center; justify-content: space-between; }
+  .dots { display: flex; align-items: center; gap: var(--space-8); }
+</style>

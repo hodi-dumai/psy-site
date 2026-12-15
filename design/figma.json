@@ -1,0 +1,4839 @@
+{
+  "children": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Записаться",
+                  "text": "Записаться",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "fill": "color/dark",
+              "layout": "row",
+              "name": "Style=Dark",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/12",
+                "paddingLeft": "space/32",
+                "paddingRight": "space/32",
+                "paddingTop": "space/12",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Записаться",
+                  "text": "Записаться",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "fill": "color/accent",
+              "layout": "row",
+              "name": "Style=Accent",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/12",
+                "paddingLeft": "space/32",
+                "paddingRight": "space/32",
+                "paddingTop": "space/12",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/dark",
+                  "name": "Записаться",
+                  "text": "Записаться",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "layout": "row",
+              "name": "Style=Outline",
+              "stroke": "color/dark",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/12",
+                "paddingLeft": "space/32",
+                "paddingRight": "space/32",
+                "paddingTop": "space/12",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "row",
+          "name": "Button",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Мои услуги",
+                  "text": "Мои услуги",
+                  "textStyle": "Desktop/H2",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Subtitle",
+                  "text": "Психологические консультации и терапия онлайн",
+                  "textStyle": "Desktop/Lead",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 12,
+              "layout": "column",
+              "name": "Size=Desktop",
+              "type": "COMPONENT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Мои услуги",
+                  "text": "Мои услуги",
+                  "textStyle": "Mobile/H2",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Subtitle",
+                  "text": "Психологические консультации и терапия онлайн",
+                  "textStyle": "Mobile/Lead",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 12,
+              "layout": "column",
+              "name": "Size=Mobile",
+              "type": "COMPONENT"
+            }
+          ],
+          "gap": 24,
+          "layout": "column",
+          "name": "SectionHeading",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Психолог",
+              "text": "Психолог",
+              "textStyle": "Desktop/H3",
+              "type": "TEXT"
+            },
+            {
+              "fill": "color/text",
+              "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+              "text": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+              "textStyle": "Desktop/Body",
+              "type": "TEXT"
+            }
+          ],
+          "gap": 8,
+          "layout": "column",
+          "name": "RoleItem",
+          "type": "COMPONENT"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                }
+              ],
+              "name": "icon/chat",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "Написать мне",
+              "text": "Написать мне",
+              "textStyle": "Desktop/Label",
+              "type": "TEXT"
+            }
+          ],
+          "fill": "color/accent",
+          "gap": 10,
+          "layout": "row",
+          "name": "FloatingContact",
+          "type": "COMPONENT",
+          "variables": {
+            "bottomLeftRadius": "radius/pill",
+            "bottomRightRadius": "radius/pill",
+            "paddingBottom": "space/16",
+            "paddingLeft": "space/24",
+            "paddingRight": "space/24",
+            "paddingTop": "space/16",
+            "topLeftRadius": "radius/pill",
+            "topRightRadius": "radius/pill"
+          }
+        },
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "hidden": true,
+              "name": "Видео с рекомендациями",
+              "text": "Видео с рекомендациями",
+              "textStyle": "Desktop/Label",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Праздник своими руками",
+                  "text": "Праздник своими руками",
+                  "textStyle": "Desktop/H3",
+                  "type": "TEXT"
+                }
+              ],
+              "layout": "column",
+              "name": "Cover",
+              "type": "FRAME",
+              "variables": {
+                "bottomLeftRadius": "radius/m",
+                "bottomRightRadius": "radius/m",
+                "paddingBottom": "space/24",
+                "paddingLeft": "space/24",
+                "paddingRight": "space/24",
+                "paddingTop": "space/24",
+                "topLeftRadius": "radius/m",
+                "topRightRadius": "radius/m"
+              }
+            }
+          ],
+          "gap": 12,
+          "layout": "column",
+          "name": "PostCard",
+          "type": "COMPONENT"
+        },
+        {
+          "children": [
+            {
+              "name": "Photo",
+              "type": "ELLIPSE"
+            },
+            {
+              "fill": "color/accent",
+              "name": "Если вы задолбались на работе, можно начать с:",
+              "text": "Если вы задолбались на работе, можно начать с:",
+              "type": "TEXT"
+            },
+            {
+              "fill": "color/text",
+              "name": "— Я так больше не могу — Я ничего не хочу, меня всё бесит — Я не хочу этого делать, но сказать «нет» не могу — Когда меня уже заменит AI… — У всех получается, кроме меня",
+              "text": "— Я так больше не могу\n— Я ничего не хочу, меня всё бесит\n— Я не хочу этого делать, но сказать «нет» не могу\n— Когда меня уже заменит AI…\n— У всех получается, кроме меня",
+              "textStyle": "Desktop/Body",
+              "type": "TEXT"
+            }
+          ],
+          "gap": 16,
+          "layout": "column",
+          "name": "ServiceCard",
+          "type": "COMPONENT"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Desktop/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Обо мне",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Default",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Обо мне",
+                        "Size": "Default"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/16",
+                        "paddingRight": "space/16",
+                        "paddingTop": "space/12"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Образование",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Default",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Образование",
+                        "Size": "Default"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/16",
+                        "paddingRight": "space/16",
+                        "paddingTop": "space/12"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Блог",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Default",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Блог",
+                        "Size": "Default"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/16",
+                        "paddingRight": "space/16",
+                        "paddingTop": "space/12"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Услуги",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Default",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Услуги",
+                        "Size": "Default"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/16",
+                        "paddingRight": "space/16",
+                        "paddingTop": "space/12"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Контакты",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Default",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Контакты",
+                        "Size": "Default"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/16",
+                        "paddingRight": "space/16",
+                        "paddingTop": "space/12"
+                      }
+                    }
+                  ],
+                  "gap": 8,
+                  "layout": "row",
+                  "name": "Nav",
+                  "type": "FRAME"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Записаться",
+                      "text": "Записаться",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "Button / Style=Dark",
+                  "fill": "color/dark",
+                  "layout": "row",
+                  "name": "Button",
+                  "properties": {
+                    "Label": "Записаться",
+                    "Style": "Dark"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/32",
+                    "paddingRight": "space/32",
+                    "paddingTop": "space/12",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "fill": "color/bg",
+              "layout": "row",
+              "name": "Size=Desktop, State=Closed",
+              "stroke": "color/line",
+              "type": "COMPONENT",
+              "variables": {
+                "paddingBottom": "space/16",
+                "paddingLeft": "layout/desktop/page-x",
+                "paddingRight": "layout/desktop/page-x",
+                "paddingTop": "space/16"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Mobile/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "Vector",
+                      "type": "VECTOR"
+                    }
+                  ],
+                  "name": "icon/menu",
+                  "type": "FRAME"
+                }
+              ],
+              "fill": "color/bg",
+              "layout": "row",
+              "name": "Size=Mobile, State=Closed",
+              "stroke": "color/line",
+              "type": "COMPONENT",
+              "variables": {
+                "paddingBottom": "space/16",
+                "paddingLeft": "layout/mobile/page-x",
+                "paddingRight": "layout/mobile/page-x",
+                "paddingTop": "space/16"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Mobile/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "Vector",
+                      "stroke": "color/text",
+                      "type": "VECTOR"
+                    }
+                  ],
+                  "name": "icon/close",
+                  "type": "FRAME"
+                }
+              ],
+              "fill": "color/bg",
+              "layout": "row",
+              "name": "Size=Mobile, State=Open",
+              "stroke": "color/line",
+              "type": "COMPONENT",
+              "variables": {
+                "paddingBottom": "space/16",
+                "paddingLeft": "layout/mobile/page-x",
+                "paddingRight": "layout/mobile/page-x",
+                "paddingTop": "space/16"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "column",
+          "name": "Header",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Ходи думай",
+                      "text": "Ходи думай",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/on-dark",
+                      "name": "© 2026 Ольга Аксенова, психолог",
+                      "text": "© 2026 Ольга Аксенова, психолог",
+                      "textStyle": "Desktop/Caption",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 4,
+                  "layout": "column",
+                  "name": "Brand",
+                  "type": "FRAME"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "INN",
+                  "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Telegram",
+                      "text": "Telegram",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Email",
+                      "text": "Email",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Публичная оферта",
+                      "text": "Публичная оферта",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 32,
+                  "layout": "row",
+                  "name": "Links",
+                  "type": "FRAME"
+                }
+              ],
+              "fill": "color/dark",
+              "gap": 24,
+              "layout": "row",
+              "name": "Size=Desktop",
+              "type": "COMPONENT",
+              "variables": {
+                "paddingBottom": "space/48",
+                "paddingLeft": "layout/desktop/page-x",
+                "paddingRight": "layout/desktop/page-x",
+                "paddingTop": "space/48"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Ходи думай",
+                      "text": "Ходи думай",
+                      "textStyle": "Mobile/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/on-dark",
+                      "name": "© 2026 Ольга Аксенова, психолог",
+                      "text": "© 2026 Ольга Аксенова, психолог",
+                      "textStyle": "Desktop/Caption",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 4,
+                  "layout": "column",
+                  "name": "Brand",
+                  "type": "FRAME"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "INN",
+                  "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Telegram",
+                      "text": "Telegram",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Email",
+                      "text": "Email",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Публичная оферта",
+                      "text": "Публичная оферта",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "Links",
+                  "type": "FRAME"
+                }
+              ],
+              "fill": "color/dark",
+              "gap": 24,
+              "layout": "column",
+              "name": "Size=Mobile",
+              "type": "COMPONENT",
+              "variables": {
+                "paddingBottom": "space/32",
+                "paddingLeft": "layout/mobile/page-x",
+                "paddingRight": "layout/mobile/page-x",
+                "paddingTop": "space/32"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "column",
+          "name": "Footer",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "name": "Vector",
+              "type": "VECTOR"
+            },
+            {
+              "name": "Image",
+              "type": "FRAME"
+            }
+          ],
+          "name": "ProfileImage",
+          "type": "COMPONENT"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/dark",
+                  "name": "icon",
+                  "text": "←",
+                  "textStyle": "Mobile/Body",
+                  "type": "TEXT"
+                }
+              ],
+              "layout": "row",
+              "name": "Direction=Prev",
+              "stroke": "color/dark",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/dark",
+                  "name": "icon",
+                  "text": "→",
+                  "textStyle": "Mobile/Body",
+                  "type": "TEXT"
+                }
+              ],
+              "layout": "row",
+              "name": "Direction=Next",
+              "stroke": "color/dark",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "row",
+          "name": "CarouselArrow",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "State=Active",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "fill": "color/line",
+              "name": "State=Inactive",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "row",
+          "name": "CarouselDot",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/dark",
+                  "name": "icon",
+                  "text": "←",
+                  "textStyle": "Mobile/Body",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "CarouselArrow / Direction=Prev",
+              "layout": "row",
+              "name": "Prev",
+              "properties": {
+                "Direction": "Prev"
+              },
+              "stroke": "color/dark",
+              "type": "INSTANCE",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            },
+            {
+              "children": [
+                {
+                  "component": "CarouselDot / State=Active",
+                  "fill": "color/accent",
+                  "name": "Dot 1",
+                  "properties": {
+                    "State": "Active"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                },
+                {
+                  "component": "CarouselDot / State=Inactive",
+                  "fill": "color/line",
+                  "name": "Dot 2",
+                  "properties": {
+                    "State": "Inactive"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                },
+                {
+                  "component": "CarouselDot / State=Inactive",
+                  "fill": "color/line",
+                  "name": "Dot 3",
+                  "properties": {
+                    "State": "Inactive"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                },
+                {
+                  "component": "CarouselDot / State=Inactive",
+                  "fill": "color/line",
+                  "name": "Dot 4",
+                  "properties": {
+                    "State": "Inactive"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                },
+                {
+                  "component": "CarouselDot / State=Inactive",
+                  "fill": "color/line",
+                  "name": "Dot 5",
+                  "properties": {
+                    "State": "Inactive"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "gap": 8,
+              "layout": "row",
+              "name": "Dots",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/8"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/dark",
+                  "name": "icon",
+                  "text": "→",
+                  "textStyle": "Mobile/Body",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "CarouselArrow / Direction=Next",
+              "layout": "row",
+              "name": "Next",
+              "properties": {
+                "Direction": "Next"
+              },
+              "stroke": "color/dark",
+              "type": "INSTANCE",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "layout": "row",
+          "name": "CarouselControls",
+          "type": "COMPONENT"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/text",
+                  "name": "Мои услуги",
+                  "text": "Мои услуги",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "layout": "column",
+              "name": "Size=Default",
+              "stroke": "color/line",
+              "type": "COMPONENT",
+              "variables": {
+                "paddingBottom": "space/12",
+                "paddingLeft": "space/16",
+                "paddingRight": "space/16",
+                "paddingTop": "space/12"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/text",
+                  "name": "Мои услуги",
+                  "text": "Мои услуги",
+                  "textStyle": "Mobile/H3",
+                  "type": "TEXT"
+                }
+              ],
+              "layout": "column",
+              "name": "Size=Large",
+              "stroke": "color/line",
+              "type": "COMPONENT",
+              "variables": {
+                "paddingBottom": "space/24",
+                "paddingTop": "space/24"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "row",
+          "name": "NavLink",
+          "type": "COMPONENT_SET"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "Image",
+                  "stroke": "color/line",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/s",
+                    "bottomRightRadius": "radius/s",
+                    "topLeftRadius": "radius/s",
+                    "topRightRadius": "radius/s"
+                  }
+                },
+                {
+                  "name": "spacer",
+                  "type": "FRAME"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Московский Институт Психоанализа",
+                  "text": "Московский Институт Психоанализа",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Профессиональная переподготовка",
+                  "text": "Профессиональная переподготовка",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                  "text": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/accent",
+                  "name": "2026",
+                  "text": "2026",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 6,
+              "layout": "column",
+              "name": "Size=Default",
+              "type": "COMPONENT"
+            },
+            {
+              "children": [
+                {
+                  "name": "Image",
+                  "stroke": "color/line",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/s",
+                    "bottomRightRadius": "radius/s",
+                    "topLeftRadius": "radius/s",
+                    "topRightRadius": "radius/s"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Badge label",
+                      "text": "Высшее образование",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "fill": "color/dark",
+                  "layout": "row",
+                  "name": "Badge",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/4",
+                    "paddingLeft": "space/12",
+                    "paddingRight": "space/12",
+                    "paddingTop": "space/4",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Московский Институт Психоанализа",
+                  "text": "Московский Институт Психоанализа",
+                  "textStyle": "Desktop/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Профессиональная переподготовка",
+                  "text": "Профессиональная переподготовка",
+                  "textStyle": "Desktop/Body",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                  "text": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                  "textStyle": "Desktop/Lead",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/accent",
+                  "name": "2026",
+                  "text": "2026",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "fill": "color/surface",
+              "gap": 16,
+              "layout": "column",
+              "name": "Size=Featured",
+              "type": "COMPONENT",
+              "variables": {
+                "bottomLeftRadius": "radius/l",
+                "bottomRightRadius": "radius/l",
+                "paddingBottom": "space/24",
+                "paddingLeft": "space/24",
+                "paddingRight": "space/24",
+                "paddingTop": "space/24",
+                "topLeftRadius": "radius/l",
+                "topRightRadius": "radius/l"
+              }
+            }
+          ],
+          "gap": 24,
+          "layout": "row",
+          "name": "DiplomaCard",
+          "type": "COMPONENT_SET"
+        }
+      ],
+      "name": "Компоненты",
+      "type": "SECTION"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Ходи думай",
+              "text": "Ходи думай",
+              "textStyle": "Desktop/H3",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Обо мне",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Обо мне",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Образование",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Образование",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Блог",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Блог",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Услуги",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Услуги",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Мои услуги",
+                      "text": "Контакты",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "NavLink / Size=Default",
+                  "layout": "column",
+                  "name": "NavLink",
+                  "properties": {
+                    "Label": "Контакты",
+                    "Size": "Default"
+                  },
+                  "stroke": "color/line",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/16",
+                    "paddingRight": "space/16",
+                    "paddingTop": "space/12"
+                  }
+                }
+              ],
+              "gap": 8,
+              "layout": "row",
+              "name": "Nav",
+              "type": "FRAME"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Записаться",
+                  "text": "Записаться",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "Button / Style=Dark",
+              "fill": "color/dark",
+              "layout": "row",
+              "name": "Button",
+              "properties": {
+                "Label": "Записаться",
+                "Style": "Dark"
+              },
+              "type": "INSTANCE",
+              "variables": {
+                "bottomLeftRadius": "radius/pill",
+                "bottomRightRadius": "radius/pill",
+                "paddingBottom": "space/12",
+                "paddingLeft": "space/32",
+                "paddingRight": "space/32",
+                "paddingTop": "space/12",
+                "topLeftRadius": "radius/pill",
+                "topRightRadius": "radius/pill"
+              }
+            }
+          ],
+          "component": "Header / Size=Desktop, State=Closed",
+          "fill": "color/bg",
+          "layout": "row",
+          "name": "Header",
+          "properties": {
+            "Size": "Desktop",
+            "State": "Closed"
+          },
+          "stroke": "color/line",
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/4",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "space/4"
+          }
+        },
+        {
+          "children": [
+            {
+              "hidden": true,
+              "name": "HeroPhoto (arch)",
+              "type": "FRAME",
+              "variables": {
+                "bottomLeftRadius": "radius/m",
+                "bottomRightRadius": "radius/m"
+              }
+            },
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                },
+                {
+                  "name": "Image",
+                  "type": "FRAME"
+                }
+              ],
+              "component": "ProfileImage",
+              "name": "ProfileImage",
+              "type": "INSTANCE"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Психолог из digital-среды",
+                  "text": "Психолог из digital-среды",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/accent",
+                  "name": "Привет! Я Ольга Аксенова",
+                  "text": "Привет!\nЯ Ольга Аксенова",
+                  "textStyle": "Desktop/Display",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Помогаю тем, кто выгорел, задолбался на работе или устал от эмиграции. В блоге — статьи и видео о ментальном здоровье, ниже — обо мне и моём опыте.",
+                  "text": "Помогаю тем, кто выгорел, задолбался на работе или устал от эмиграции. В блоге — статьи и видео о ментальном здоровье, ниже — обо мне и моём опыте.",
+                  "textStyle": "Desktop/Lead",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Записаться",
+                          "text": "Записаться на консультацию",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Dark",
+                      "fill": "color/dark",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Записаться на консультацию",
+                        "Style": "Dark"
+                      },
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "Записаться",
+                          "text": "Читать блог",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Outline",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Читать блог",
+                        "Style": "Outline"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "row",
+                  "name": "Actions",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                }
+              ],
+              "gap": 24,
+              "layout": "column",
+              "name": "HeroText",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/24"
+              }
+            }
+          ],
+          "gap": 96,
+          "layout": "row",
+          "name": "Hero",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/96",
+            "paddingBottom": "space/64",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "space/64"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "Photo (oval)",
+                  "type": "ELLIPSE"
+                },
+                {
+                  "name": "Illustration/megaphone",
+                  "type": "RECTANGLE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Высшее образование",
+                      "text": "Высшее образование",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Подробнее — в блоке ниже",
+                      "text": "Подробнее — в блоке ниже",
+                      "textStyle": "Desktop/Caption",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "fill": "color/bg",
+                  "gap": 2,
+                  "layout": "column",
+                  "name": "Badge",
+                  "stroke": "color/accent",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Опыт эмиграции",
+                      "text": "Опыт эмиграции",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Сербия — третья страна для переезда",
+                      "text": "Сербия — третья страна для переезда",
+                      "textStyle": "Desktop/Caption",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "fill": "color/bg",
+                  "gap": 2,
+                  "layout": "column",
+                  "name": "Badge",
+                  "stroke": "color/accent",
+                  "type": "FRAME",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "name": "Collage",
+              "type": "FRAME"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Кто такая Ольга Аксенова?",
+                      "textStyle": "Desktop/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "hidden": true,
+                      "name": "Subtitle",
+                      "text": "Психологические консультации и терапия онлайн",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Desktop",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": false,
+                    "Size": "Desktop",
+                    "Subtitle": "Психологические консультации и терапия онлайн",
+                    "Title": "Кто такая Ольга Аксенова?"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Психолог",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "Из digital-среды. Уже 5 лет помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "Из digital-среды. Уже 5 лет помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                    "Title": "Психолог"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Ex Flowwow",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "В прошлом — специалист по психологическому благополучию, поэтому хорошо понимаю внутрянку IT-компаний.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "В прошлом — специалист по психологическому благополучию, поэтому хорошо понимаю внутрянку IT-компаний.",
+                    "Title": "Ex Flowwow"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Авторка блога",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "Или скорее множества блогов: Telegram, YouTube, Instagram, TikTok. Подкасты «Алло, поддержка?!» и «В голове и в ленте».",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "Или скорее множества блогов: Telegram, YouTube, Instagram, TikTok. Подкасты «Алло, поддержка?!» и «В голове и в ленте».",
+                    "Title": "Авторка блога"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Ведущая",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "Мероприятий для женщин в Белграде.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "Мероприятий для женщин в Белграде.",
+                    "Title": "Ведущая"
+                  },
+                  "type": "INSTANCE"
+                }
+              ],
+              "gap": 32,
+              "layout": "column",
+              "name": "AboutText",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/32"
+              }
+            }
+          ],
+          "gap": 96,
+          "layout": "row",
+          "name": "About",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/96",
+            "paddingBottom": "layout/desktop/section-y",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "layout/desktop/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Моё образование",
+                      "textStyle": "Desktop/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Subtitle",
+                      "text": "Базовое психологическое образование и профессиональные переподготовки",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Desktop",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": true,
+                    "Size": "Desktop",
+                    "Subtitle": "Базовое психологическое образование и профессиональные переподготовки",
+                    "Title": "Моё образование"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "name": "Illustration/book",
+                  "type": "RECTANGLE"
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Header",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/desktop/grid-gap"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "name": "Image",
+                      "stroke": "color/line",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/s",
+                        "bottomRightRadius": "radius/s",
+                        "topLeftRadius": "radius/s",
+                        "topRightRadius": "radius/s"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Badge label",
+                          "text": "Высшее образование",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "fill": "color/dark",
+                      "layout": "row",
+                      "name": "Badge",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/4",
+                        "paddingLeft": "space/12",
+                        "paddingRight": "space/12",
+                        "paddingTop": "space/4",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Московский Институт Психоанализа",
+                      "text": "АНОВО ММУ",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Профессиональная переподготовка",
+                      "text": "Бакалавриат «Психология»",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                      "text": "Психолог-консультант",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "2026",
+                      "text": "2018–2023",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "DiplomaCard / Size=Featured",
+                  "fill": "color/surface",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "DiplomaCard (featured)",
+                  "properties": {
+                    "Kind": "Бакалавриат «Психо��огия»",
+                    "Organization": "АНОВО ММУ",
+                    "Program": "Психолог-консультант",
+                    "Size": "Featured",
+                    "Year": "2018–2023"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/l",
+                    "bottomRightRadius": "radius/l",
+                    "paddingBottom": "space/24",
+                    "paddingLeft": "space/24",
+                    "paddingRight": "space/24",
+                    "paddingTop": "space/24",
+                    "topLeftRadius": "radius/l",
+                    "topRightRadius": "radius/l"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Московский институт психоанализа",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Профессиональная переподготовка",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2026",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Профессиональная переподготовка",
+                        "Organization": "Московский институт психоанализа",
+                        "Program": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                        "Size": "Default",
+                        "Year": "2026"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Национальная академия дополнительного профессионального образования",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Профессиональная переподготовка",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Когнитивно-поведенческая терапия в практике психолога», 640 часов",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2025",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Профессиональная переподготовка",
+                        "Organization": "Национальная академия дополнительного профессионального образования",
+                        "Program": "«Когнитивно-поведенческая терапия в практике психолога», 640 часов",
+                        "Size": "Default",
+                        "Year": "2025"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Чистые когниции",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Обучение",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Психология эмиграции для психологов», 10 часов",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2023",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Обучение",
+                        "Organization": "Чистые когниции",
+                        "Program": "«Психология эмиграции для психологов», 10 часов",
+                        "Size": "Default",
+                        "Year": "2023"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Академия дополнительного образования",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Повышение квалификации",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Ориентированная на решение краткосрочная терапия», 72 часа",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2022",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Повышение квалификации",
+                        "Organization": "Академия дополнительного образования",
+                        "Program": "«Ориентированная на решение краткосрочная терапия», 72 часа",
+                        "Size": "Default",
+                        "Year": "2022"
+                      },
+                      "type": "INSTANCE"
+                    }
+                  ],
+                  "gap": 32,
+                  "layout": "row",
+                  "name": "DiplomaGrid",
+                  "type": "FRAME",
+                  "variables": {
+                    "counterAxisSpacing": "layout/desktop/grid-gap",
+                    "itemSpacing": "layout/desktop/grid-gap"
+                  }
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Content",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/desktop/grid-gap"
+              }
+            }
+          ],
+          "gap": 48,
+          "layout": "column",
+          "name": "Education",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/48",
+            "paddingBottom": "layout/desktop/section-y",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "layout/desktop/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Блог о ментальном здоровье",
+                      "textStyle": "Desktop/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Subtitle",
+                      "text": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Desktop",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": true,
+                    "Size": "Desktop",
+                    "Subtitle": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                    "Title": "Блог о ментальном здоровье"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/dark",
+                      "name": "Записаться",
+                      "text": "Все материалы →",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "Button / Style=Outline",
+                  "hidden": true,
+                  "layout": "row",
+                  "name": "Button",
+                  "properties": {
+                    "Label": "Все материалы →",
+                    "Style": "Outline"
+                  },
+                  "stroke": "color/dark",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/32",
+                    "paddingRight": "space/32",
+                    "paddingTop": "space/12",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Header",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/desktop/grid-gap"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "hidden": true,
+                      "name": "Видео с рекомендациями",
+                      "text": "Видео с рекомендациями",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Праздник своими руками",
+                          "text": "Праздник своими руками",
+                          "textStyle": "Desktop/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "layout": "column",
+                      "name": "Cover",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/m",
+                        "bottomRightRadius": "radius/m",
+                        "paddingBottom": "space/24",
+                        "paddingLeft": "space/24",
+                        "paddingRight": "space/24",
+                        "paddingTop": "space/24",
+                        "topLeftRadius": "radius/m",
+                        "topRightRadius": "radius/m"
+                      }
+                    }
+                  ],
+                  "component": "PostCard",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "PostCard",
+                  "properties": {
+                    "Category": "Видео с рекомендациями",
+                    "Title": "Праздник своими руками"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "hidden": true,
+                      "name": "Видео с рекомендациями",
+                      "text": "Пошаговая инструкция",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Праздник своими руками",
+                          "text": "Как навести порядок в голове",
+                          "textStyle": "Desktop/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "layout": "column",
+                      "name": "Cover",
+                      "type": "FRAME",
+                      "variables": {
+                        "bottomLeftRadius": "radius/m",
+                        "bottomRightRadius": "radius/m",
+                        "paddingBottom": "space/24",
+                        "paddingLeft": "space/24",
+                        "paddingRight": "space/24",
+                        "paddingTop": "space/24",
+                        "topLeftRadius": "radius/m",
+                        "topRightRadius": "radius/m"
+                      }
+                    }
+                  ],
+                  "component": "PostCard",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "PostCard",
+                  "properties": {
+                    "Category": "Пошаговая инструкция",
+                    "Title": "Как навести порядок в голове"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "name": "Перейти ко всем материалам",
+                          "text": "Перейти ко всем материалам",
+                          "textStyle": "Desktop/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "layout": "column",
+                      "name": "Oval link",
+                      "stroke": "color/accent",
+                      "type": "FRAME"
+                    },
+                    {
+                      "name": "Illustration/headphones",
+                      "type": "VECTOR"
+                    }
+                  ],
+                  "name": "AllPostsCTA",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/24"
+                  }
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Posts",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/desktop/grid-gap"
+              }
+            }
+          ],
+          "fill": "color/surface",
+          "gap": 48,
+          "layout": "column",
+          "name": "BlogTeaser",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/48",
+            "paddingBottom": "layout/desktop/section-y",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "layout/desktop/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Мои услуги",
+                  "text": "Мои услуги",
+                  "textStyle": "Desktop/H2",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Subtitle",
+                  "text": "Психологические консультации и терапия · онлайн · 4000 ₽ / 55 минут",
+                  "textStyle": "Desktop/Lead",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "SectionHeading / Size=Desktop",
+              "gap": 12,
+              "layout": "column",
+              "name": "SectionHeading",
+              "properties": {
+                "Show subtitle": true,
+                "Size": "Desktop",
+                "Subtitle": "Психологические консультации и терапия · онлайн · 4000 ₽ / 55 минут",
+                "Title": "Мои услуги"
+              },
+              "type": "INSTANCE"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "name": "Photo",
+                      "type": "ELLIPSE"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Если вы задолбались на работе, можно начать с:",
+                      "text": "Если вы задолбались на работе, можно начать с:",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "— Я так больше не могу — Я ничего не хочу, меня всё бесит — Я не хочу этого делать, но сказать «нет» не могу — Когда меня уже заменит AI… — У всех получается, кроме меня",
+                      "text": "— Я так больше не могу\n— Я ничего не хочу, меня всё бесит\n— Я не хочу этого делать, но сказать «нет» не могу\n— Когда меня уже заменит AI…\n— У всех получается, кроме меня",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "ServiceCard",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "ServiceCard",
+                  "properties": {
+                    "Items": "— Я так больше не могу\n— Я ничего не хочу, меня всё бесит\n— Я не хочу этого делать, но сказать «нет» не могу\n— Когда меня уже заменит AI…\n— У всех получается, кроме меня",
+                    "Title": "Если вы задолбались на работе, можно начать с:"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "Photo",
+                      "type": "ELLIPSE"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Если вы задолбались на работе, можно начать с:",
+                      "text": "Если вам хочется делать что-то своё, можно начать с:",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "— Я так больше не могу — Я ничего не хочу, меня всё бесит — Я не хочу этого делать, но сказать «нет» не могу — Когда меня уже заменит AI… — У всех получается, кроме меня",
+                      "text": "— Боюсь, что никому не будет интересно\n— Я ненастоящий специалист / руководитель / художник / блогер\n— Надо мной будут смеяться, если узнают\n— Вот пройду обучение, тогда начну",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "ServiceCard",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "ServiceCard",
+                  "properties": {
+                    "Items": "— Боюсь, что никому не будет интересно\n— Я ненастоящий специалист / руководитель / художник / блогер\n— Надо мной будут смеяться, если узнают\n— Вот пройду обучение, тогда начну",
+                    "Title": "Если вам хочется делать что-то своё, можно начать с:"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "Photo",
+                      "type": "ELLIPSE"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Если вы задолбались на работе, можно начать с:",
+                      "text": "Если вы устали от эмиграции, можно начать с:",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "— Я так больше не могу — Я ничего не хочу, меня всё бесит — Я не хочу этого делать, но сказать «нет» не могу — Когда меня уже заменит AI… — У всех получается, кроме меня",
+                      "text": "— Я устала / устал прощаться с людьми\n— Почему мне так плохо, если это было моё решение?!\n— Я больше нигде не чувствую себя «дома»\n— Когда я уже адаптируюсь?!",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "ServiceCard",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "ServiceCard",
+                  "properties": {
+                    "Items": "— Я устала / устал прощаться с людьми\n— Почему мне так плохо, если это было моё решение?!\n— Я больше нигде не чувствую себя «дома»\n— Когда я уже адаптируюсь?!",
+                    "Title": "Если вы устали от эмиграции, можно начать с:"
+                  },
+                  "type": "INSTANCE"
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Cards",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/desktop/grid-gap"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Записаться",
+                      "text": "Записаться на консультацию",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "Button / Style=Dark",
+                  "fill": "color/dark",
+                  "layout": "row",
+                  "name": "Button",
+                  "properties": {
+                    "Label": "Записаться на консультацию",
+                    "Style": "Dark"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/32",
+                    "paddingRight": "space/32",
+                    "paddingTop": "space/12",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Action",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/desktop/grid-gap"
+              }
+            }
+          ],
+          "gap": 52,
+          "layout": "column",
+          "name": "Services",
+          "type": "FRAME",
+          "variables": {
+            "paddingBottom": "layout/desktop/section-y",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "layout/desktop/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Контакты",
+                      "textStyle": "Desktop/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Subtitle",
+                      "text": "Удобнее всего написать в Telegram — отвечу и подберём время.",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Desktop",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": true,
+                    "Size": "Desktop",
+                    "Subtitle": "Удобнее всего написать в Telegram — отвечу и подберём время.",
+                    "Title": "Контакты"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Аксенова Ольга Юрьевна",
+                      "text": "Аксенова Ольга Юрьевна",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Telegram: @olyatka",
+                      "text": "Telegram: @olyatka",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "olgaaxenova5103@mail.ru",
+                      "text": "olgaaxenova5103@mail.ru",
+                      "textStyle": "Desktop/Lead",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "hidden": true,
+                      "name": "Самозанятая, ИНН 250802262030",
+                      "text": "Самозанятая, ИНН 250802262030",
+                      "textStyle": "Desktop/Small",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "ContactList",
+                  "type": "FRAME"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Записаться",
+                          "text": "Записаться",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Dark",
+                      "fill": "color/dark",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Записаться",
+                        "Style": "Dark"
+                      },
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "Записаться",
+                          "text": "Публичная оферта",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Outline",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Публичная оферта",
+                        "Style": "Outline"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "row",
+                  "name": "Actions",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                }
+              ],
+              "gap": 24,
+              "layout": "column",
+              "name": "ContactText",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/24"
+              }
+            },
+            {
+              "name": "ContactPhoto",
+              "type": "FRAME",
+              "variables": {
+                "bottomLeftRadius": "radius/l",
+                "bottomRightRadius": "radius/l",
+                "topLeftRadius": "radius/l",
+                "topRightRadius": "radius/l"
+              }
+            }
+          ],
+          "gap": 96,
+          "layout": "row",
+          "name": "Contacts",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/96",
+            "paddingBottom": "layout/desktop/section-y",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "layout/desktop/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Desktop/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "© 2026 Ольга Аксенова, психолог",
+                  "text": "© 2026 Ольга Аксенова, психолог",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 4,
+              "layout": "column",
+              "name": "Brand",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "INN",
+              "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+              "textStyle": "Desktop/Caption",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Telegram",
+                  "text": "Telegram",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Email",
+                  "text": "Email",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Публичная оферта",
+                  "text": "Публичная оферта",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 32,
+              "layout": "row",
+              "name": "Links",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Footer / Size=Desktop",
+          "fill": "color/dark",
+          "gap": 24,
+          "layout": "row",
+          "name": "Footer",
+          "properties": {
+            "Size": "Desktop"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/48",
+            "paddingLeft": "layout/desktop/page-x",
+            "paddingRight": "layout/desktop/page-x",
+            "paddingTop": "space/48"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                }
+              ],
+              "name": "icon/chat",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "Написать мне",
+              "text": "Написать мне",
+              "textStyle": "Desktop/Label",
+              "type": "TEXT"
+            }
+          ],
+          "component": "FloatingContact",
+          "fill": "color/accent",
+          "gap": 10,
+          "hidden": true,
+          "layout": "row",
+          "name": "FloatingContact (fixed)",
+          "properties": {
+            "Label": "Написать мне"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "bottomLeftRadius": "radius/pill",
+            "bottomRightRadius": "radius/pill",
+            "paddingBottom": "space/16",
+            "paddingLeft": "space/24",
+            "paddingRight": "space/24",
+            "paddingTop": "space/16",
+            "topLeftRadius": "radius/pill",
+            "topRightRadius": "radius/pill"
+          }
+        }
+      ],
+      "fill": "color/bg",
+      "layout": "column",
+      "name": "Главная — Desktop 1440",
+      "type": "FRAME"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Ходи думай",
+              "text": "Ходи думай",
+              "textStyle": "Mobile/H3",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                }
+              ],
+              "name": "icon/menu",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Header / Size=Mobile, State=Closed",
+          "fill": "color/bg",
+          "layout": "row",
+          "name": "Header",
+          "properties": {
+            "Size": "Mobile",
+            "State": "Closed"
+          },
+          "stroke": "color/line",
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/16",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/16"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                },
+                {
+                  "name": "Image",
+                  "type": "FRAME"
+                }
+              ],
+              "component": "ProfileImage",
+              "name": "ProfileImage",
+              "type": "INSTANCE"
+            },
+            {
+              "hidden": true,
+              "name": "HeroPhoto (arch)",
+              "type": "FRAME",
+              "variables": {
+                "bottomLeftRadius": "radius/m",
+                "bottomRightRadius": "radius/m"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Психолог из digital-среды",
+                  "text": "Психолог из digital-среды",
+                  "textStyle": "Desktop/Label",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/accent",
+                  "name": "Привет! Я Ольга Аксенова",
+                  "text": "Привет!\nЯ Ольга Аксенова",
+                  "textStyle": "Mobile/Display",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Помогаю тем, кто выгорел, задолбался на работе или устал от эмиграции. В блоге — статьи и видео о ментальном здоровье, ниже — обо мне и моём опыте.",
+                  "text": "Помогаю тем, кто выгорел, задолбался на работе или устал от эмиграции. В блоге — статьи и видео о ментальном здоровье, ниже — обо мне и моём опыте.",
+                  "textStyle": "Mobile/Lead",
+                  "type": "TEXT"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Записаться",
+                          "text": "Записаться на консультацию",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Dark",
+                      "fill": "color/dark",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Записаться на консультацию",
+                        "Style": "Dark"
+                      },
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "Записаться",
+                          "text": "Читать блог",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Outline",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Читать блог",
+                        "Style": "Outline"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "row",
+                  "name": "Actions",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                }
+              ],
+              "gap": 24,
+              "layout": "column",
+              "name": "HeroText",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/24"
+              }
+            }
+          ],
+          "gap": 32,
+          "layout": "column",
+          "name": "Hero",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/32",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/64"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "Photo (oval)",
+                  "type": "ELLIPSE"
+                },
+                {
+                  "name": "Illustration/megaphone",
+                  "type": "RECTANGLE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Высшее образование",
+                      "text": "Высшее образование",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Подробнее — в блоке ниже",
+                      "text": "Подробнее — в блоке ниже",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "fill": "color/bg",
+                  "gap": 1.44,
+                  "layout": "column",
+                  "name": "Badge",
+                  "stroke": "color/accent",
+                  "type": "FRAME"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Опыт эмиграции",
+                      "text": "Опыт эмиграции",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Сербия — третья страна для переезда",
+                      "text": "Сербия — третья страна для переезда",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "fill": "color/bg",
+                  "gap": 1.44,
+                  "layout": "column",
+                  "name": "Badge",
+                  "stroke": "color/accent",
+                  "type": "FRAME"
+                }
+              ],
+              "name": "Collage",
+              "type": "FRAME"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Кто такая Ольга Аксенова?",
+                      "textStyle": "Mobile/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "hidden": true,
+                      "name": "Subtitle",
+                      "text": "Психологические консультации и терапия онлайн",
+                      "textStyle": "Mobile/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Mobile",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": false,
+                    "Size": "Mobile",
+                    "Subtitle": "Психологические консультации и терапия онлайн",
+                    "Title": "Кто такая Ольга Аксенова?"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Психолог",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "Из digital-среды. Уже 5 лет помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "Из digital-среды. Уже 5 лет помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                    "Title": "Психолог"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Ex Flowwow",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "В прошлом — специалист по психологическому благополучию, поэтому хорошо понимаю внутрянку IT-компаний.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "В прошлом — специалист по психологическому благополучию, поэтому хорошо понимаю внутрянку IT-компаний.",
+                    "Title": "Ex Flowwow"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Авторка блога",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "Или скорее множества блогов: Telegram, YouTube, Instagram, TikTok. Подкасты «Алло, поддержка?!» и «В голове и в ленте».",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "Или скорее множества блогов: Telegram, YouTube, Instagram, TikTok. Подкасты «Алло, поддержка?!» и «В голове и в ленте».",
+                    "Title": "Авторка блога"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Психолог",
+                      "text": "Ведущая",
+                      "textStyle": "Desktop/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Из digital-среды. Уже 5 лет я помогаю выгоревшим, задолбавшимся и страдающим на работе.",
+                      "text": "Мероприятий для женщин в Белграде.",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "RoleItem",
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "RoleItem",
+                  "properties": {
+                    "Description": "Мероприятий для женщин в Белграде.",
+                    "Title": "Ведущая"
+                  },
+                  "type": "INSTANCE"
+                }
+              ],
+              "gap": 32,
+              "layout": "column",
+              "name": "AboutText",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/32"
+              }
+            }
+          ],
+          "gap": 32,
+          "layout": "column",
+          "name": "About",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/32",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "layout/mobile/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "name": "Illustration/book",
+                      "type": "RECTANGLE"
+                    }
+                  ],
+                  "gap": 10,
+                  "layout": "row",
+                  "name": "book",
+                  "type": "FRAME"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Моё образование",
+                      "textStyle": "Mobile/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Subtitle",
+                      "text": "Базовое психологическое образование и профессиональные переподготовки",
+                      "textStyle": "Mobile/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Mobile",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": true,
+                    "Size": "Mobile",
+                    "Subtitle": "Базовое психологическое образование и профессиональные переподготовки",
+                    "Title": "Моё образование"
+                  },
+                  "type": "INSTANCE"
+                }
+              ],
+              "gap": 20,
+              "layout": "column",
+              "name": "Header",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/mobile/grid-gap"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "АНОВО ММУ",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Бакалавриат «Психология»",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "Психолог-консультант",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2018–2023",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Бакалавриат «Психология»",
+                        "Organization": "АНОВО ММУ",
+                        "Program": "Психолог-консультант",
+                        "Size": "Default",
+                        "Year": "2018–2023"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Московский институт психоанализа",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Профессиональная переподготовка",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2026",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Профессиональная переподготовка",
+                        "Organization": "Московский институт психоанализа",
+                        "Program": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                        "Size": "Default",
+                        "Year": "2026"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Национальная академия дополнительного профессионального образования",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Профессиональная переподготовка",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Когнитивно-поведенческая терапия в практике психолога», 640 часов",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2025",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Профессиональная переподготовка",
+                        "Organization": "Национальная академия дополнительного профессионального образования",
+                        "Program": "«Когнитивно-поведенческая терапия в практике психолога», 640 часов",
+                        "Size": "Default",
+                        "Year": "2025"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Чистые когниции",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Обучение",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Психология эмиграции для психологов», 10 часов",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2023",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Обучение",
+                        "Organization": "Чистые когниции",
+                        "Program": "«Психология эмиграции для психологов», 10 часов",
+                        "Size": "Default",
+                        "Year": "2023"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "name": "Image",
+                          "stroke": "color/line",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/s",
+                            "bottomRightRadius": "radius/s",
+                            "topLeftRadius": "radius/s",
+                            "topRightRadius": "radius/s"
+                          }
+                        },
+                        {
+                          "name": "spacer",
+                          "type": "FRAME"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Московский Институт Психоанализа",
+                          "text": "Академия дополнительного образования",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "Профессиональная переподготовка",
+                          "text": "Повышение квалификации",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/text",
+                          "name": "«Мастер стратегического и краткосрочного системного консультирования», 600 часов",
+                          "text": "«Ориентированная на решение краткосрочная терапия», 72 часа",
+                          "textStyle": "Desktop/Small",
+                          "type": "TEXT"
+                        },
+                        {
+                          "fill": "color/accent",
+                          "name": "2026",
+                          "text": "2022",
+                          "textStyle": "Desktop/Caption",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "DiplomaCard / Size=Default",
+                      "gap": 6,
+                      "layout": "column",
+                      "name": "DiplomaCard",
+                      "properties": {
+                        "Kind": "Повышение квалификации",
+                        "Organization": "Академия дополнительного образования",
+                        "Program": "«Ориентированная на решение краткосрочная терапия», 72 часа",
+                        "Size": "Default",
+                        "Year": "2022"
+                      },
+                      "type": "INSTANCE"
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "row",
+                  "name": "Track",
+                  "type": "FRAME",
+                  "variables": {
+                    "counterAxisSpacing": "layout/mobile/grid-gap",
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "icon",
+                          "text": "←",
+                          "textStyle": "Mobile/Body",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "CarouselArrow / Direction=Prev",
+                      "layout": "row",
+                      "name": "Prev",
+                      "properties": {
+                        "Direction": "Prev"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "component": "CarouselDot / State=Active",
+                          "fill": "color/accent",
+                          "name": "Dot 1",
+                          "properties": {
+                            "State": "Active"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "name": "Dot 2",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "name": "Dot 3",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "name": "Dot 4",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "name": "Dot 5",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        }
+                      ],
+                      "gap": 8,
+                      "layout": "row",
+                      "name": "Dots",
+                      "type": "FRAME",
+                      "variables": {
+                        "itemSpacing": "space/8"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "icon",
+                          "text": "→",
+                          "textStyle": "Mobile/Body",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "CarouselArrow / Direction=Next",
+                      "layout": "row",
+                      "name": "Next",
+                      "properties": {
+                        "Direction": "Next"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    }
+                  ],
+                  "component": "CarouselControls",
+                  "layout": "row",
+                  "name": "CarouselControls",
+                  "type": "INSTANCE"
+                }
+              ],
+              "gap": 20,
+              "layout": "column",
+              "name": "DiplomaCarousel",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/mobile/grid-gap"
+              }
+            }
+          ],
+          "gap": 48,
+          "layout": "column",
+          "name": "Education",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/48",
+            "paddingBottom": "layout/mobile/section-y",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Блог о ментальном здоровье",
+                      "textStyle": "Mobile/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Subtitle",
+                      "text": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                      "textStyle": "Mobile/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Mobile",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": true,
+                    "Size": "Mobile",
+                    "Subtitle": "Свежие апдейты: статьи, видео и пошаговые инструкции",
+                    "Title": "Блог о ментальном здоровье"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/dark",
+                      "name": "Записаться",
+                      "text": "Все материалы →",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "Button / Style=Outline",
+                  "layout": "row",
+                  "name": "Button",
+                  "properties": {
+                    "Label": "Все материалы →",
+                    "Style": "Outline"
+                  },
+                  "stroke": "color/dark",
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/32",
+                    "paddingRight": "space/32",
+                    "paddingTop": "space/12",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "gap": 20,
+              "layout": "column",
+              "name": "Header",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/mobile/grid-gap"
+              }
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "hidden": true,
+                          "name": "Видео с рекомендациями",
+                          "text": "Видео с рекомендациями",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Праздник своими руками",
+                              "text": "Праздник своими руками",
+                              "textStyle": "Desktop/H3",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "layout": "column",
+                          "name": "Cover",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/m",
+                            "bottomRightRadius": "radius/m",
+                            "paddingBottom": "space/24",
+                            "paddingLeft": "space/24",
+                            "paddingRight": "space/24",
+                            "paddingTop": "space/24",
+                            "topLeftRadius": "radius/m",
+                            "topRightRadius": "radius/m"
+                          }
+                        }
+                      ],
+                      "component": "PostCard",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostCard",
+                      "properties": {
+                        "Category": "Видео с рекомендациями",
+                        "Title": "Праздник своими руками"
+                      },
+                      "type": "INSTANCE"
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/accent",
+                          "hidden": true,
+                          "name": "Видео с рекомендациями",
+                          "text": "Пошаговая инструкция",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        },
+                        {
+                          "children": [
+                            {
+                              "fill": "color/on-dark",
+                              "name": "Праздник своими руками",
+                              "text": "Как навести порядок в голове",
+                              "textStyle": "Desktop/H3",
+                              "type": "TEXT"
+                            }
+                          ],
+                          "layout": "column",
+                          "name": "Cover",
+                          "type": "FRAME",
+                          "variables": {
+                            "bottomLeftRadius": "radius/m",
+                            "bottomRightRadius": "radius/m",
+                            "paddingBottom": "space/24",
+                            "paddingLeft": "space/24",
+                            "paddingRight": "space/24",
+                            "paddingTop": "space/24",
+                            "topLeftRadius": "radius/m",
+                            "topRightRadius": "radius/m"
+                          }
+                        }
+                      ],
+                      "component": "PostCard",
+                      "gap": 12,
+                      "layout": "column",
+                      "name": "PostCard",
+                      "properties": {
+                        "Category": "Пошаговая инструкция",
+                        "Title": "Как навести порядок в голове"
+                      },
+                      "type": "INSTANCE"
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "row",
+                  "name": "Track",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "icon",
+                          "text": "←",
+                          "textStyle": "Mobile/Body",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "CarouselArrow / Direction=Prev",
+                      "layout": "row",
+                      "name": "Prev",
+                      "properties": {
+                        "Direction": "Prev"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "component": "CarouselDot / State=Active",
+                          "fill": "color/accent",
+                          "name": "Dot 1",
+                          "properties": {
+                            "State": "Active"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "name": "Dot 2",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "hidden": true,
+                          "name": "Dot 3",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "hidden": true,
+                          "name": "Dot 4",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        },
+                        {
+                          "component": "CarouselDot / State=Inactive",
+                          "fill": "color/line",
+                          "hidden": true,
+                          "name": "Dot 5",
+                          "properties": {
+                            "State": "Inactive"
+                          },
+                          "type": "INSTANCE",
+                          "variables": {
+                            "bottomLeftRadius": "radius/pill",
+                            "bottomRightRadius": "radius/pill",
+                            "topLeftRadius": "radius/pill",
+                            "topRightRadius": "radius/pill"
+                          }
+                        }
+                      ],
+                      "gap": 8,
+                      "layout": "row",
+                      "name": "Dots",
+                      "type": "FRAME",
+                      "variables": {
+                        "itemSpacing": "space/8"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "icon",
+                          "text": "→",
+                          "textStyle": "Mobile/Body",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "CarouselArrow / Direction=Next",
+                      "layout": "row",
+                      "name": "Next",
+                      "properties": {
+                        "Direction": "Next"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    }
+                  ],
+                  "component": "CarouselControls",
+                  "layout": "row",
+                  "name": "CarouselControls",
+                  "type": "INSTANCE"
+                }
+              ],
+              "gap": 20,
+              "layout": "column",
+              "name": "PostCarousel",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/mobile/grid-gap"
+              }
+            },
+            {
+              "children": [
+                {
+                  "name": "Illustration/headphones",
+                  "type": "VECTOR"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Перейти ко всем материалам",
+                      "text": "Перейти ко всем материалам",
+                      "textStyle": "Mobile/H3",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "layout": "column",
+                  "name": "Oval link",
+                  "stroke": "color/accent",
+                  "type": "FRAME"
+                }
+              ],
+              "gap": 24,
+              "layout": "column",
+              "name": "AllPostsCTA",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/24"
+              }
+            }
+          ],
+          "fill": "color/surface",
+          "gap": 48,
+          "layout": "column",
+          "name": "BlogTeaser",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/48",
+            "paddingBottom": "layout/mobile/section-y",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "layout/mobile/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/accent",
+                  "name": "Мои услуги",
+                  "text": "Мои услуги",
+                  "textStyle": "Mobile/H2",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/text",
+                  "name": "Subtitle",
+                  "text": "Психологические консультации и терапия · онлайн · 4000 ₽ / 55 минут",
+                  "textStyle": "Mobile/Lead",
+                  "type": "TEXT"
+                }
+              ],
+              "component": "SectionHeading / Size=Mobile",
+              "gap": 12,
+              "layout": "column",
+              "name": "SectionHeading",
+              "properties": {
+                "Show subtitle": true,
+                "Size": "Mobile",
+                "Subtitle": "Психологические консультации и терапия · онлайн · 4000 ₽ / 55 минут",
+                "Title": "Мои услуги"
+              },
+              "type": "INSTANCE"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "name": "Photo",
+                      "type": "ELLIPSE"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Если вы задолбались на работе, можно начать с:",
+                      "text": "Если вы задолбались на работе, можно начать с:",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "— Я так больше не могу — Я ничего не хочу, меня всё бесит — Я не хочу этого делать, но сказать «нет» не могу — Когда меня уже заменит AI… — У всех получается, кроме меня",
+                      "text": "— Я так больше не могу\n— Я ничего не хочу, меня всё бесит\n— Я не хочу этого делать, но сказать «нет» не могу\n— Когда меня уже заменит AI…\n— У всех получается, кроме меня",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "ServiceCard",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "ServiceCard",
+                  "properties": {
+                    "Items": "— Я так больше не могу\n— Я ничего не хочу, меня всё бесит\n— Я не хочу этого делать, но сказать «нет» не могу\n— Когда меня уже заменит AI…\n— У всех получается, кроме меня",
+                    "Title": "Если вы задолбались на работе, можно начать с:"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "Photo",
+                      "type": "ELLIPSE"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Если вы задолбались на работе, можно начать с:",
+                      "text": "Если вам хочется делать что-то своё, можно начать с:",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "— Я так больше не могу — Я ничего не хочу, меня всё бесит — Я не хочу этого делать, но сказать «нет» не могу — Когда меня уже заменит AI… — У всех получается, кроме меня",
+                      "text": "— Боюсь, что никому не будет интересно\n— Я ненастоящий специалист / руководитель / художник / блогер\n— Надо мной будут смеяться, если узнают\n— Вот пройду обучение, тогда начну",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "ServiceCard",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "ServiceCard",
+                  "properties": {
+                    "Items": "— Боюсь, что никому не будет интересно\n— Я ненастоящий специалист / руководитель / художник / блогер\n— Надо мной будут смеяться, если узнают\n— Вот пройду обучение, тогда начну",
+                    "Title": "Если вам хочется делать что-то своё, можно начать с:"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "name": "Photo",
+                      "type": "ELLIPSE"
+                    },
+                    {
+                      "fill": "color/accent",
+                      "name": "Если вы задолбались на работе, можно начать с:",
+                      "text": "Если вы устали от эмиграции, можно начать с:",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "— Я так больше не могу — Я ничего не хочу, меня всё бесит — Я не хочу этого делать, но сказать «нет» не могу — Когда меня уже заменит AI… — У всех получается, кроме меня",
+                      "text": "— Я устала / устал прощаться с людьми\n— Почему мне так плохо, если это было моё решение?!\n— Я больше нигде не чувствую себя «дома»\n— Когда я уже адаптируюсь?!",
+                      "textStyle": "Desktop/Body",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "ServiceCard",
+                  "gap": 16,
+                  "layout": "column",
+                  "name": "ServiceCard",
+                  "properties": {
+                    "Items": "— Я устала / устал прощаться с людьми\n— Почему мне так плохо, если это было моё решение?!\n— Я больше нигде не чувствую себя «дома»\n— Когда я уже адаптируюсь?!",
+                    "Title": "Если вы устали от эмиграции, можно начать с:"
+                  },
+                  "type": "INSTANCE"
+                }
+              ],
+              "gap": 36,
+              "layout": "column",
+              "name": "Cards",
+              "type": "FRAME"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Записаться",
+                      "text": "Записаться на консультацию",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "Button / Style=Dark",
+                  "fill": "color/dark",
+                  "layout": "row",
+                  "name": "Button",
+                  "properties": {
+                    "Label": "Записаться на консультацию",
+                    "Style": "Dark"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/32",
+                    "paddingRight": "space/32",
+                    "paddingTop": "space/12",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "gap": 20,
+              "layout": "row",
+              "name": "Action",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "layout/mobile/grid-gap"
+              }
+            }
+          ],
+          "gap": 48,
+          "layout": "column",
+          "name": "Services",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/48",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "layout/mobile/section-y"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "fill": "color/accent",
+                      "name": "Мои услуги",
+                      "text": "Контакты",
+                      "textStyle": "Mobile/H2",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Subtitle",
+                      "text": "Удобнее всего написать в Telegram — отвечу и подберём время.",
+                      "textStyle": "Mobile/Lead",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "SectionHeading / Size=Mobile",
+                  "gap": 12,
+                  "layout": "column",
+                  "name": "SectionHeading",
+                  "properties": {
+                    "Show subtitle": true,
+                    "Size": "Mobile",
+                    "Subtitle": "Удобнее всего написать в Telegram — отвечу и подберём время.",
+                    "Title": "Контакты"
+                  },
+                  "type": "INSTANCE"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/text",
+                      "name": "Аксенова Ольга Юрьевна",
+                      "text": "Аксенова Ольга Юрьевна",
+                      "textStyle": "Mobile/H3",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "Telegram: @olyatka",
+                      "text": "Telegram: @olyatka",
+                      "textStyle": "Mobile/Lead",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "name": "olgaaxenova5103@mail.ru",
+                      "text": "olgaaxenova5103@mail.ru",
+                      "textStyle": "Mobile/Lead",
+                      "type": "TEXT"
+                    },
+                    {
+                      "fill": "color/text",
+                      "hidden": true,
+                      "name": "Самозанятая, ИНН 250802262030",
+                      "text": "Самозанятая, ИНН 250802262030",
+                      "textStyle": "Mobile/Small",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "gap": 8,
+                  "layout": "column",
+                  "name": "ContactList",
+                  "type": "FRAME"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/on-dark",
+                          "name": "Записаться",
+                          "text": "Записаться",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Dark",
+                      "fill": "color/dark",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Записаться",
+                        "Style": "Dark"
+                      },
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/dark",
+                          "name": "Записаться",
+                          "text": "Публичная оферта",
+                          "textStyle": "Desktop/Label",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "Button / Style=Outline",
+                      "layout": "row",
+                      "name": "Button",
+                      "properties": {
+                        "Label": "Публичная оферта",
+                        "Style": "Outline"
+                      },
+                      "stroke": "color/dark",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "bottomLeftRadius": "radius/pill",
+                        "bottomRightRadius": "radius/pill",
+                        "paddingBottom": "space/12",
+                        "paddingLeft": "space/32",
+                        "paddingRight": "space/32",
+                        "paddingTop": "space/12",
+                        "topLeftRadius": "radius/pill",
+                        "topRightRadius": "radius/pill"
+                      }
+                    }
+                  ],
+                  "gap": 16,
+                  "layout": "row",
+                  "name": "Actions",
+                  "type": "FRAME",
+                  "variables": {
+                    "itemSpacing": "space/16"
+                  }
+                }
+              ],
+              "gap": 24,
+              "layout": "column",
+              "name": "ContactText",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/24"
+              }
+            },
+            {
+              "name": "ContactPhoto",
+              "type": "FRAME",
+              "variables": {
+                "bottomLeftRadius": "radius/l",
+                "bottomRightRadius": "radius/l",
+                "topLeftRadius": "radius/l",
+                "topRightRadius": "radius/l"
+              }
+            }
+          ],
+          "gap": 32,
+          "layout": "column",
+          "name": "Contacts",
+          "type": "FRAME",
+          "variables": {
+            "itemSpacing": "space/32",
+            "paddingBottom": "layout/mobile/section-y",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Ходи думай",
+                  "text": "Ходи думай",
+                  "textStyle": "Mobile/H3",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "© 2026 Ольга Аксенова, психолог",
+                  "text": "© 2026 Ольга Аксенова, психолог",
+                  "textStyle": "Desktop/Caption",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 4,
+              "layout": "column",
+              "name": "Brand",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "INN",
+              "text": "Психолог, (самозанятая) ИНН: 250802262030 olgaaxenova5103@mail.ru",
+              "textStyle": "Desktop/Caption",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/on-dark",
+                  "name": "Telegram",
+                  "text": "Telegram",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Email",
+                  "text": "Email",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/on-dark",
+                  "name": "Публичная оферта",
+                  "text": "Публичная оферта",
+                  "textStyle": "Desktop/Small",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 12,
+              "layout": "column",
+              "name": "Links",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Footer / Size=Mobile",
+          "fill": "color/dark",
+          "gap": 24,
+          "layout": "column",
+          "name": "Footer",
+          "properties": {
+            "Size": "Mobile"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/32",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/32"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "type": "VECTOR"
+                }
+              ],
+              "name": "icon/chat",
+              "type": "FRAME"
+            },
+            {
+              "fill": "color/on-dark",
+              "name": "Написать мне",
+              "text": "Написать мне",
+              "textStyle": "Desktop/Label",
+              "type": "TEXT"
+            }
+          ],
+          "component": "FloatingContact",
+          "fill": "color/accent",
+          "gap": 10,
+          "hidden": true,
+          "layout": "row",
+          "name": "FloatingContact (fixed)",
+          "properties": {
+            "Label": "Написать мне"
+          },
+          "type": "INSTANCE",
+          "variables": {
+            "bottomLeftRadius": "radius/pill",
+            "bottomRightRadius": "radius/pill",
+            "paddingBottom": "space/16",
+            "paddingLeft": "space/24",
+            "paddingRight": "space/24",
+            "paddingTop": "space/16",
+            "topLeftRadius": "radius/pill",
+            "topRightRadius": "radius/pill"
+          }
+        }
+      ],
+      "fill": "color/bg",
+      "layout": "column",
+      "name": "Главная — Mobile 390",
+      "type": "FRAME"
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "fill": "color/accent",
+              "name": "Ходи думай",
+              "text": "Ходи думай",
+              "textStyle": "Mobile/H3",
+              "type": "TEXT"
+            },
+            {
+              "children": [
+                {
+                  "name": "Vector",
+                  "stroke": "color/text",
+                  "type": "VECTOR"
+                }
+              ],
+              "name": "icon/close",
+              "type": "FRAME"
+            }
+          ],
+          "component": "Header / Size=Mobile, State=Open",
+          "fill": "color/bg",
+          "layout": "row",
+          "name": "Header",
+          "properties": {
+            "Size": "Mobile",
+            "State": "Open"
+          },
+          "stroke": "color/line",
+          "type": "INSTANCE",
+          "variables": {
+            "paddingBottom": "space/16",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/16"
+          }
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Обо мне",
+                          "textStyle": "Mobile/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Large",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Обо мне",
+                        "Size": "Large"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/24",
+                        "paddingTop": "space/24"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Образование",
+                          "textStyle": "Mobile/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Large",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Образование",
+                        "Size": "Large"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/24",
+                        "paddingTop": "space/24"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Блог",
+                          "textStyle": "Mobile/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Large",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Блог",
+                        "Size": "Large"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/24",
+                        "paddingTop": "space/24"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Услуги",
+                          "textStyle": "Mobile/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Large",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Услуги",
+                        "Size": "Large"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/24",
+                        "paddingTop": "space/24"
+                      }
+                    },
+                    {
+                      "children": [
+                        {
+                          "fill": "color/text",
+                          "name": "Мои услуги",
+                          "text": "Контакты",
+                          "textStyle": "Mobile/H3",
+                          "type": "TEXT"
+                        }
+                      ],
+                      "component": "NavLink / Size=Large",
+                      "layout": "column",
+                      "name": "NavLink",
+                      "properties": {
+                        "Label": "Контакты",
+                        "Size": "Large"
+                      },
+                      "stroke": "color/line",
+                      "type": "INSTANCE",
+                      "variables": {
+                        "paddingBottom": "space/24",
+                        "paddingTop": "space/24"
+                      }
+                    }
+                  ],
+                  "layout": "column",
+                  "name": "Nav",
+                  "type": "FRAME"
+                },
+                {
+                  "children": [
+                    {
+                      "fill": "color/on-dark",
+                      "name": "Записаться",
+                      "text": "Записаться",
+                      "textStyle": "Desktop/Label",
+                      "type": "TEXT"
+                    }
+                  ],
+                  "component": "Button / Style=Dark",
+                  "fill": "color/dark",
+                  "layout": "row",
+                  "name": "Button",
+                  "properties": {
+                    "Label": "Записаться",
+                    "Style": "Dark"
+                  },
+                  "type": "INSTANCE",
+                  "variables": {
+                    "bottomLeftRadius": "radius/pill",
+                    "bottomRightRadius": "radius/pill",
+                    "paddingBottom": "space/12",
+                    "paddingLeft": "space/32",
+                    "paddingRight": "space/32",
+                    "paddingTop": "space/12",
+                    "topLeftRadius": "radius/pill",
+                    "topRightRadius": "radius/pill"
+                  }
+                }
+              ],
+              "gap": 32,
+              "layout": "column",
+              "name": "Top",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/32"
+              }
+            },
+            {
+              "children": [
+                {
+                  "fill": "color/text",
+                  "name": "Caption",
+                  "text": "Связаться со мной",
+                  "textStyle": "Mobile/Caption",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/accent",
+                  "name": "Telegram",
+                  "text": "Telegram: @olyatka",
+                  "textStyle": "Mobile/Label",
+                  "type": "TEXT"
+                },
+                {
+                  "fill": "color/accent",
+                  "name": "Email",
+                  "text": "olgaaxenova5103@mail.ru",
+                  "textStyle": "Mobile/Label",
+                  "type": "TEXT"
+                }
+              ],
+              "gap": 8,
+              "layout": "column",
+              "name": "Contacts",
+              "type": "FRAME",
+              "variables": {
+                "itemSpacing": "space/8"
+              }
+            }
+          ],
+          "layout": "column",
+          "name": "Body",
+          "type": "FRAME",
+          "variables": {
+            "paddingBottom": "space/32",
+            "paddingLeft": "layout/mobile/page-x",
+            "paddingRight": "layout/mobile/page-x",
+            "paddingTop": "space/24"
+          }
+        }
+      ],
+      "fill": "color/bg",
+      "layout": "column",
+      "name": "Меню — Mobile 390",
+      "type": "FRAME"
+    }
+  ],
+  "file": "85ioj3vHk3HnwBAZbcApIa",
+  "page": "v2"
+}

@@ -1,0 +1,17 @@
+---
+// Figma: PostCard (Category, Title, Cover). Категория в макете скрыта (hidden) — выводится только для a11y.
+interface Props { title: string; category?: string; cover: string; href: string }
+const { title, category, cover, href } = Astro.props;
+---
+<a class="post-card" href={href}>
+  {category && <span class="visually-hidden">{category}: </span>}
+  <img src={cover} alt="" loading="lazy" />
+  <h3 class="text-desktop-h3">{title}</h3>
+</a>
+<style>
+  .post-card { position: relative; display: flex; align-items: flex-end; height: 460px; padding: var(--space-24); overflow: hidden;
+    border-radius: var(--radius-m); color: var(--color-on-dark); background: var(--color-dark); }
+  .post-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .post-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgb(82 42 37 / .8) 100%); }
+  .post-card h3 { position: relative; z-index: 1; }
+</style>

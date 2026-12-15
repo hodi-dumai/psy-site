@@ -1,0 +1,27 @@
+---
+// Каркас: макета статьи нет. Заголовок + обложка + абзацы.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getPosts } from '../../lib/posts';
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+const { post } = Astro.props;
+---
+<BaseLayout title={`${post.title} — Ольга Аксенова`} description={post.excerpt}>
+  <article class="section">
+    <div class="article">
+      <a class="back t-label" href="/blog">← Все материалы</a>
+      {post.category && <p class="t-label category">{post.category}</p>}
+      <h1 class="t-h2">{post.title}</h1>
+      {post.cover && <img src={post.cover} alt="" />}
+      <div class="body t-body">{post.body.map((p) => <p>{p}</p>)}</div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+  .article { max-width: 720px; margin-inline: auto; display: flex; flex-direction: column; gap: var(--space-24); }
+  h1, .category, .back { color: var(--color-accent); }
+  img { width: 100%; max-height: 480px; object-fit: cover; border-radius: var(--radius-m); }
+  .body { display: flex; flex-direction: column; gap: var(--space-16); }
+</style>

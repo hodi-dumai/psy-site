@@ -1,0 +1,24 @@
+---
+// Каркас: макета списка блога нет. Используются существующие компоненты (SectionHeading, PostCard).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import PostCard from '../../components/PostCard.astro';
+import { blogTeaser } from '../../content/home';
+import { getPosts } from '../../lib/posts';
+const posts = await getPosts();
+---
+<BaseLayout title={`${blogTeaser.title} — Ольга Аксенова`}>
+  <section class="section">
+    <div class="container stack">
+      <SectionHeading as="h1" title={blogTeaser.title} subtitle={blogTeaser.subtitle} />
+      <div class="grid">
+        {posts.map((p) => <PostCard title={p.title} category={p.category} cover={p.cover} href={`/blog/${p.slug}`} />)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .stack { display: flex; flex-direction: column; gap: var(--space-48); }
+  .grid { display: grid; grid-template-columns: 1fr; gap: var(--space-32); }
+  @media (min-width: 768px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+</style>

@@ -1,0 +1,23 @@
+---
+// Figma: DiplomaCarousel (Track из DiplomaCard Size=Default + CarouselControls) — мобильная версия блока «Образование»
+import DiplomaCard from './DiplomaCard.astro';
+import CarouselControls from './CarouselControls.astro';
+interface Props { items: { kind: string; organization: string; program: string; year: string; image: string }[] }
+const { items } = Astro.props;
+---
+<div class="carousel" data-carousel>
+  <div class="track" data-carousel-track>
+    {items.map((d) => <div class="slide"><DiplomaCard size="default" {...d} /></div>)}
+  </div>
+  <CarouselControls count={items.length} />
+</div>
+<script>
+  import { initCarousels } from './carousel';
+  initCarousels();
+</script>
+<style>
+  .carousel { display: flex; flex-direction: column; gap: var(--space-24); }
+  .track { display: flex; gap: var(--space-16); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--layout-mobile-page-x)); padding-inline: var(--layout-mobile-page-x); scroll-padding-inline: var(--layout-mobile-page-x); }
+  .track::-webkit-scrollbar { display: none; }
+  .slide { flex: 0 0 260px; scroll-snap-align: start; }
+</style>
