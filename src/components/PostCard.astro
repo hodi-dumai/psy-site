@@ -1,10 +1,11 @@
 ---
-// Figma: PostCard (Category, Title, Cover). The category is hidden in the design, so it is rendered visually-hidden for a11y only.
-interface Props { title: string; category?: string; cover: string; href: string }
-const { title, category, cover, href } = Astro.props;
+// Figma: PostCard (Category, Title, Cover). The Figma "Category" is the post tags; it is hidden in the design, so the tags are rendered visually-hidden for a11y only.
+import type { Tag } from '../lib/tags';
+interface Props { title: string; tags?: Tag[]; cover: string; href: string }
+const { title, tags = [], cover, href } = Astro.props;
 ---
 <a class="post-card" href={href}>
-  {category && <span class="visually-hidden">{category}: </span>}
+  {tags.length > 0 && <span class="visually-hidden">{tags.map((t) => t.label).join(', ')}: </span>}
   <img src={cover} alt="" loading="lazy" />
   <h3 class="text-desktop-h3">{title}</h3>
 </a>

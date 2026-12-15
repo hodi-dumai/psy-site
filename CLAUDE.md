@@ -38,7 +38,6 @@ Node 22+. Fonts are self-hosted in `public/fonts` (Vend Sans SemiBold + Noto San
 | NavLink (Size=Default/Large) | `src/components/NavLink.astro` |
 | SectionHeading (Size=Desktop/Mobile) | `src/components/SectionHeading.astro` (responsive size) |
 | RoleItem | `src/components/RoleItem.astro` |
-| FloatingContact | `src/components/FloatingContact.astro` |
 | DiplomaCard (Size=Default/Featured) | `src/components/DiplomaCard.astro` |
 | PostCard | `src/components/PostCard.astro` |
 | ServiceCard | `src/components/ServiceCard.astro` |
@@ -53,7 +52,9 @@ Node 22+. Fonts are self-hosted in `public/fonts` (Vend Sans SemiBold + Noto San
 
 Frames of the Home page (`Home-Desktop-1440`, `Home-Mobile-390`): Hero, About, Education, BlogTeaser, Services, Contacts → `src/components/sections/<Name>.astro`, assembled in `src/pages/index.astro`. The Menu-Mobile-390 frame is the open state of `Header`.
 
-Blog pages (`src/pages/blog/index.astro`, `[slug].astro`) are a skeleton: there are no designs.
+Blog pages (`src/pages/blog/index.astro`, `[slug].astro`) are a skeleton: there are no designs. The Figma `FloatingContact` component is intentionally not implemented (the floating button was removed on the owner's request); `FloatingContact` instances in the Home frames are hidden anyway.
+
+Post tags (not in Figma): a post has `tags` (max 5, `src/lib/tags.ts`), shown as `TagBadge` badges under the article title and above the cover. A tag color is optional in the blog data; otherwise it is picked by tag position from the approved palette `TAG_COLORS`, which only combines existing Figma tokens.
 
 ## Layout of the repo
 - `design/tokens.json` — tokens from Figma Variables and text styles (source of truth for CSS).
@@ -61,4 +62,4 @@ Blog pages (`src/pages/blog/index.astro`, `[slug].astro`) are a skeleton: there 
 - `scripts/` — `build-tokens.mjs`, `figma-snapshot.mjs` (receiver), `figma-extract.plugin.js` (code executed inside Figma).
 - `.claude/skills/` — `figma-sync`, `figma-work`.
 - Responsive breakpoint: 768px (below = Mobile 390, above = Desktop 1440; content max width 1120px).
-- Components without size variants in Figma (RoleItem, ServiceCard, PostCard, DiplomaCard, FloatingContact) use `Desktop/*` styles on mobile too, as in the design.
+- Components without size variants in Figma (RoleItem, ServiceCard, PostCard, DiplomaCard) use `Desktop/*` styles on mobile too, as in the design.

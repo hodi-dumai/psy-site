@@ -16,7 +16,7 @@ const posts = (await getPosts()).slice(0, 2);
     </div>
     <div class="only-mobile"><PostCarousel posts={posts} /></div>
     <div class="posts only-desktop">
-      {posts.map((p) => <PostCard title={p.title} category={p.category} cover={p.cover} href={`/blog/${p.slug}`} />)}
+      {posts.map((p) => <PostCard title={p.title} tags={p.tags} cover={p.cover} href={`/blog/${p.slug}`} />)}
       <a class="cta" href="/blog">
         <img src="/images/headphones.svg" alt="" width="180" height="172" loading="lazy" />
         <span class="oval t-h3">{blogTeaser.ctaLabel}</span>

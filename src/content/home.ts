@@ -94,8 +94,6 @@ export const contacts = {
   offer: { label: 'Публичная оферта', href: site.offerUrl },
 };
 
-export const floatingContact = { label: 'Написать мне', href: site.telegram.url };
-
 export const footer = {
   copyright: '© 2026 Ольга Аксенова, психолог',
   // Text as in Figma (it contains line breaks)
