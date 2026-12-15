@@ -23,9 +23,10 @@ const server = http.createServer((req, res) => {
   res.setHeader('Access-Control-Allow-Private-Network', 'true');
   if (req.method === 'OPTIONS') return void res.writeHead(204).end();
   if (req.method !== 'POST' || req.url !== '/snapshot') return void res.writeHead(404).end();
-  let body = '';
-  req.on('data', (c) => (body += c));
+  const chunks = [];
+  req.on('data', (c) => chunks.push(c));
   req.on('end', () => {
+    const body = Buffer.concat(chunks).toString('utf8'); // decode once: chunks may split multi-byte characters
     writeFileSync('design/figma.json', JSON.stringify(sortKeys(JSON.parse(body)), null, 2) + '\n');
     res.writeHead(200).end('ok');
     console.log('design/figma.json written');
