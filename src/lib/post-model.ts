@@ -9,8 +9,12 @@ export interface Post {
   slug: string;
   title: string;
   tags: Tag[]; // resolved: at most MAX_TAGS, every tag has a color
-  cover: string;
+  cover: string; // vertical image for the post card; also the banner fallback
   coverAlt: string;
+  coverFocus?: string; // Storyblok focal point, used when the banner is cropped from the cover
+  banner?: string; // optional wide image on top of the article and for Open Graph
+  bannerAlt?: string;
+  bannerFocus?: string;
   excerpt?: string;
   date?: string; // ISO
   readingTime: number; // minutes
@@ -44,6 +48,10 @@ export function storyToPost(story: any): Post {
     tags: ((c.tags ?? []) as { label?: string; color?: string }[]).filter((t) => t.label).map((t) => ({ label: t.label!, color: t.color as any })),
     cover: c.cover?.filename ?? '',
     coverAlt: c.cover?.alt ?? '',
+    coverFocus: c.cover?.focus || undefined,
+    banner: c.banner?.filename || undefined,
+    bannerAlt: c.banner?.alt || undefined,
+    bannerFocus: c.banner?.focus || undefined,
     excerpt: c.excerpt || undefined,
     date: story.first_published_at ?? story.created_at,
     readingTime: Number(c.reading_time) > 0 ? Number(c.reading_time) : undefined,

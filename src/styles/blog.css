@@ -16,7 +16,7 @@
 .article-back, .article-title { color: var(--color-accent); }
 .article-tags { display: flex; flex-wrap: wrap; gap: var(--space-8); }
 .article-meta { color: var(--color-text); }
-.article-cover { width: 100%; aspect-ratio: 350 / 260; object-fit: cover; border-radius: var(--radius-l); }
+.article-cover { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-l); }
 
 /* Rich text of the article */
 .prose { display: flex; flex-direction: column; gap: var(--space-16); color: var(--color-text); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
@@ -53,7 +53,7 @@
 @media (min-width: 768px) {
   .article-section { padding: var(--space-64) var(--space-32) var(--space-96); }
   .article-column { gap: var(--space-32); }
-  .article-cover { aspect-ratio: 3 / 2; }
+  .article-cover { aspect-ratio: 12 / 5; }
   .prose { gap: 20px; font-size: 17px; }
   .prose > p:first-child, .prose blockquote { font-size: 20px; }
   .prose h2, .prose h3, .prose h4 { font-size: 26px; }
