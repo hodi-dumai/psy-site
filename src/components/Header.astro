@@ -3,10 +3,11 @@
 import NavLink from './NavLink.astro';
 import Button from './Button.astro';
 import { site, nav, headerCta, mobileMenu, ui } from '../content/home';
+import wordmark from '../assets/wordmark.svg?raw';
 ---
 <header class="header" data-header>
   <div class="bar">
-    <a class="brand t-h3" href="/">{site.brand}</a>
+    <a class="brand" href="/" aria-label={site.brand} set:html={wordmark} />
     <nav class="nav" aria-label={ui.mainNavigation}>
       {nav.map((n) => <NavLink href={n.href}>{n.label}</NavLink>)}
     </nav>
@@ -47,7 +48,8 @@ import { site, nav, headerCta, mobileMenu, ui } from '../content/home';
   .header { position: sticky; top: 0; z-index: 30; background: var(--color-bg); border-bottom: 1px solid var(--color-line); }
   .bar { display: flex; align-items: center; justify-content: space-between; padding: 0 var(--layout-mobile-page-x); height: 52px; }
   .nav, .cta { display: none; }
-  .brand { color: var(--color-accent); }
+  .brand { display: block; line-height: 0; }
+  .brand :global(svg) { height: 36px; width: auto; }
   .toggle { display: inline-flex; color: var(--color-accent); }
   .toggle .icon-close { display: none; }
   [data-open='true'] .toggle .icon-open { display: none; }
@@ -59,6 +61,7 @@ import { site, nav, headerCta, mobileMenu, ui } from '../content/home';
   .accent { color: var(--color-accent); }
   @media (min-width: 768px) {
     .bar { display: grid; grid-template-columns: 1fr auto 1fr; padding: 0 var(--space-32); height: 72px; }
+    .brand :global(svg) { height: 48px; }
     .cta { display: block; justify-self: end; }
     .nav { display: flex; gap: var(--space-8); }
     .toggle, .menu { display: none !important; }

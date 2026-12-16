@@ -1,10 +1,11 @@
 ---
 // Figma: Footer (Size=Desktop | Mobile)
 import { site, footer } from '../content/home';
+import wordmark from '../assets/wordmark-on-dark.svg?raw';
 ---
 <footer class="footer">
   <div class="brand">
-    <p class="t-h3">{site.brand}</p>
+    <p class="logo" role="img" aria-label={site.brand} set:html={wordmark} />
     <p class="text-desktop-caption">{footer.copyright}</p>
   </div>
   <p class="legal text-desktop-caption">{footer.legal.map((l, i) => <>{i > 0 && <br />}{l}</>)}</p>
@@ -15,6 +16,8 @@ import { site, footer } from '../content/home';
 <style>
   .footer { display: flex; flex-direction: column; gap: var(--space-24); padding: var(--space-32) var(--layout-mobile-page-x); background: var(--color-dark); color: var(--color-on-dark); }
   .brand { display: flex; flex-direction: column; gap: var(--space-4); }
+  .logo { line-height: 0; }
+  .logo :global(svg) { height: 56px; width: auto; }
   .links { display: flex; flex-direction: column; gap: var(--space-12); }
   .links a:hover { text-decoration: underline; }
   @media (min-width: 768px) {
