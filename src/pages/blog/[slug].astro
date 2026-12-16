@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostListItem from '../../components/PostListItem.astro';
 import { getPosts, getRelatedPosts } from '../../lib/posts';
 import { articleHtml } from '../../lib/article-html';
+import { ogImage } from '../../lib/images';
 import { blogPage } from '../../content/blog';
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -12,7 +13,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const related = await getRelatedPosts(post);
 ---
-<BaseLayout title={`${post.title} ${blogPage.metaTitleSuffix}`} description={post.excerpt} image={post.cover} ogType="article">
+<BaseLayout title={`${post.title} ${blogPage.metaTitleSuffix}`} description={post.excerpt} image={ogImage(post)} ogType="article">
   <article class="article-section">
     <div class="article-column"><Fragment set:html={articleHtml(post)} /></div>
   </article>
