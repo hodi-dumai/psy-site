@@ -38,3 +38,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @media (min-width: 768px) { .section { padding: var(--layout-desktop-section-y) var(--layout-desktop-page-x); } }
 @media (min-width: 768px) and (max-width: 1439px) { .section { padding-inline: var(--space-32); } }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Temporary: hide the "Powered by Netlify" badge that Netlify injects on the Free plan.
+   Its script (/.netlify/scripts/hud) appends <iframe id="nl-badge-frame"> to body. Remove once production leaves Netlify. */
+#nl-badge-frame { display: none !important; }
